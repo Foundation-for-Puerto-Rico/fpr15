@@ -345,10 +345,11 @@ body{overflow-x:clip}
   };
 
   // Index cards grouped by area, leaving out the initiative with id `skip`.
+  // Initiatives with "hidden": true keep their own page (#id) but appear in no list.
   function cards(skip) {
     const groups = [...new Set(data.initiatives.map(i => t(i, "group")))];
     return groups.map(g => {
-      const items = data.initiatives.filter(i => t(i, "group") === g && i.id !== skip);
+      const items = data.initiatives.filter(i => t(i, "group") === g && i.id !== skip && !i.hidden);
       return items.length ? `<div class="index-group"><h3>${esc(g)}</h3><ul class="cards">
         ${items.map(i => `<li><a href="#${i.id}"><span class="name">${esc(t(i, "name"))}</span></a></li>`).join("")}
       </ul></div>` : "";
@@ -389,7 +390,7 @@ body{overflow-x:clip}
         <h2 class="groups" id="idx-h">${esc(ui.index)}</h2>
         ${cards(null)}
       </section>
-      ${data.initiatives.map(i => article(i, false)).join("")}`;
+      ${data.initiatives.filter(i => !i.hidden).map(i => article(i, false)).join("")}`;
     }
     document.getElementById("foot").innerHTML = `<img src="assets/fpr-logo.svg" alt="Foundation for Puerto Rico"><p>${esc(ui.footer)} · <a href="https://foundationforpuertorico.org/${lang}/">foundationforpuertorico.org</a></p>`;
   }

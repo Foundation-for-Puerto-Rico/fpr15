@@ -38,6 +38,8 @@ Trece iniciativas siguen el diseño de su pancarta (dBoard). Su texto está dent
 
 La página se actualiza en uno o dos minutos. Si la página deja de cargar después de un cambio, el archivo tiene un error de formato, por lo general una coma o unas comillas de más o de menos. Revierte el último cambio desde el historial del archivo.
 
+Para quitar una iniciativa de la lista sin borrar su página, añade `"hidden": true,` debajo de su `"id"`. Su QR (`#id`) sigue abriendo la página. Hoy PR-MOS está así.
+
 Las fotos están en `assets/img/`. Usa solo fotos con permiso de publicación y comprímelas a unos 1200 px de ancho.
 
 ## Ver la página en tu computadora

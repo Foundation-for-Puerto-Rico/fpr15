@@ -4147,6 +4147,7 @@
     },
     {
       "id": "pr-mos",
+      "hidden": true,
       "group_es": "Gobernanza",
       "group_en": "Governance",
       "name_es": "PR-MOS: sistema operativo municipal de Puerto Rico",
