@@ -65,8 +65,8 @@
       "board": {
         "kicker_es": "Community Innovation Hub · Región Este",
         "kicker_en": "Community Innovation Hub · Eastern Region",
-        "subtitle_es": "Recorre el legado de la caña. Fortalece la economía local.",
-        "subtitle_en": "Walk the legacy of sugarcane. Strengthen the local economy.",
+        "subtitle_es": "El azúcar como territorio, memoria y futuro.",
+        "subtitle_en": "Sugar as territory, memory and future.",
         "intro_es": [
           "**Camina la historia de la caña.** Una ruta que conecta el patrimonio azucarero de los **15 municipios de la Región Este** mediante itinerarios curados, recorridos guiados y experiencias: ruinas industriales y museos, degustaciones de ron, restaurantes locales, arte y actividades comunitarias.",
           "Se gobierna desde la región, involucra a las comunidades en cada etapa y **reinvierte en conservar los activos** de los que depende."
@@ -274,22 +274,28 @@
                 "type": "steps",
                 "items": [
                   {
-                    "title_es": "Finalizar el marco.",
-                    "title_en": "Finish the framework.",
-                    "text_es": "Completar el manual y los materiales, y asignar más activos del banco regional a itinerarios nuevos o ampliados.",
-                    "text_en": "Complete the manual and materials, and assign more assets from the regional bank to new or expanded itineraries."
+                    "title_es": "Certificar recursos prioritarios",
+                    "title_en": "Certify priority sites",
+                    "text_es": "con la Compañía de Turismo.",
+                    "text_en": "with the Puerto Rico Tourism Company."
                   },
                   {
-                    "title_es": "Formalizar con la Compañía de Turismo.",
-                    "title_en": "Formalize with the Tourism Company.",
-                    "text_es": "Compartir el marco y los materiales para formalizar acuerdos y promover los destinos.",
-                    "text_en": "Share the framework and materials to formalize agreements and promote the destinations."
+                    "title_es": "Probar",
+                    "title_en": "Test",
+                    "text_es": "los primeros itinerarios.",
+                    "text_en": "the first itineraries."
                   },
                   {
-                    "title_es": "Lanzar y escalar.",
-                    "title_en": "Launch and scale.",
-                    "text_es": "Establecer operadores y gobernanza, certificar sitios y negocios, y medir el impacto durante el plan de diez años.",
-                    "text_en": "Establish operators and governance, certify sites and businesses, and measure impact over the ten-year plan."
+                    "title_es": "Capacitar",
+                    "title_en": "Train",
+                    "text_es": "al primer grupo de guías y operadores.",
+                    "text_en": "the first group of guides and operators."
+                  },
+                  {
+                    "title_es": "Entregar a los municipios",
+                    "title_en": "Hand over to municipalities",
+                    "text_es": "los materiales para operar la ruta.",
+                    "text_en": "the materials to run the route."
                   }
                 ]
               }
@@ -314,8 +320,8 @@
       "id": "humacao-luquillo",
       "group_es": "Itinerarios y clústers",
       "group_en": "Itineraries and clusters",
-      "name_es": "Distrito Cultural de Humacao y Distrito Creativo de Luquillo",
-      "name_en": "Humacao Cultural District and Luquillo Creative District",
+      "name_es": "Distritos Culturales y Creativos del Este",
+      "name_en": "Eastern Cultural and Creative Districts",
       "image": {
         "src": "assets/img/humacao-luquillo.jpg",
         "alt_es": "Paseo frente a la playa en La Pared, Luquillo, con restaurantes a la derecha y arena dorada a la izquierda.",
@@ -657,33 +663,62 @@
             "title_en": "The path to formal designation",
             "blocks": [
               {
-                "type": "note",
-                "text_es": "Lo que hemos hecho y lo que queda por hacer.",
-                "text_en": "What we have done and what is left to do."
+                "type": "icons",
+                "cols": 3,
+                "title_es": "Lo que se ha logrado",
+                "title_en": "What has been done",
+                "items": [
+                  {
+                    "icon": "pin",
+                    "tone": "blue",
+                    "title_es": "Definición de los distritos",
+                    "title_en": "Defining the districts",
+                    "text_es": "Se identificaron activos y áreas preliminares, y se propuso el límite de cada distrito: el Barrio Pueblo y el malecón de La Pared en Luquillo, y el centro urbano histórico de Humacao.",
+                    "text_en": "Assets and preliminary areas were identified, and a boundary was proposed for each district: Barrio Pueblo and the La Pared boardwalk in Luquillo, and the historic downtown of Humacao."
+                  },
+                  {
+                    "icon": "scale",
+                    "tone": "yellow",
+                    "title_es": "Análisis para su designación",
+                    "title_en": "Designation analysis",
+                    "text_es": "Se estudiaron precedentes y vías legales para formalizar cada distrito.",
+                    "text_en": "Precedents and legal paths to formalize each district were studied."
+                  },
+                  {
+                    "icon": "landmark",
+                    "tone": "green",
+                    "title_es": "Respaldo municipal",
+                    "title_en": "Municipal support",
+                    "text_es": "Las **legislaturas municipales de Humacao y Luquillo aprobaron** sus respectivas iniciativas, una base para continuar su desarrollo.",
+                    "text_en": "The **Humacao and Luquillo municipal legislatures approved** their initiatives, a foundation to keep developing them."
+                  }
+                ]
               },
               {
                 "type": "steps",
                 "style": "row",
+                "title_es": "Próximos pasos",
+                "title_en": "Next steps",
                 "items": [
                   {
-                    "text_es": "Precedentes legales e internacionales de designación de distritos",
-                    "text_en": "Legal and international precedents for district designation"
+                    "text_es": "Ampliar la participación de comunidades y negocios",
+                    "text_en": "Broaden community and business participation"
                   },
                   {
-                    "text_es": "Inserción comunitaria y municipal",
-                    "text_en": "Community and municipal engagement"
+                    "text_es": "Completar inventarios y validar límites y gobernanza",
+                    "text_en": "Complete inventories and confirm boundaries and governance"
                   },
                   {
-                    "text_es": "Inventario de activos relacionados a la identidad creativa o cultural",
-                    "text_en": "Inventory of assets tied to the creative or cultural identity"
+                    "text_es": "Crear marcas colectivas y promoción",
+                    "text_en": "Create shared brands and promotion"
                   },
                   {
-                    "text_es": "Desarrollo de marca colectiva y promoción",
-                    "text_en": "Shared brand development and promotion"
+                    "text_es": "Definir la designación",
+                    "text_en": "Settle the designation"
                   },
                   {
-                    "text_es": "Petición de designación. Vías legales de formalizar designación.",
-                    "text_en": "Designation request. Legal paths to formalize the designation."
+                    "text_es": "Buscar fondos para las primeras fases",
+                    "text_en": "Seek funding for the first phases"
                   }
                 ]
               }
@@ -729,8 +764,8 @@
       "board": {
         "kicker_es": "Community Innovation Hub · Región Este",
         "kicker_en": "Community Innovation Hub · Eastern Region",
-        "title_es": "Del deterioro a la operación",
-        "title_en": "From disrepair to reopening",
+        "title_es": "Guía para la reactivación del patrimonio cultural",
+        "title_en": "A guide to reactivating cultural heritage",
         "subtitle_es": "Una guía para reactivar y co-manejar los activos patrimoniales del Este",
         "subtitle_en": "A guide to reactivate and co-manage the East's heritage assets",
         "intro_es": [
@@ -942,13 +977,13 @@
                     "type": "text"
                   },
                   {
-                    "title_es": "Probada en un caso real, hecha para toda la región",
-                    "title_en": "Tested in a real case, made for the whole region",
+                    "title_es": "Nacida de un caso real, hecha para toda la región",
+                    "title_en": "Born from a real case, made for the whole region",
                     "text_es": [
-                      "**FPR lideró el estudio:** revisión de literatura local e internacional y más de 20 entrevistas con sector público, expertos, agencias culturales, residentes y posibles operadores."
+                      "**FPR lideró el estudio:** análisis de la Central Roig como caso de estudio, revisión de precedentes locales e internacionales y más de 20 entrevistas con sector público, expertos, agencias culturales, residentes y posibles operadores."
                     ],
                     "text_en": [
-                      "**FPR led the study:** a review of local and international literature and more than 20 interviews with the public sector, experts, cultural agencies, residents and potential operators."
+                      "**FPR led the study:** an analysis of Central Roig as a case study, a review of local and international precedents, and more than 20 interviews with the public sector, experts, cultural agencies, residents and potential operators."
                     ],
                     "type": "text"
                   }
@@ -1119,8 +1154,8 @@
                   {
                     "type": "icons",
                     "cols": 2,
-                    "title_es": "Difusión de la guía",
-                    "title_en": "Sharing the guide",
+                    "title_es": "Próximos pasos: publicar y difundir la guía",
+                    "title_en": "Next steps: publish and share the guide",
                     "items": [
                       {
                         "icon": "globe",
@@ -1135,24 +1170,24 @@
                         "tone": "yellow",
                         "title_es": "Video:",
                         "title_en": "Video:",
-                        "text_es": "la guía en minutos.",
-                        "text_en": "the guide in minutes."
+                        "text_es": "educativo: la guía en minutos.",
+                        "text_en": "an educational video: the guide in minutes."
                       },
                       {
                         "icon": "talk",
                         "tone": "green",
                         "title_es": "Talleres:",
                         "title_en": "Workshops:",
-                        "text_es": "diálogo entre actores.",
-                        "text_en": "dialogue among stakeholders."
+                        "text_es": "regionales, con diálogo entre actores.",
+                        "text_en": "across the region, with dialogue among stakeholders."
                       },
                       {
-                        "icon": "flag",
+                        "icon": "users",
                         "tone": "red",
-                        "title_es": "Piloto:",
-                        "title_en": "Pilot:",
-                        "text_es": "Yabucoa y Central Roig.",
-                        "text_en": "Yabucoa and Central Roig."
+                        "title_es": "Conversaciones:",
+                        "title_en": "Conversations:",
+                        "text_es": "entre municipios, agencias, comunidades y posibles operadores para reactivar activos.",
+                        "text_en": "among municipalities, agencies, communities and potential operators to reactivate assets."
                       }
                     ]
                   }
@@ -1594,10 +1629,10 @@
                     "kicker_es": "Ahora",
                     "kicker_en": "Now",
                     "text_es": [
-                      "**Completar y validar la línea base y el SAMF, y convertir sus resultados en herramientas prácticas de apoyo a decisiones,** con indicadores, perfiles, mapas y visualizaciones que permitan a municipios, agencias, comunidades y gestores identificar necesidades, orientar intervenciones y dar seguimiento a los activos a través del tiempo."
+                      "**Completar y validar la línea base y el SAMF, y convertir Asset Watch PR en una aplicación** con indicadores, perfiles, mapas y visualizaciones que permitan a municipios, agencias, comunidades y gestores identificar necesidades, orientar intervenciones y dar seguimiento a los activos a través del tiempo."
                     ],
                     "text_en": [
-                      "**Complete and validate the baseline and the SAMF, and turn their results into practical decision-support tools,** with indicators, profiles, maps and visualizations that help municipalities, agencies, communities and managers identify needs, guide interventions and track assets over time."
+                      "**Complete and validate the baseline and the SAMF, and turn Asset Watch PR into an application** with indicators, profiles, maps and visualizations that help municipalities, agencies, communities and managers identify needs, guide interventions and track assets over time."
                     ]
                   },
                   {
@@ -1605,10 +1640,10 @@
                     "kicker_es": "Fase posterior",
                     "kicker_en": "Later phase",
                     "text_es": [
-                      "Una fase posterior puede ampliar esta capacidad incorporando **análisis económicos y financieros** que relacionen las necesidades de mantenimiento e inversión con las fuentes de financiamiento, la capacidad operativa y el potencial de generación de valor."
+                      "Después, la aplicación puede incorporar progresivamente **análisis de inversión, financiamiento y generación de valor** que relacionen las necesidades de mantenimiento e inversión con las fuentes de financiamiento y la capacidad operativa."
                     ],
                     "text_en": [
-                      "A later phase can expand this capacity by adding **economic and financial analysis** that links maintenance and investment needs with funding sources, operating capacity and the potential to create value."
+                      "Later, the application can gradually add **investment, funding and value-creation analysis** that links maintenance and investment needs with funding sources and operating capacity."
                     ]
                   }
                 ]
@@ -2088,8 +2123,8 @@
                     "tone": "yellow",
                     "title_es": "Alianzas",
                     "title_en": "Partnerships",
-                    "text_es": "Diálogo con ATI, el Negociado de Transporte, agencias federales y municipios.",
-                    "text_en": "Conversations with ATI (the Integrated Transportation Authority), the Transportation Bureau, federal agencies and municipalities."
+                    "text_es": "Diálogo con ATI, el Negociado de Transporte, agencias federales, municipios y proveedores de tecnología MaaS sobre integración de servicios, regulación y datos.",
+                    "text_en": "Conversations with ATI (the Integrated Transportation Authority), the Transportation Bureau, federal agencies, municipalities and MaaS technology providers on service integration, regulation and data."
                   },
                   {
                     "icon": "scale",
@@ -2750,6 +2785,77 @@
                 ]
               }
             ]
+          },
+          {
+            "label_es": "El avance",
+            "label_en": "Progress",
+            "tone": "green",
+            "title_es": "Lo que se ha logrado",
+            "title_en": "What has been done",
+            "blocks": [
+              {
+                "type": "icons",
+                "cols": 3,
+                "items": [
+                  {
+                    "icon": "sitemap",
+                    "tone": "blue",
+                    "title_es": "Diseño institucional",
+                    "title_en": "Institutional design",
+                    "text_es": "Un modelo con gobernanza multisectorial, funciones regionales y mecanismos de implementación y sostenibilidad.",
+                    "text_en": "A model with multisector governance, regional functions, and mechanisms for implementation and sustainability."
+                  },
+                  {
+                    "icon": "chat",
+                    "tone": "yellow",
+                    "title_es": "Diálogo y refinamiento",
+                    "title_en": "Dialogue and refinement",
+                    "text_es": "La consulta con actores regionales validó la necesidad del CDERE y fortaleció su diseño en autonomía municipal, representación territorial y participación multisectorial.",
+                    "text_en": "Consultation with regional stakeholders confirmed the need for CDERE and strengthened its design on municipal autonomy, territorial representation and multisector participation."
+                  },
+                  {
+                    "icon": "scale",
+                    "tone": "red",
+                    "title_es": "Propuesta legislativa",
+                    "title_en": "Legislative proposal",
+                    "text_es": "El **Proyecto de la Cámara 862** propuso formalizar el CDERE y definió su gobernanza, su representación y sus áreas de acción: movilidad, activos regionales, desarrollo empresarial, talento, innovación y planificación.",
+                    "text_en": "**House Bill 862** proposed formalizing CDERE and defined its governance, representation and areas of action: mobility, regional assets, business development, talent, innovation and planning."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label_es": "Lo que viene",
+            "label_en": "What's next",
+            "tone": "navy",
+            "title_es": "Próximos pasos",
+            "title_en": "Next steps",
+            "blocks": [
+              {
+                "type": "steps",
+                "items": [
+                  {
+                    "title_es": "Lograr acuerdos",
+                    "title_en": "Reach agreements",
+                    "text_es": "entre municipios y sectores sobre las prioridades y la gobernanza del CDERE.",
+                    "text_en": "among municipalities and sectors on CDERE's priorities and governance."
+                  },
+                  {
+                    "title_es": "Identificar",
+                    "title_en": "Identify",
+                    "text_es": "los proyectos iniciales y su financiamiento.",
+                    "text_en": "the first projects and their funding."
+                  },
+                  {
+                    "title_es": "Trazar la ruta de implementación",
+                    "title_en": "Map the path to implementation",
+                    "text_es": "con respaldo regional.",
+                    "text_en": "with regional support."
+                  }
+                ]
+              }
+            ]
           }
         ],
         "closing_es": "Un Este que planifica junto, con continuidad más allá de los ciclos políticos.",
@@ -3000,6 +3106,12 @@
                   }
                 ]
               }
+            ],
+            "text_es": [
+              "FPR articula la iniciativa regional. **Inter Fajardo** diseña la programación técnica y los instrumentos, y da asistencia directa a los negocios con un modelo de aprendizaje-servicio."
+            ],
+            "text_en": [
+              "FPR leads the regional initiative. **Inter Fajardo** designs the technical program and tools, and gives businesses direct assistance through a service-learning model."
             ]
           },
           {
@@ -3113,6 +3225,97 @@
                 "type": "note",
                 "text_es": "Las cifras proyectadas aún no se han medido en Puerto Rico.",
                 "text_en": "The projected figures have not yet been measured in Puerto Rico."
+              }
+            ]
+          },
+          {
+            "label_es": "El avance",
+            "label_en": "Progress",
+            "tone": "green",
+            "title_es": "Lo que se ha logrado",
+            "title_en": "What has been done",
+            "blocks": [
+              {
+                "type": "icons",
+                "cols": 2,
+                "items": [
+                  {
+                    "icon": "landmark",
+                    "tone": "blue",
+                    "title_es": "Profesionalización municipal",
+                    "title_en": "Professional development for municipalities",
+                    "text_es": "Formación y certificación profesional en gestión de destinos y planificación turística, que culmina en una estrategia para cada municipio.",
+                    "text_en": "Professional training and certification in destination management and tourism planning, ending in a strategy for each municipality."
+                  },
+                  {
+                    "icon": "chart",
+                    "tone": "yellow",
+                    "title_es": "Línea base",
+                    "title_en": "Baseline",
+                    "text_es": "Diseño y despliegue de un instrumento para identificar las necesidades de los negocios, los patrones de los visitantes y las oportunidades para fortalecer la oferta.",
+                    "text_en": "Design and rollout of a tool to identify business needs, visitor patterns and opportunities to strengthen what the region offers."
+                  },
+                  {
+                    "icon": "star",
+                    "tone": "green",
+                    "title_es": "Servicio y calidad",
+                    "title_en": "Service and quality",
+                    "text_es": "Formación y certificación de 30 horas en servicio al cliente y calidad.",
+                    "text_en": "30-hour training and certification in customer service and quality."
+                  },
+                  {
+                    "icon": "grad",
+                    "tone": "red",
+                    "title_es": "Apoyo directo a negocios",
+                    "title_en": "Direct support for businesses",
+                    "text_es": "Modelo de aprendizaje-servicio para que estudiantes de Inter Fajardo apoyen directamente a negocios turísticos.",
+                    "text_en": "A service-learning model so Inter Fajardo students can support tourism businesses directly."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label_es": "Lo que viene",
+            "label_en": "What's next",
+            "tone": "navy",
+            "title_es": "Próximos pasos",
+            "title_en": "Next steps",
+            "blocks": [
+              {
+                "type": "steps",
+                "items": [
+                  {
+                    "title_es": "Establecer la línea base.",
+                    "title_en": "Set the baseline."
+                  },
+                  {
+                    "title_es": "Completar la programación",
+                    "title_en": "Complete the program",
+                    "text_es": "con Inter Fajardo.",
+                    "text_en": "with Inter Fajardo."
+                  },
+                  {
+                    "title_es": "Alinear esfuerzos",
+                    "title_en": "Align efforts",
+                    "text_es": "con la Compañía de Turismo y Discover Puerto Rico.",
+                    "text_en": "with the Puerto Rico Tourism Company and Discover Puerto Rico."
+                  },
+                  {
+                    "title_es": "Asegurar recursos.",
+                    "title_en": "Secure resources."
+                  },
+                  {
+                    "title_es": "Seleccionar participantes:",
+                    "title_en": "Select participants:",
+                    "text_es": "municipios y negocios.",
+                    "text_en": "municipalities and businesses."
+                  },
+                  {
+                    "title_es": "Lanzar la primera cohorte.",
+                    "title_en": "Launch the first cohort."
+                  }
+                ]
               }
             ]
           }

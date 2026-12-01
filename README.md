@@ -12,7 +12,7 @@ Los QR impresos usan estos identificadores. No los cambies después de imprimir:
 | # | Iniciativa | `id` |
 |---|---|---|
 | 1 | Ruta Patrimonial del Azúcar | `ruta-azucar` |
-| 2 | Distrito Cultural de Humacao y Distrito Creativo de Luquillo | `humacao-luquillo` |
+| 2 | Distritos Culturales y Creativos del Este (Humacao y Luquillo) | `humacao-luquillo` |
 | 3 | Guía para reactivar activos patrimoniales (caso Central Roig) | `central-roig` |
 | 4 | Asset Watch PR (línea base) | `baseline` |
 | 5 | ERSV | `ersv` |
