@@ -3125,102 +3125,369 @@
       "id": "vepm",
       "group_es": "Economía del visitante",
       "group_en": "Visitor economy",
-      "name_es": "Modelo de Desempeño de la Economía del Visitante (VEPM)",
+      "name_es": "Modelo de Medición de la Economía del Visitante (VEPM)",
       "name_en": "Visitor Economy Performance Model (VEPM)",
-      "tagline_es": "Un modelo propio que mide cuánto gastan de verdad los visitantes en Puerto Rico.",
-      "tagline_en": "FPR's own model for measuring how much visitors really spend in Puerto Rico.",
-      "body_es": [
-        "El VEPM estima el tamaño real de la economía del visitante con datos de comportamiento, precios locales y categorías de gasto que las encuestas suelen pasar por alto.",
-        "Muestra que el sector es mucho mayor de lo que indican las estadísticas oficiales, y sirve para planificar infraestructura, empleo y mercadeo con mejores datos."
-      ],
-      "body_en": [
-        "The VEPM estimates the true size of the visitor economy using behavioral data, local prices and spending categories that surveys often miss.",
-        "It shows the sector is far larger than official statistics suggest, and helps plan infrastructure, jobs and marketing with better data."
-      ],
-      "chart": {
-        "title_es": "Gasto directo de visitantes no residentes (miles de millones de USD)",
-        "title_en": "Direct spending by nonresident visitors (billions of USD)",
-        "prefix": "$",
-        "suffix": "B",
-        "data": [
-          {
-            "label": "2014–15",
-            "value": 2.6
-          },
-          {
-            "label": "2024",
-            "value": 7.1
-          }
-        ],
-        "source": "FPR, Visitor Economy Performance 2025"
-      },
-      "stats": [
-        {
-          "value": "5.3M",
-          "label_es": "visitantes no residentes con pernocta en 2024",
-          "label_en": "overnight nonresident visitors in 2024",
-          "source": "FPR, VEP 2025"
-        },
-        {
-          "value": "$15 mil millones+",
-          "label_es": "en ingresos totales de la economía del visitante en 2024, con efectos indirectos",
-          "label_en": "in total visitor-economy revenue in 2024, with indirect effects",
-          "source": "FPR, VEP Short-Form 2025"
-        },
-        {
-          "value": "$264",
-          "label_es": "gasto diario promedio de cada visitante no residente en 2024 (estimado de $280 en 2025)",
-          "label_en": "average daily spending per nonresident visitor in 2024 ($280 estimated for 2025)",
-          "source": "FPR, VEP Short-Form 2025"
-        },
-        {
-          "value": "$3.9 mil millones",
-          "label_es": "en gasto de residentes que hacen turismo local en 2024",
-          "label_en": "in spending by residents traveling within the island in 2024",
-          "source": "Tourism Economics, en FPR VEP 2025"
-        }
-      ],
       "presenters": "Kailee McCutchan",
       "link": {
         "url": "https://foundationforpuertorico.org/en/visitor-economy-performance-model/",
         "label_es": "Informe completo (en inglés)",
         "label_en": "Full report"
       },
-      "challenge_es": "Las encuestas oficiales de visitantes dependen de la memoria de quien viaja y no recogen categorías enteras de gasto, como cargos, estacionamiento, vida nocturna, aplicaciones y propinas. Además, los controles migratorios no distinguen a los visitantes de los residentes que regresan. El resultado es que se subestima el sector y los municipios, los inversionistas y las agencias planifican con datos incompletos.",
-      "approach_es": [
-        "Cuenta los visitantes de afuera a partir de varias fuentes: movimiento de pasajeros, datos de hospedaje y encuestas.",
-        "Separa a los visitantes por dónde se hospedan (hoteles, alquileres a corto plazo, familiares y amigos) y por ingreso del hogar.",
-        "Calcula el gasto con precios locales actuales en muchas categorías, en vez de depender de lo que la gente recuerda.",
-        "Publica sus supuestos y compara los resultados con fuentes independientes, como la Balanza de Pagos, Tourism Economics y datos de Hawái y Cancún.",
-        "Estima también cuánto del ingreso se queda en la isla, según el tipo de hospedaje."
-      ],
-      "progress_es": [
-        "2016: FPR presentó el marco «2+2=7»: dos millones más de visitantes, dos días más de estadía y $7 mil millones adicionales en gasto.",
-        "2024: la meta se cumplió. Puerto Rico recibió 5.3 millones de visitantes no residentes, que se quedaron 5 noches en promedio.",
-        "Fines de 2025: FPR publicó el informe del modelo, con un resumen público y el estudio completo."
-      ],
-      "next_es": [
-        "Construir una infraestructura digital que actualice el modelo de forma continua y sirva como base de conocimiento para quienes planifican el destino.",
-        "Impulsar encuestas de visitantes más modernas, con diarios de gasto y una pregunta sobre la diáspora, y una Cuenta Satélite de Turismo."
-      ],
-      "challenge_en": "Official visitor surveys rely on travelers' memory and miss whole spending categories, such as fees, parking, nightlife, apps and tips. Immigration controls also cannot tell visitors from returning residents. The result is that the sector is undercounted, and municipalities, investors and agencies plan with incomplete data.",
-      "approach_en": [
-        "Counts outside visitors from several sources: passenger movements, lodging data and surveys.",
-        "Segments visitors by where they stay (hotels, short-term rentals, friends and family) and by household income.",
-        "Calculates spending using current local prices across many categories, instead of relying on what people recall.",
-        "Publishes its assumptions and checks results against independent sources, such as the Balance of Payments, Tourism Economics and data from Hawaii and Cancún.",
-        "Also estimates how much of the income stays on the island, by type of lodging."
-      ],
-      "progress_en": [
-        "2016: FPR introduced the '2+2=7' framework: two million more visitors, two more days of stay and $7 billion in added spending.",
-        "2024: the goal was met. Puerto Rico received 5.3 million nonresident visitors, who stayed 5 nights on average.",
-        "Late 2025: FPR published the model report, with a public summary and the full study."
-      ],
-      "next_en": [
-        "Build digital infrastructure that updates the model continuously and serves as a knowledge base for destination planners.",
-        "Push for more modern visitor surveys, with spending diaries and a diaspora question, and a Tourism Satellite Account."
-      ],
-      "form_choice": "VEPM"
+      "form_choice": "VEPM",
+      "board": {
+        "style": "brand",
+        "title_es": "Modelo de Medición de la ==Economía del Visitante==",
+        "title_en": "Visitor Economy ==Performance Model==",
+        "subtitle_es": "Desempeño de la Economía del Visitante · 2026",
+        "subtitle_en": "Visitor Economy Performance · 2026",
+        "sections": [
+          {
+            "columns": [
+              {
+                "title_es": "¿Qué es el VEPM?",
+                "title_en": "What is the VEPM?",
+                "text_es": [
+                  "El Modelo de la Economía del Visitante (VEPM), desarrollado por Foundation for Puerto Rico, mide el impacto económico de la actividad de visitantes en Puerto Rico. Modela el comportamiento de los visitantes según su tipo de alojamiento y sus patrones de gasto por nivel de ingreso. Así, logra estimar cuánto gastan los visitantes, en qué lo gastan y qué sectores reciben esa actividad económica."
+                ],
+                "text_en": [
+                  "The Visitor Economy Performance Model (VEPM), developed by Foundation for Puerto Rico, measures the economic impact of visitor activity in Puerto Rico. It models visitor behavior by type of lodging and spending patterns by income level. That way, it estimates how much visitors spend, what they spend it on and which sectors receive that economic activity."
+                ]
+              },
+              {
+                "title_es": "¿Por qué es importante?",
+                "title_en": "Why does it matter?",
+                "text_es": [
+                  "Podemos ver cómo el dinero que gastan los visitantes se mueve por nuestra geografía: los trabajos que apoya y cuánto se queda en la isla. Esto le da a comunidades y *stakeholders* la información que necesitan para planificar e invertir para el beneficio de residentes y del desarrollo económico."
+                ],
+                "text_en": [
+                  "We can see how the money visitors spend moves across our geography: the jobs it supports and how much stays on the island. This gives communities and stakeholders the information they need to plan and invest for the benefit of residents and economic development."
+                ]
+              }
+            ]
+          },
+          {
+            "title_es": "Gasto total de visitantes",
+            "title_en": "Total visitor spending",
+            "blocks": [
+              {
+                "type": "highlight",
+                "tone": "blue",
+                "value_es": "$7.8B",
+                "value_en": "$7.8B",
+                "sub_es": "Gasto total de visitantes en 2026",
+                "sub_en": "Total visitor spending in 2026",
+                "list_title_es": "¿Cómo llegamos aquí?",
+                "list_title_en": "How do we get there?",
+                "items_es": [
+                  "**5.7M** visitantes que pernoctan",
+                  "**12.6M** noches de alojamiento vendidas",
+                  "**$272.87** de gasto diario promedio"
+                ],
+                "items_en": [
+                  "**5.7M** overnight visitors",
+                  "**12.6M** lodging nights sold",
+                  "**$272.87** in average daily spending"
+                ]
+              },
+              {
+                "type": "note",
+                "text_es": "El número de visitantes que pernoctan y las noches de alojamiento se calculan con datos de demanda de Discover Puerto Rico y AirDNA.",
+                "text_en": "The number of overnight visitors and lodging nights are calculated with demand data from Discover Puerto Rico and AirDNA."
+              }
+            ]
+          },
+          {
+            "title_es": "¿En qué gastan los ==visitantes==?",
+            "title_en": "What do ==visitors== spend on?",
+            "blocks": [
+              {
+                "type": "donut",
+                "prefix": "$",
+                "value_es": "$273",
+                "value_en": "$273",
+                "center_es": "Por visitante, por día",
+                "center_en": "Per visitor, per day",
+                "col_es": "Por día",
+                "col_en": "Per day",
+                "items": [
+                  {
+                    "label_es": "Experiencias turísticas",
+                    "label_en": "Tourism experiences",
+                    "value": 81.63,
+                    "color": "#338CB3"
+                  },
+                  {
+                    "label_es": "Alojamiento",
+                    "label_en": "Lodging",
+                    "value": 70.34,
+                    "color": "#FFA600"
+                  },
+                  {
+                    "label_es": "Comida y bebidas",
+                    "label_en": "Food and drink",
+                    "value": 52.89,
+                    "color": "#A6BF33"
+                  },
+                  {
+                    "label_es": "Transportación",
+                    "label_en": "Transportation",
+                    "value": 22.64,
+                    "color": "#FF4D38"
+                  },
+                  {
+                    "label_es": "Venta al por menor y compras",
+                    "label_en": "Retail and shopping",
+                    "value": 20.01,
+                    "color": "#1F3F55"
+                  },
+                  {
+                    "label_es": "Juegos de apuestas y casinos",
+                    "label_en": "Gaming and casinos",
+                    "value": 7.01,
+                    "color": "#FFD966"
+                  },
+                  {
+                    "label_es": "Negocios y educación",
+                    "label_en": "Business and education",
+                    "value": 5.36,
+                    "color": "#5E7A2A"
+                  },
+                  {
+                    "label_es": "Esenciales y necesidades básicas",
+                    "label_en": "Essentials and basic needs",
+                    "value": 5.23,
+                    "color": "#F4A6A0"
+                  },
+                  {
+                    "label_es": "Misceláneo",
+                    "label_en": "Miscellaneous",
+                    "value": 3.94,
+                    "color": "#A6A6A6"
+                  },
+                  {
+                    "label_es": "Espectáculos, eventos y bodas",
+                    "label_en": "Shows, events and weddings",
+                    "value": 3.9,
+                    "color": "#8FCAE8"
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text_es": [
+                  "El gasto diario promedio por visitante se calcula con más de 60 categorías de gasto, cada una con una probabilidad de gasto según el ingreso promedio del hogar."
+                ],
+                "text_en": [
+                  "Average daily spending per visitor is calculated with more than 60 spending categories, each with a spending probability based on average household income."
+                ]
+              },
+              {
+                "type": "note",
+                "text_es": "Modelo de FPR Visitor Economy Performance, 2026. Solo visitantes que pernoctan; excluye pasajeros de crucero y tarifas de avión. Para las categorías de gasto, los precios se obtienen a partir de precios locales observados.",
+                "text_en": "FPR Visitor Economy Performance Model, 2026. Overnight visitors only; excludes cruise passengers and airfare. For spending categories, prices come from observed local prices."
+              }
+            ]
+          },
+          {
+            "title_es": "Lo que significa para ==Puerto Rico==",
+            "title_en": "What it means for ==Puerto Rico==",
+            "blocks": [
+              {
+                "type": "stats",
+                "style": "bar",
+                "items": [
+                  {
+                    "tone": "red",
+                    "value_es": "$17.3B",
+                    "value_en": "$17.3B",
+                    "label_es": "Impacto económico total",
+                    "label_en": "Total economic impact"
+                  },
+                  {
+                    "tone": "green",
+                    "value_es": "95K",
+                    "value_en": "95K",
+                    "label_es": "Empleos respaldados",
+                    "label_en": "Jobs supported"
+                  },
+                  {
+                    "tone": "yellow",
+                    "value_es": "$7.3B",
+                    "value_en": "$7.3B",
+                    "label_es": "Contribución al GDP",
+                    "label_en": "Contribution to GDP"
+                  }
+                ]
+              },
+              {
+                "type": "note",
+                "text_es": "El impacto económico total se calcula con el gasto total de visitantes del VEP multiplicado por el multiplicador de ventas de 1.67x de la Junta de Planificación de Puerto Rico (2017), más el gasto de los residentes locales. La cifra de empleos respaldados usa datos del Bureau of Labor Statistics y del Census Bureau para calcular empleos en las 10 industrias principales de la economía del visitante. El GDP usa la proporción de 74% de la tabla de Insumo-Producto 2017 de la Junta de Planificación para mostrar el valor añadido de la economía del visitante, equivalente a 5.6% del GDP de Puerto Rico.",
+                "text_en": "Total economic impact is calculated from VEP total visitor spending multiplied by the Puerto Rico Planning Board's 1.67x sales multiplier (2017), plus spending by local residents. The jobs supported figure uses Bureau of Labor Statistics and Census Bureau data to estimate jobs in the 10 main visitor-economy industries. GDP uses the 74% ratio from the Planning Board's 2017 Input-Output table to show the visitor economy's value added, equal to 5.6% of Puerto Rico's GDP."
+              }
+            ]
+          },
+          {
+            "title_es": "Una mirada al ==futuro==",
+            "title_en": "A look ==ahead==",
+            "text_es": [
+              "La economía del visitante muestra un crecimiento sostenido durante los últimos años y una recuperación sólida después de la pandemia. En 2024-2025 el gasto de visitantes creció un 7%. **Proyectamos que, entre 2026 y 2030, el gasto de los visitantes crecerá un 5% anual y el número de visitantes no residentes que pernoctan crecerá un 4% anual.**"
+            ],
+            "text_en": [
+              "The visitor economy shows sustained growth in recent years and a strong recovery after the pandemic. In 2024-2025 visitor spending grew 7%. **We project that, between 2026 and 2030, visitor spending will grow 5% a year and the number of overnight nonresident visitors will grow 4% a year.**"
+            ],
+            "blocks": [
+              {
+                "type": "chart",
+                "prefix": "$",
+                "suffix": "B",
+                "scale": 70,
+                "decimals": 1,
+                "title_es": "Economía del Visitante de Puerto Rico: gasto y llegadas de visitantes que pernoctan",
+                "title_en": "Puerto Rico's visitor economy: overnight visitor spending and arrivals",
+                "legend": [
+                  {
+                    "label_es": "Gasto de visitantes externos (miles de millones), con las llegadas bajo cada año",
+                    "label_en": "Outside visitor spending (billions), with arrivals under each year"
+                  },
+                  {
+                    "proj": true,
+                    "label_es": "Proyección",
+                    "label_en": "Projection"
+                  }
+                ],
+                "data": [
+                  {
+                    "label": "2014",
+                    "value": 3.6,
+                    "extra_es": "2.6M visitantes",
+                    "extra_en": "2.6M visitors"
+                  },
+                  {
+                    "label": "2015",
+                    "value": 3.9,
+                    "extra_es": "2.7M visitantes",
+                    "extra_en": "2.7M visitors"
+                  },
+                  {
+                    "label": "2016",
+                    "value": 4.0,
+                    "extra_es": "2.9M visitantes",
+                    "extra_en": "2.9M visitors"
+                  },
+                  {
+                    "label": "2017",
+                    "value": 3.5,
+                    "extra_es": "2.5M visitantes",
+                    "extra_en": "2.5M visitors"
+                  },
+                  {
+                    "label": "2018",
+                    "value": 3.5,
+                    "extra_es": "2.8M visitantes",
+                    "extra_en": "2.8M visitors"
+                  },
+                  {
+                    "label": "2019",
+                    "value": 4.1,
+                    "extra_es": "3.3M visitantes",
+                    "extra_en": "3.3M visitors"
+                  },
+                  {
+                    "label": "2020",
+                    "value": 2.4,
+                    "extra_es": "0.8M visitantes",
+                    "extra_en": "0.8M visitors"
+                  },
+                  {
+                    "label": "2021",
+                    "value": 4.6,
+                    "extra_es": "3.3M visitantes",
+                    "extra_en": "3.3M visitors"
+                  },
+                  {
+                    "label": "2022",
+                    "value": 5.4,
+                    "extra_es": "3.8M visitantes",
+                    "extra_en": "3.8M visitors"
+                  },
+                  {
+                    "label": "2023",
+                    "value": 6.6,
+                    "extra_es": "4.9M visitantes",
+                    "extra_en": "4.9M visitors"
+                  },
+                  {
+                    "label": "2024",
+                    "value": 7.1,
+                    "extra_es": "5.3M visitantes",
+                    "extra_en": "5.3M visitors"
+                  },
+                  {
+                    "label": "2025",
+                    "value": 7.6,
+                    "extra_es": "5.5M visitantes",
+                    "extra_en": "5.5M visitors"
+                  },
+                  {
+                    "label": "2026",
+                    "value": 7.8,
+                    "extra_es": "5.7M visitantes",
+                    "extra_en": "5.7M visitors",
+                    "proj": true
+                  },
+                  {
+                    "label": "2027",
+                    "value": 8.2,
+                    "extra_es": "5.9M visitantes",
+                    "extra_en": "5.9M visitors",
+                    "proj": true
+                  },
+                  {
+                    "label": "2028",
+                    "value": 8.6,
+                    "extra_es": "6.1M visitantes",
+                    "extra_en": "6.1M visitors",
+                    "proj": true
+                  },
+                  {
+                    "label": "2029",
+                    "value": 9.0,
+                    "extra_es": "6.4M visitantes",
+                    "extra_en": "6.4M visitors",
+                    "proj": true
+                  },
+                  {
+                    "label": "2030",
+                    "value": 9.5,
+                    "extra_es": "6.6M visitantes",
+                    "extra_en": "6.6M visitors",
+                    "proj": true
+                  }
+                ]
+              },
+              {
+                "type": "note",
+                "text_es": "Rendimiento interanual de llegadas y gasto de visitantes que pernoctan de 2014 a 2025, con proyecciones hasta 2030.",
+                "text_en": "Year-over-year arrivals and spending by overnight visitors from 2014 to 2025, with projections to 2030."
+              }
+            ]
+          }
+        ],
+        "cta": {
+          "tone": "yellow",
+          "action": "link",
+          "kicker_es": "Más información",
+          "kicker_en": "Learn more",
+          "title_es": "FPR Visitor Economy Performance Model Report, 2025",
+          "title_en": "FPR Visitor Economy Performance Model Report, 2025",
+          "text_es": "El informe con la metodología completa del modelo.",
+          "text_en": "The report with the model's full methodology.",
+          "button_es": "Ver el informe",
+          "button_en": "View the report"
+        },
+        "sources_es": "Foundation for Puerto Rico Visitor Economy Model, 2026. Puedes encontrar más información sobre la metodología en el FPR Visitor Economy Performance Model Report, 2025. Las proyecciones son estimaciones y los datos de 2026 no son finales porque todavía están en proceso de recopilación.",
+        "sources_en": "Foundation for Puerto Rico Visitor Economy Model, 2026. More on the methodology is in the FPR Visitor Economy Performance Model Report, 2025. Projections are estimates, and 2026 data are not final because they are still being collected."
+      }
     },
     {
       "id": "voluntariado",
@@ -3624,147 +3891,259 @@
       "group_en": "Artificial intelligence",
       "name_es": "PDFA: asistente de diseño y financiamiento de proyectos",
       "name_en": "PDFA: Project Design & Funding Assistant",
-      "tagline_es": "Inteligencia artificial que ayuda a convertir prioridades comunitarias en proyectos listos para buscar fondos.",
-      "tagline_en": "Artificial intelligence that helps turn community priorities into projects ready to seek funding.",
-      "body_es": [
-        "PDFA ayuda a municipios y organizaciones comunitarias a convertir las necesidades de sus planes en proyectos bien definidos y competitivos para obtener fondos.",
-        "Combina el conocimiento de FPR con inteligencia artificial para buscar oportunidades de financiamiento, evaluar si encajan y preparar borradores. Las personas siempre revisan y deciden. Su Grant Scanner vigila fuentes de fondos y avisa de oportunidades y fechas límite."
-      ],
-      "body_en": [
-        "PDFA helps municipalities and community organizations turn the needs in their plans into well-defined projects that can compete for funding.",
-        "It combines FPR's knowledge with artificial intelligence to scan funding opportunities, assess fit and prepare drafts. People always review and decide. Its Grant Scanner monitors funding sources and flags opportunities and deadlines."
-      ],
-      "steps": {
-        "title_es": "Cómo funciona",
-        "title_en": "How it works",
-        "items_es": [
-          "Aprender",
-          "Escanear",
-          "Emparejar",
-          "Diseñar",
-          "Solicitar",
-          "Dar seguimiento",
-          "Mejorar",
-          "Repetir"
-        ],
-        "items_en": [
-          "Learn",
-          "Scan",
-          "Match",
-          "Design",
-          "Apply",
-          "Follow up",
-          "Improve",
-          "Repeat"
-        ]
+      "image": {
+        "src": "assets/img/pdfa.jpg",
+        "alt_es": "Un ingeniero con casco y una residente revisan una tableta junto a un puente dañado sobre una quebrada, mientras vecinos señalan el área.",
+        "alt_en": "An engineer in a hard hat and a resident look at a tablet next to a damaged bridge over a creek, while neighbors point at the area."
       },
       "presenters": "Sally, Bea, Nihar Shard · con apoyo de Francis, Ricardo y Sarah",
-      "challenge_es": "Los municipios y las organizaciones comunitarias conocen sus necesidades, y muchas ya aparecen en planes de desarrollo económico, mitigación y resiliencia. El obstáculo está en el medio: definir el proyecto, entender la elegibilidad, alinearlo con los planes vigentes y redactar una propuesta competitiva. Hoy cada municipio requiere muchas horas de un grupo pequeño de especialistas de FPR, y ese equipo no alcanza para los 78 municipios.",
-      "approach_es": [
-        "Parte de las prioridades comunitarias y de los planes que ya existen, y las convierte en proyectos definidos.",
-        "Recorre un ciclo de ocho pasos: aprender, escanear, emparejar, diseñar, solicitar, dar seguimiento, mejorar y repetir.",
-        "El Grant Scanner vigila fuentes de fondos, resume las oportunidades, califica el encaje con las prioridades y envía un resumen semanal con fechas límite.",
-        "Prepara borradores de conceptos de proyecto, modelos lógicos, listas de requisitos y narrativas, con citas a sus fuentes.",
-        "Funciona en español y en inglés, ajusta las preguntas al nivel de experiencia de quien lo usa, y todo borrador requiere revisión de una persona."
-      ],
-      "progress_es": [
-        "En abril de 2026 FPR preparó una convocatoria a municipios para integrarse como pilotos, sin costo de participación.",
-        "Los flujos de trabajo iniciales y el Grant Scanner ya se prueban con trabajo real de búsqueda y preparación de propuestas.",
-        "En octubre de 2026 el proyecto se definió como una iniciativa con requisitos, usuarios y medidas de éxito."
-      ],
-      "next_es": [
-        "Comenzar con un piloto en uno a tres municipios de la Región Este que ya tienen acuerdos con FPR, y luego ampliar.",
-        "Conectar el Grant Scanner con los índices de planes municipales y comunitarios en un solo flujo de trabajo."
-      ],
-      "challenge_en": "Municipalities and community organizations know their needs, and many already appear in economic development, mitigation and resilience plans. The obstacle is in the middle: defining the project, understanding eligibility, aligning it with current plans and writing a competitive proposal. Today each municipality takes many hours from a small group of FPR specialists, and that team cannot reach all 78 municipalities.",
-      "approach_en": [
-        "It starts from community priorities and plans that already exist, and turns them into well-defined projects.",
-        "It follows an eight-step cycle: learn, scan, match, design, apply, follow up, improve and repeat.",
-        "The Grant Scanner monitors funding sources, summarizes opportunities, scores fit against priorities and sends a weekly digest with deadlines.",
-        "It prepares drafts of project concepts, logic models, requirement checklists and narratives, with citations to their sources.",
-        "It works in Spanish and English, adjusts its questions to the user's experience level, and every draft needs review by a person."
-      ],
-      "progress_en": [
-        "In April 2026 FPR prepared a call for municipalities to join as pilots, at no cost to participate.",
-        "The early workflows and the Grant Scanner are being tested on real funding search and proposal work.",
-        "In October 2026 the project was defined as an initiative with requirements, users and success measures."
-      ],
-      "next_en": [
-        "Start with a pilot in one to three Eastern Region municipalities that already have agreements with FPR, then scale.",
-        "Connect the Grant Scanner with the municipal and community plan indexes in one workflow."
-      ],
-      "form_choice": "PDFA"
+      "form_choice": "PDFA",
+      "board": {
+        "style": "brand",
+        "photo_top": true,
+        "title_es": "PDFA",
+        "title_en": "PDFA",
+        "subtitle_es": "Asistente de Diseño y Financiamiento de Proyectos",
+        "subtitle_en": "Project Design and Funding Assistant",
+        "sections": [
+          {
+            "columns": [
+              {
+                "title_es": "¿Qué es?",
+                "title_en": "What is it?",
+                "text_es": [
+                  "PDFA es un asistente de inteligencia artificial que ayuda a los municipios de Puerto Rico a convertir sus planes en proyectos con fondos.",
+                  "Ayuda al personal a diseñar el proyecto, encontrar el financiamiento adecuado y redactar y revisar la propuesta, en español o en inglés."
+                ],
+                "text_en": [
+                  "PDFA is an artificial intelligence assistant that helps Puerto Rico's municipalities turn their plans into funded projects.",
+                  "It helps staff design the project, find the right funding, and write and review the proposal, in Spanish or English."
+                ]
+              },
+              {
+                "title_es": "¿Por qué es importante?",
+                "title_en": "Why does it matter?",
+                "text_es": [
+                  "Mucho dinero para proyectos municipales se queda sin usar. En junio de 2025 venció un fondo estatal de $750 millones para adelantar fondos de reconstrucción, después de desembolsar solo $9.6 millones a tres municipios.",
+                  "Preparar una propuesta exige tiempo, experiencia y dominio del inglés que muchos equipos municipales no tienen. PDFA multiplica el conocimiento del equipo de fondos de FPR para que más municipios lleguen a esos recursos."
+                ],
+                "text_en": [
+                  "A lot of money for municipal projects goes unused. In June 2025, a $750 million state fund to advance reconstruction funds expired after paying out only $9.6 million to three municipalities.",
+                  "Preparing a proposal takes time, experience and a command of English that many municipal teams don't have. PDFA multiplies the knowledge of FPR's funding team so more municipalities can reach those resources."
+                ],
+                "note_es": "Fuente: Metro Puerto Rico y Centro de Periodismo Investigativo, 10 de julio de 2025.",
+                "note_en": "Source: Metro Puerto Rico and Centro de Periodismo Investigativo, July 10, 2025."
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "type": "photo",
+                "style": "wide bleed",
+                "src": "assets/img/pdfa-2.jpg",
+                "alt_es": "Una mujer y un hombre revisan en una computadora un borrador de propuesta de proyecto.",
+                "alt_en": "A woman and a man review a draft project proposal on a computer."
+              }
+            ]
+          },
+          {
+            "title_es": "¿Qué se ha logrado?",
+            "title_en": "What has been achieved?",
+            "blocks": [
+              {
+                "type": "icons",
+                "style": "rows",
+                "items": [
+                  {
+                    "icon": "file",
+                    "title_es": "Planes municipales al alcance",
+                    "title_en": "Municipal plans within reach",
+                    "text_es": "Los planes de recuperación de 15 municipios del Este, y los planes de mitigación de riesgos de 14 de ellos, ya están organizados para que PDFA los consulte.",
+                    "text_en": "The recovery plans of 15 Eastern municipalities, and the hazard mitigation plans of 14 of them, are already organized for PDFA to consult."
+                  },
+                  {
+                    "icon": "home",
+                    "title_es": "Planes comunitarios incluidos",
+                    "title_en": "Community plans included",
+                    "text_es": "PDFA también puede consultar los planes de resiliencia de 79 comunidades del programa WCRP.",
+                    "text_en": "PDFA can also consult the resilience plans of 79 communities in the WCRP program."
+                  },
+                  {
+                    "icon": "filedollar",
+                    "title_es": "Primeras pruebas",
+                    "title_en": "First tests",
+                    "text_es": "PDFA ya busca fondos, y prepara y revisa borradores de propuestas.",
+                    "text_en": "PDFA already searches for funding, and prepares and reviews draft proposals."
+                  },
+                  {
+                    "icon": "users",
+                    "title_es": "Diseñado con sus usuarios",
+                    "title_en": "Designed with its users",
+                    "text_es": "El equipo trabaja con el personal de fondos de FPR y con municipios para definir lo que PDFA debe resolver primero.",
+                    "text_en": "The team works with FPR's funding staff and with municipalities to define what PDFA should solve first."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "theme": "dark",
+            "layout": "side",
+            "title_es": "Próximos pasos",
+            "title_en": "Next steps",
+            "text_es": [
+              "**Piloto:** comenzar con 1 a 3 municipios del Este.",
+              "**Avisos a tiempo:** usar el Second Brain de FPR para detectar oportunidades de fondos antes de que cierren.",
+              "**Todo Puerto Rico:** llegar a los 78 municipios."
+            ],
+            "text_en": [
+              "**Pilot:** start with 1 to 3 Eastern municipalities.",
+              "**Timely alerts:** use FPR's Second Brain to spot funding opportunities before they close.",
+              "**All of Puerto Rico:** reach all 78 municipalities."
+            ]
+          }
+        ],
+        "cta": {
+          "tone": "yellow",
+          "action": "form",
+          "kicker_es": "Conoce más",
+          "kicker_en": "Learn more",
+          "title_es": "¿Quieres saber más sobre PDFA?",
+          "title_en": "Want to know more about PDFA?",
+          "text_es": "Déjanos tus datos y el equipo se comunicará contigo.",
+          "text_en": "Leave your details and the team will get in touch.",
+          "button_es": "Déjanos tus datos",
+          "button_en": "Stay in touch"
+        }
+      }
     },
     {
       "id": "second-brain",
       "group_es": "Inteligencia artificial",
       "group_en": "Artificial intelligence",
-      "name_es": "Second Brain",
-      "name_en": "Second Brain",
-      "tagline_es": "La memoria institucional de FPR: 15 años de conocimiento, listos para consultar.",
-      "tagline_en": "FPR's institutional memory: 15 years of knowledge, ready to consult.",
-      "body_es": [
-        "Second Brain reúne el conocimiento de FPR sobre reuniones, proyectos, planes y decisiones, hoy disperso en distintos sistemas, para responder preguntas como «qué se decidió y por qué».",
-        "Cada respuesta cita sus fuentes y las personas siguen al mando. La meta es que el conocimiento sobreviva a los cambios de personal y apoye mejores decisiones."
-      ],
-      "body_en": [
-        "Second Brain brings together FPR's knowledge from meetings, projects, plans and decisions, now scattered across systems, to answer questions like \"what was decided and why.\"",
-        "Every answer cites its sources and people stay in control. The goal is for knowledge to outlast staff changes and support better decisions."
-      ],
-      "steps": {
-        "title_es": "Cómo funciona",
-        "title_en": "How it works",
-        "items_es": [
-          "Reunir fuentes",
-          "Organizar",
-          "Preguntar",
-          "Responder con fuentes",
-          "Decidir"
-        ],
-        "items_en": [
-          "Gather sources",
-          "Organize",
-          "Ask",
-          "Answer with sources",
-          "Decide"
-        ]
+      "name_es": "Segundo Cerebro de FPR",
+      "name_en": "FPR Second Brain",
+      "image": {
+        "src": "assets/img/second-brain.jpg",
+        "alt_es": "Tres personas revisan juntas un álbum de fotos y documentos de archivo en una oficina con estantes de carpetas.",
+        "alt_en": "Three people look together at a photo album and archive documents in an office with shelves of binders."
       },
       "presenters": "Sarah, Andrew Solbjor · con apoyo de Francis y Ricardo",
-      "challenge_es": "Más de 15 años de conocimiento de campo de FPR están repartidos entre SharePoint, Teams, correos y la memoria de las personas. Los planes aprobados registran el resultado, pero casi nunca el proceso que llevó a él. Cuando un programa cierra, el personal que guarda esa memoria puede irse mientras las comunidades se quedan, y hoy no hay un solo lugar para preguntar cuál es el estado de un programa y qué se decidió.",
-      "approach_es": [
-        "Reúne reuniones, proyectos, planes, decisiones y relaciones con aliados provenientes de fuentes aprobadas.",
-        "Convierte las minutas de reuniones en notas estructuradas y lleva un registro de decisiones que anota qué se acordó y por qué.",
-        "Usa las búsquedas que FPR ya tiene sobre planes comunitarios de resiliencia y planes municipales, y un catálogo de iniciativas y proyectos.",
-        "Cada respuesta cita sus fuentes, y una persona revisa antes de actuar.",
-        "Respeta quién puede ver qué, funciona en español y en inglés, y guarda el conocimiento en formatos abiertos como Markdown para no depender de un solo proveedor."
-      ],
-      "progress_es": [
-        "Ya funcionan las búsquedas sobre los planes comunitarios de resiliencia del programa WCRP y sobre planes municipales.",
-        "Las minutas de reuniones se convierten en notas estructuradas y existe un registro de decisiones.",
-        "FPR cataloga sus iniciativas y proyectos en una herramienta propia de organización."
-      ],
-      "next_es": [
-        "Definir quiénes son las personas usuarias y qué puede ver cada una.",
-        "Decidir qué se guarda en la memoria institucional y qué se deja fuera, y cómo se mantiene actualizada."
-      ],
-      "challenge_en": "More than 15 years of FPR field knowledge is spread across SharePoint, Teams, email and people's heads. Approved plans record the outcome, but rarely the process behind it. When a program closes, the staff who hold that memory may leave while the communities stay, and today there is no single place to ask what the state of a program is and what was decided.",
-      "approach_en": [
-        "It brings together meetings, projects, plans, decisions and partner relationships from approved sources.",
-        "It turns meeting minutes into structured notes and keeps a decision log that records what was agreed and why.",
-        "It uses the searches FPR already has over community resilience plans and municipal plans, plus a catalog of initiatives and projects.",
-        "Every answer cites its sources, and a person reviews before acting.",
-        "It respects who can see what, works in Spanish and English, and keeps knowledge in open formats such as Markdown so FPR does not depend on one vendor."
-      ],
-      "progress_en": [
-        "Search already works over the community resilience plans from the WCRP program and over municipal plans.",
-        "Meeting minutes are turned into structured notes and a decision log exists.",
-        "FPR catalogs its initiatives and projects in its own organization tool."
-      ],
-      "next_en": [
-        "Define who the users are and what each person may see.",
-        "Decide what goes into institutional memory and what stays out, and how it stays current."
-      ],
-      "form_choice": "Second Brain"
+      "form_choice": "Second Brain",
+      "board": {
+        "style": "brand",
+        "photo_top": true,
+        "title_es": "Segundo Cerebro de FPR",
+        "title_en": "FPR Second Brain",
+        "subtitle_es": "Una memoria que anticipa",
+        "subtitle_en": "A memory that looks ahead",
+        "sections": [
+          {
+            "columns": [
+              {
+                "title_es": "¿Qué es?",
+                "title_en": "What is it?",
+                "text_es": [
+                  "Una memoria compartida para FPR. Reúne lo que nuestros equipos saben, hacen y deciden, para que cualquier persona pueda hacer preguntas en español o inglés y recibir respuestas basadas en fuentes verificables.",
+                  "Con el tiempo, también conectará los puntos, revelará nuevas ideas y destacará oportunidades para apoyar decisiones mejor informadas."
+                ],
+                "text_en": [
+                  "A shared memory for FPR. It brings together what our teams know, do and decide, so anyone can ask questions in Spanish or English and get answers based on verifiable sources.",
+                  "Over time, it will also connect the dots, surface new ideas and highlight opportunities to support better-informed decisions."
+                ]
+              },
+              {
+                "title_es": "¿Por qué es importante?",
+                "title_en": "Why does it matter?",
+                "text_es": [
+                  "FPR tiene 15 años de conocimiento institucional disperso en archivos, correos, notas de reuniones y en la memoria de las personas. Cuando alguien se va, parte del conocimiento suele irse con esa persona.",
+                  "El Segundo Cerebro reúne esta memoria colectiva y combina el conocimiento histórico con datos actuales para ayudarnos a entender cómo han evolucionado los proyectos y las iniciativas, preservar ideas valiosas y construir sobre lo que la organización ya ha aprendido."
+                ],
+                "text_en": [
+                  "FPR has 15 years of institutional knowledge scattered across files, emails, meeting notes and people's memories. When someone leaves, part of that knowledge often leaves with them.",
+                  "The Second Brain brings this collective memory together and combines historical knowledge with current data to help us understand how projects and initiatives have evolved, preserve valuable ideas and build on what the organization has already learned."
+                ]
+              }
+            ]
+          },
+          {
+            "blocks": [
+              {
+                "type": "photo",
+                "style": "wide bleed",
+                "src": "assets/img/second-brain-2.jpg",
+                "alt_es": "Una mujer y un hombre revisan un tablón con fotos antiguas, mapas, gráficas y notas.",
+                "alt_en": "A woman and a man look at a board with old photos, maps, charts and notes."
+              }
+            ]
+          },
+          {
+            "title_es": "¿Qué se ha logrado?",
+            "title_en": "What has been achieved?",
+            "blocks": [
+              {
+                "type": "icons",
+                "style": "rows",
+                "items": [
+                  {
+                    "icon": "database",
+                    "title_es": "Sistemas existentes conectados",
+                    "title_en": "Existing systems connected",
+                    "text_es": "El Observatorio de Datos (78 municipios), Muni-RAG (planes municipales), WCRP-RAG (62 planes comunitarios aprobados) y OrgArchitect (equipos y roles) están conectados, para que el cerebro pueda consultarlos directamente.",
+                    "text_en": "The Data Observatory (78 municipalities), Muni-RAG (municipal plans), WCRP-RAG (62 approved community plans) and OrgArchitect (teams and roles) are connected, so the brain can consult them directly."
+                  },
+                  {
+                    "icon": "chat",
+                    "title_es": "Equipos escuchados",
+                    "title_en": "Teams heard",
+                    "text_es": "Al 24 de noviembre, cinco conversaciones con equipos de FPR mostraron lo que el cerebro debe hacer: conservar el conocimiento cuando las personas se van, citar sus fuentes y dejar las decisiones en manos de las personas.",
+                    "text_en": "As of November 24, five conversations with FPR teams showed what the brain must do: keep knowledge when people leave, cite its sources and leave decisions in people's hands."
+                  },
+                  {
+                    "icon": "sitemap",
+                    "title_es": "Estructura definida",
+                    "title_en": "Structure defined",
+                    "text_es": "Los componentes se mapearon en una sola estructura: lo que entra, cómo se verifica y se clasifica, lo que el cerebro sabe y cómo las personas acceden a él. Se planifica acceso restringido para el material sensible.",
+                    "text_en": "The components were mapped into a single structure: what comes in, how it is verified and classified, what the brain knows and how people access it. Restricted access is planned for sensitive material."
+                  },
+                  {
+                    "icon": "lock",
+                    "title_es": "Un lugar seguro para los registros",
+                    "title_en": "A safe place for the records",
+                    "text_es": "TI recomienda guardar los registros del cerebro dentro del Microsoft 365 de FPR (SharePoint). Cada nueva fuente necesitará aprobación y aviso previo al personal.",
+                    "text_en": "IT recommends keeping the brain's records within FPR's Microsoft 365 (SharePoint). Each new source will need approval and advance notice to staff."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "theme": "dark",
+            "layout": "side",
+            "title_es": "Próximos pasos",
+            "title_en": "Next steps",
+            "text_es": [
+              "**En 6 a 12 meses:** conectar correo, reuniones y documentos con controles de acceso; probar una primera alerta temprana; y apoyar al PDFA como primera herramienta del cerebro. ==Las personas siempre deciden.=="
+            ],
+            "text_en": [
+              "**In 6 to 12 months:** connect email, meetings and documents with access controls; test a first early alert; and support PDFA as the brain's first tool. ==People always decide.=="
+            ]
+          }
+        ],
+        "cta": {
+          "tone": "yellow",
+          "action": "form",
+          "kicker_es": "Conoce más",
+          "kicker_en": "Learn more",
+          "title_es": "¿Quieres saber más sobre el Segundo Cerebro?",
+          "title_en": "Want to know more about the Second Brain?",
+          "text_es": "Déjanos tus datos y el equipo se comunicará contigo.",
+          "text_en": "Leave your details and the team will get in touch.",
+          "button_es": "Déjanos tus datos",
+          "button_en": "Stay in touch"
+        }
+      }
     },
     {
       "id": "pr-mos",

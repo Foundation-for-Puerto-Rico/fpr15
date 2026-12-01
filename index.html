@@ -62,6 +62,11 @@ figcaption{font-size:14px;color:var(--gray);margin-top:6px}
 .bar-track{position:relative;height:26px}
 .bar{height:100%;background:var(--blue);border-radius:0 4px 4px 0;min-width:2px}
 .bar-val{position:absolute;top:50%;transform:translateY(-50%);font-weight:700;font-size:14px;padding-left:6px;white-space:nowrap}
+.bar-row small{display:block;font-size:12px;color:var(--gray);line-height:1.2}
+.bar.proj{background:repeating-linear-gradient(135deg,#8FCAE8 0 6px,#B9DEF0 6px 12px)}
+.chart .lg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;margin:-4px 0 10px;color:var(--gray)}
+.chart .lg i{display:inline-block;width:14px;height:10px;border-radius:2px;background:var(--blue);margin-right:6px;vertical-align:0}
+.chart .lg i.proj{background:repeating-linear-gradient(135deg,#8FCAE8 0 3px,#B9DEF0 3px 6px)}
 .chart .src{font-size:13px;color:var(--gray);margin-top:10px}
 figure.logo img{max-width:220px;aspect-ratio:600/340;object-fit:contain;background:none}
 .steps{margin:20px 0;padding:16px;border:1px solid var(--gray-soft);border-radius:4px}
@@ -262,6 +267,33 @@ body{overflow-x:clip}
 .b-cta.t-red a{background:#fff;color:var(--red-700)}
 .b-src{font-size:12px;color:var(--gray);margin:20px 0 0;line-height:1.45}
 .board .meta{margin-top:24px}
+/* two headed columns (¿Qué es? / ¿Por qué es importante?) */
+.b-cols{display:grid;gap:8px 40px}
+@media (min-width:760px){.b-cols{grid-template-columns:1fr 1fr}.b-cols>div+div{border-left:1px solid var(--gray-soft);padding-left:40px}}
+.b-cols p{margin:0 0 12px}
+/* wide photo between sections */
+.b-photo.wide img{aspect-ratio:12/5}
+.b-photo.bleed{margin:0 -16px}.b-photo.bleed img{border-radius:0}
+@media (min-width:1072px){.b-photo.bleed{margin:0}.b-photo.bleed img{border-radius:10px}}
+/* achievement rows: icon, title, text on a light blue band */
+.ilist.rows{gap:10px}
+.ilist.rows li{background:#E5F3FA;border-radius:6px;padding:14px 18px;align-items:flex-start}
+.ilist.rows .ico{background:none;color:var(--blue-700);width:48px;height:48px}.ilist.rows .ico svg{width:34px;height:34px;stroke-width:1.6}
+.ilist.rows p{display:grid;gap:4px;flex:1}
+.ilist.rows .tt{color:var(--blue-700);font-size:18px;line-height:1.25}
+@media (min-width:760px){.ilist.rows li{align-items:center}.ilist.rows p{grid-template-columns:36% 1fr;gap:24px;align-items:center}.ilist.rows .tt+span{border-left:1px solid #B9DEF0;padding-left:24px}}
+/* donut with legend */
+.donut{display:grid;gap:24px;align-items:center}
+@media (min-width:760px){.donut{grid-template-columns:minmax(220px,38%) 1fr}}
+.donut .ring{position:relative;width:min(260px,100%);aspect-ratio:1;border-radius:50%;margin:0 auto}
+.donut .ring::after{content:"";position:absolute;inset:18%;border-radius:50%;background:var(--white)}
+.donut .ctr{position:absolute;inset:0;z-index:1;display:grid;place-content:center;text-align:center}
+.donut .ctr b{font-size:clamp(30px,5vw,40px);line-height:1}.donut .ctr span{font-size:13px;line-height:1.3;max-width:8.5em;margin:4px auto 0}
+.donut ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.donut li{display:grid;grid-template-columns:16px 1fr auto;gap:10px;align-items:center;font-size:15px;line-height:1.3;border-bottom:1px solid var(--gray-soft);padding-bottom:6px}
+.donut li i{width:16px;height:16px;border-radius:3px}
+.donut li b{font-variant-numeric:tabular-nums}
+.donut .hd{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gray);text-align:right;border:0;display:block}
 @media (max-width:520px){body{font-size:16px}.lede,.tagline{font-size:17px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -292,14 +324,16 @@ body{overflow-x:clip}
   function chart(c) {
     if (!c || !c.data?.length) return "";
     const max = Math.max(...c.data.map(d => d.value));
-    const fmt = v => (c.prefix || "") + v.toLocaleString(lang === "en" ? "en-US" : "es-PR") + (c.suffix || "");
+    const fmt = v => (c.prefix || "") + v.toLocaleString(lang === "en" ? "en-US" : "es-PR", c.decimals != null ? { minimumFractionDigits: c.decimals, maximumFractionDigits: c.decimals } : undefined) + (c.suffix || "");
     const lbl = d => t(d, "label") || d.label;
-    const summary = c.data.map(d => `${lbl(d)}: ${fmt(d.value)}`).join("; ");
+    const summary = c.data.map(d => `${lbl(d)}: ${fmt(d.value)}${t(d, "extra") ? ", " + t(d, "extra") : ""}`).join("; ");
+    // Optional per row: "proj" draws a projected (striped) bar; "extra" adds a second figure after the value.
+    const lg = c.legend ? `<div class="lg" aria-hidden="true">${c.legend.map(l => `<span><i${l.proj ? ' class="proj"' : ""}></i>${esc(t(l, "label"))}</span>`).join("")}</div>` : "";
     return `<div class="chart" role="img" aria-label="${esc(t(c, "title"))}. ${esc(summary)}">
-      <h3>${esc(t(c, "title"))}</h3>
-      ${c.data.map(d => `<div class="bar-row" aria-hidden="true"><span>${esc(lbl(d))}</span>
-        <div class="bar-track"><div class="bar" style="width:${(d.value / max * 78).toFixed(1)}%"></div>
-        <span class="bar-val" style="left:${(d.value / max * 78).toFixed(1)}%">${esc(fmt(d.value))}</span></div></div>`).join("")}
+      <h3>${esc(t(c, "title"))}</h3>${lg}
+      ${c.data.map(d => `<div class="bar-row" aria-hidden="true"><span>${esc(lbl(d))}${t(d, "extra") ? `<small>${esc(t(d, "extra"))}</small>` : ""}</span>
+        <div class="bar-track"><div class="bar${d.proj ? " proj" : ""}" style="width:${(d.value / max * (c.scale || 78)).toFixed(1)}%"></div>
+        <span class="bar-val" style="left:${(d.value / max * (c.scale || 78)).toFixed(1)}%">${esc(fmt(d.value))}</span></div></div>`).join("")}
       ${c.source ? `<div class="src">${data.ui[lang].source}: ${esc(c.source)}</div>` : ""}
     </div>`;
   }
@@ -421,6 +455,9 @@ body{overflow-x:clip}
     dots:'<circle cx="6" cy="6" r="1.5"/><circle cx="12" cy="6" r="1.5"/><circle cx="6" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="18" cy="12" r="1.5"/><circle cx="6" cy="18" r="1.5"/>',
     diamond:'<path d="M12 2 22 12 12 22 2 12z"/>',
     chart:'<path d="M3 3v18h18M7 16v-3M12 16V9M17 16v-6"/>',
+    database:'<ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5M3 12a9 3 0 0 0 18 0"/>',
+    sitemap:'<rect x="9" y="2" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="16" y="16" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3M12 12V8"/>',
+    filedollar:'<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4M12 18v-1M12 11v-1M14 11h-2.5a1.5 1.5 0 0 0 0 3h1a1.5 1.5 0 0 1 0 3H10"/>',
     arrows:'<path d="M4 7h14l-3-3M4 12h16l-3-3M4 17h14l-3-3"/>'
   };
   // An icon name from ICONS, or "txt:1ª" for a short text badge.
@@ -436,7 +473,7 @@ body{overflow-x:clip}
     callout: b => `<div class="${cls("callout", tone(b).trim(), b.style)}">${head(b)}<p>${tx(b, "text")}</p></div>`,
     panel: b => `<div class="${cls("panel", tone(b).trim(), b.style)}">${head(b)}${paras(b)}${b.blocks ? `<div class="b-blocks">${blocks(b.blocks)}</div>` : ""}</div>`,
     row: b => `<div class="b-row"${b.cols ? ` style="--cols:${esc(b.cols)}"` : ""}>${(b.blocks || []).map(x => `<div>${blocks([x])}</div>`).join("")}</div>`,
-    photo: b => `<figure class="b-photo"><img src="${esc(b.src)}" alt="${esc(t(b, "alt"))}" loading="lazy" decoding="async">${t(b, "caption") ? `<figcaption>${esc(t(b, "caption"))}</figcaption>` : ""}</figure>`,
+    photo: b => `<figure class="${cls("b-photo", b.style)}"><img src="${esc(b.src)}" alt="${esc(t(b, "alt"))}" loading="lazy" decoding="async">${t(b, "caption") ? `<figcaption>${esc(t(b, "caption"))}</figcaption>` : ""}</figure>`,
     chart: b => chart(b),
     compare: b => {
       const side = (s, c) => `<div class="${cls("panel", c, tone(s).trim())}"><p class="kick">${tx(s, "label")}</p><ul class="${b.flow === false ? "" : "flow"}">${(s.items || []).map(x => `<li>${icon(x.icon)}<span>${tx(x, "text")}</span></li>`).join("")}</ul></div>`;
@@ -452,7 +489,15 @@ body{overflow-x:clip}
         ${t(c, "tag") ? `<span class="tag">${tx(c, "tag")}</span>` : ""}</div>`).join("")}</div>`,
     icons: b => head(b) + (b.style === "grid" || b.style === "center"
       ? `<ul class="${cls("igrid", b.style === "center" && "center")}">${(b.items || []).map(x => `<li class="${tone(x).trim()}">${icon(x.icon, b.solid ? "solid" : "")}${t(x, "title") ? `<span class="tt">${tx(x, "title")}</span>` : ""}${t(x, "text") ? `<p>${tx(x, "text")}</p>` : ""}</li>`).join("")}</ul>`
-      : `<ul class="${cls("ilist", b.cols === 2 && "c2", b.ruled && "ruled")}">${(b.items || []).map(x => `<li class="${cls(tone(x).trim(), x.wide && "wide")}">${icon(x.icon, b.solid ? "solid" : "")}<p>${t(x, "title") ? `<span class="tt">${tx(x, "title")}</span>` : ""}${tx(x, "text")}</p></li>`).join("")}</ul>`),
+      : `<ul class="${cls("ilist", b.cols === 2 && "c2", b.ruled && "ruled", b.style === "rows" && "rows")}">${(b.items || []).map(x => `<li class="${cls(tone(x).trim(), x.wide && "wide")}">${icon(x.icon, b.solid ? "solid" : "")}<p>${t(x, "title") ? `<span class="tt">${tx(x, "title")}</span>` : ""}${b.style === "rows" ? `<span>${tx(x, "text")}</span>` : tx(x, "text")}</p></li>`).join("")}</ul>`),
+    donut: b => {
+      const xs = b.items || [], sum = xs.reduce((a, x) => a + x.value, 0);
+      let at = 0;
+      const stops = xs.map(x => { const a = at; at += x.value / sum * 100; return `${x.color} ${a.toFixed(2)}% ${at.toFixed(2)}%`; }).join(",");
+      const fmt = v => (b.prefix || "") + v.toFixed(b.decimals ?? 2);
+      return head(b) + `<div class="donut"><div class="ring" style="background:conic-gradient(${stops})" aria-hidden="true"><div class="ctr"><b>${tx(b, "value")}</b><span>${tx(b, "center")}</span></div></div>
+        <ul>${t(b, "col") ? `<li class="hd">${tx(b, "col")}</li>` : ""}${xs.map(x => `<li><i style="background:${esc(x.color)}" aria-hidden="true"></i><span>${tx(x, "label")}</span><b>${esc(fmt(x.value))}</b></li>`).join("")}</ul></div>`;
+    },
     steps: b => head(b) + (b.style === "row" || b.style === "boxes"
       ? `<ol class="${cls("nrow", b.style === "boxes" && "boxes")}">${(b.items || []).map((x, n) => `<li class="t-${x.tone || ["blue", "yellow", "green", "red", "navy"][n % 5]}"><span>${t(x, "title") ? `<strong>${tx(x, "title")}</strong> ` : ""}${tx(x, "text")}</span></li>`).join("")}</ol>`
       : `<ol class="nsteps">${(b.items || []).map(x => `<li><p>${t(x, "title") ? `<strong>${tx(x, "title")}</strong> ` : ""}${tx(x, "text")}</p></li>`).join("")}</ol>`),
@@ -471,7 +516,8 @@ body{overflow-x:clip}
     const theme = s.theme ? (s.theme === "dark" ? " band dark" : ` band band-${s.theme}`) : "";
     const pill = t(s, "label") ? `<span class="pill t-${s.tone || "navy"}">${tx(s, "label")}</span><br>` : "";
     const title = t(s, "title") ? `<h3 class="b-h">${tx(s, "title")}</h3>` : "";
-    const body = (t(s, "lead") ? `<p class="b-leadp">${tx(s, "lead")}</p>` : "") + paras(s) + (s.blocks?.length ? `<div class="b-blocks">${blocks(s.blocks)}</div>` : "");
+    const cols = s.columns ? `<div class="b-cols">${s.columns.map(c => `<div><h3 class="b-h">${tx(c, "title")}</h3>${paras(c)}${t(c, "note") ? `<p class="b-note">${tx(c, "note")}</p>` : ""}</div>`).join("")}</div>` : "";
+    const body = (t(s, "lead") ? `<p class="b-leadp">${tx(s, "lead")}</p>` : "") + paras(s) + cols + (s.blocks?.length ? `<div class="b-blocks">${blocks(s.blocks)}</div>` : "");
     return `<section class="b-sec${theme}">${s.layout === "side" ? `${pill}<div class="b-side"><div>${title}</div><div>${body}</div></div>` : pill + title + body}</section>`;
   }
 
