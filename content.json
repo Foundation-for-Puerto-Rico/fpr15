@@ -708,8 +708,8 @@
     },
     {
       "id": "central-roig",
-      "group_es": "Itinerarios y clústers · Manejo de activos",
-      "group_en": "Itineraries and clusters · Asset management",
+      "group_es": "Manejo de activos",
+      "group_en": "Asset management",
       "name_es": "Guía para reactivar activos patrimoniales",
       "name_en": "Guide to reactivating heritage assets",
       "image": {
