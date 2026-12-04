@@ -458,8 +458,7 @@ body{overflow-x:clip}
       <section id="iniciativas" aria-labelledby="idx-h" style="scroll-margin-top:68px">
         <h2 class="groups" id="idx-h">${esc(ui.index)}</h2>
         ${cards(null)}
-      </section>
-      ${data.initiatives.filter(i => !i.hidden).map(i => article(i, false)).join("")}`;
+      </section>`;
     }
     document.getElementById("nav").innerHTML = `<a href="#iniciativas">${esc(ui.index)}</a><a href="https://foundationforpuertorico.org/${lang}/">foundationforpuertorico.org</a>`;
     document.getElementById("foot").innerHTML = `<img src="assets/fpr15-logo.webp" alt="Foundation for Puerto Rico, 15 años"><p>${esc(ui.footer)} · <a href="https://foundationforpuertorico.org/${lang}/">foundationforpuertorico.org</a></p>`;
