@@ -40,7 +40,7 @@ La página se actualiza en uno o dos minutos. Si la página deja de cargar despu
 
 Para quitar una iniciativa de la lista sin borrar su página, añade `"hidden": true,` debajo de su `"id"`. Su QR (`#id`) sigue abriendo la página. Hoy PR-MOS está así.
 
-Las fotos están en `assets/img/`. Usa solo fotos con permiso de publicación y comprímelas a unos 1200 px de ancho.
+Las fotos están en `assets/img/`. Hoy están ocultas: la primera línea de `content.json` dice `"photos": false`. Para mostrarlas otra vez, cámbiala a `"photos": true`. Usa solo fotos con permiso de publicación y comprímelas a unos 1200 px de ancho.
 
 ## Ver la página en tu computadora
 

@@ -6,7 +6,8 @@
 <meta name="robots" content="noindex">
 <title>Iniciativas FPR · 15 años</title>
 <meta name="description" content="Las iniciativas de Foundation for Puerto Rico presentadas en su 15 aniversario.">
-<link rel="icon" href="assets/fpr-logo.svg">
+<link rel="icon" href="assets/fpr15-icon.png">
+<link rel="apple-touch-icon" href="assets/fpr15-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
@@ -22,22 +23,71 @@ body{margin:0;background:var(--white);color:var(--charcoal);font:400 17px/1.55 v
 a{color:var(--blue-700)}
 a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 .wrap{max-width:1040px;margin:0 auto;padding:0 16px}
-header.top{position:sticky;top:0;z-index:5;background:var(--white);border-bottom:1px solid var(--gray-soft)}
-header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
-header.top img{height:34px;width:auto;display:block}
-.lang{display:flex;border:1px solid var(--charcoal);border-radius:4px;overflow:hidden}
-.lang button{font:600 14px var(--font);padding:6px 12px;border:0;background:var(--white);color:var(--charcoal);cursor:pointer}
+header.top{position:sticky;top:0;z-index:5;padding:10px 0;pointer-events:none}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px;max-width:1072px;background:rgba(255,255,255,.88);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid rgba(42,46,46,.06);border-radius:999px;box-shadow:0 6px 24px rgba(42,46,46,.08);padding:0 10px 0 22px;pointer-events:auto}
+@media (max-width:1100px){header.top{padding:10px 12px}}
+header.top .brand img{height:40px;width:auto;display:block}
+.nav{display:flex;gap:4px;margin-left:auto}
+.nav a{font-size:14px;font-weight:600;color:var(--charcoal);text-decoration:none;padding:8px 14px;border-radius:999px}
+.nav a:hover{background:var(--off)}
+@media (max-width:640px){.nav{display:none}}
+.lang{display:flex;gap:2px;background:var(--off);border-radius:999px;padding:3px}
+.lang button{font:700 13px var(--font);padding:7px 12px;border:0;border-radius:999px;background:transparent;color:var(--charcoal);cursor:pointer}
 .lang button[aria-pressed="true"]{background:var(--charcoal);color:var(--white)}
-.hero{padding:40px 0 28px;border-bottom:4px solid var(--red)}
+article.ini,#otras,#iniciativas{scroll-margin-top:92px!important}
+/* ===== Landing hero: soft brand gradients ===== */
+.hero{position:relative;margin:-80px calc(50% - 50vw) 0;padding:128px calc(50vw - 50%) 64px;overflow:hidden;
+  background:
+    linear-gradient(to bottom,transparent 70%,#fff),
+    radial-gradient(60% 70% at 8% 10%,rgba(51,140,179,.16),transparent 70%),
+    radial-gradient(55% 65% at 62% 18%,rgba(255,166,0,.26),transparent 70%),
+    radial-gradient(50% 60% at 96% 70%,rgba(255,77,56,.14),transparent 70%),
+    radial-gradient(55% 60% at 30% 100%,rgba(166,191,51,.20),transparent 70%),
+    #FFFBF4}
+.hero-grid{display:grid;gap:36px;align-items:center}
+@media (min-width:860px){.hero-grid{grid-template-columns:1.25fr 1fr}}
+.live{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;background:rgba(255,255,255,.85);border:1px solid rgba(42,46,46,.06);border-radius:999px;padding:6px 14px 6px 10px;margin:0 0 22px}
+.live::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px rgba(166,191,51,.25)}
+.hero h1{font-size:clamp(44px,8.4vw,84px);line-height:1;letter-spacing:-.025em;margin:0 0 22px}
+.hero h1 span{display:block}
+.hero h1 .acc{color:var(--red-700)}
+.hero .lede{font-size:clamp(17px,2vw,20px);max-width:34em;color:#3F4545}
+.hero-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;border:1px solid transparent}
+.btn.dark{background:var(--charcoal);color:#fff}
+.btn.dark:hover{background:#000}
+.btn.light{background:#fff;color:var(--charcoal);border-color:rgba(42,46,46,.1)}
+.btn.light:hover{background:var(--off)}
+.hero-side{display:grid;gap:12px}
+.hero-mark{background:rgba(255,255,255,.72);border:1px solid rgba(255,255,255,.9);border-radius:28px;padding:28px;display:grid;place-items:center;box-shadow:0 10px 40px rgba(42,46,46,.06)}
+.hero-mark img{width:min(260px,70%);height:auto;display:block}
+.hero-stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.hero-stats div{background:rgba(255,255,255,.72);border:1px solid rgba(255,255,255,.9);border-radius:20px;padding:16px 18px}
+.hero-stats b{display:block;font-size:30px;line-height:1.1;letter-spacing:-.01em}
+.hero-stats span{font-size:13px;color:var(--gray);line-height:1.3;display:block;margin-top:4px}
+.hero-stats .c1 b{color:var(--blue-700)}.hero-stats .c2 b{color:var(--red-700)}
+@media (max-width:859px){.hero-mark{display:none}}
+/* ===== Initiative index: soft gradient tiles by area ===== */
+#iniciativas{padding-top:8px}
 .kicker{font-weight:700;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--red-700);margin:0 0 8px}
 h1{font-size:clamp(30px,6vw,46px);line-height:1.1;margin:0 0 12px;letter-spacing:-.01em}
 .lede{font-size:19px;color:var(--charcoal);margin:0;max-width:640px}
-h2.groups{font-size:22px;margin:36px 0 4px}
-.index-group{margin:20px 0 0}
-.index-group h3{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gray);margin:0 0 8px}
-.cards{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
-.cards a{display:flex;gap:12px;align-items:center;padding:12px 14px;border:1px solid var(--gray-soft);border-left:4px solid var(--blue);border-radius:4px;text-decoration:none;color:var(--charcoal);background:var(--white);min-height:56px}
-.cards a:hover{background:var(--paper)}
+h2.groups{font-size:clamp(24px,3.4vw,32px);letter-spacing:-.01em;margin:48px 0 18px}
+.tiles{display:grid;gap:14px;grid-template-columns:1fr}
+@media (min-width:560px){.tiles{grid-template-columns:1fr 1fr}}
+@media (min-width:960px){.tiles{grid-template-columns:repeat(4,1fr)}}
+.index-group{border-radius:22px;padding:18px;display:flex;flex-direction:column;gap:12px;--g1:#FFE3DE;--g2:#FFF1EC;--gi:var(--red-700)}
+.index-group.g-yellow{--g1:#FFEBC2;--g2:#FFF7E6;--gi:#8A5200}
+.index-group.g-blue{--g1:#D3EAF5;--g2:#EEF7FB;--gi:var(--blue-700)}
+.index-group.g-green{--g1:#E6EFC4;--g2:#F5F9E8;--gi:#47560F}
+.index-group{background:linear-gradient(160deg,var(--g1),var(--g2))}
+.index-group h3{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:700;margin:0;color:var(--charcoal)}
+.index-group h3 i{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:#fff;color:var(--gi);font-style:normal}
+.index-group h3 svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.cards{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.cards a{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:12px 14px;border-radius:14px;text-decoration:none;color:var(--charcoal);background:rgba(255,255,255,.78);min-height:52px}
+.cards a::after{content:"\2192";color:var(--gi,var(--gray));font-weight:700}
+.cards a:hover{background:#fff}
 .cards .name{font-weight:600;font-size:15px;line-height:1.3}
 article.ini{padding:44px 0 36px;border-top:1px solid var(--gray-soft);scroll-margin-top:68px}
 article.ini.solo{padding-top:28px;border-top:0}
@@ -98,7 +148,7 @@ figure.logo img{max-width:220px;aspect-ratio:600/340;object-fit:contain;backgrou
 .cta:hover,.cta:focus-visible{background:var(--charcoal);color:#fff}
 .back{display:inline-block;margin-top:18px;font-weight:600;font-size:15px}
 footer{border-top:4px solid var(--red);margin-top:40px;padding:28px 0 48px;font-size:15px;color:var(--gray)}
-footer img{height:30px;width:auto;margin-bottom:10px}
+footer img{height:56px;width:auto;margin-bottom:10px}
 .noscript{padding:24px 0}
 /* ===== Boards: initiative pages laid out like the printed dBoards ===== */
 body{overflow-x:clip}
@@ -110,13 +160,8 @@ body{overflow-x:clip}
 .t-charcoal{--c:var(--charcoal);--cd:var(--charcoal);--cl:var(--off)}
 .board{position:relative;padding-top:8px}
 .board .acc{color:var(--red-700)}
-.b-deco{position:absolute;top:-8px;right:-16px;width:120px;height:120px;pointer-events:none;overflow:hidden}
-.b-deco::before{content:"";position:absolute;top:-40px;right:-30px;width:110px;height:110px;border-radius:50%;background:var(--blue)}
-.b-deco::after{content:"";position:absolute;top:18px;right:-34px;width:84px;height:84px;border-radius:50%;background:var(--yellow)}
-.board.brand .b-deco{display:none}
-.b-kicker{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gray);margin:0 0 6px;padding-right:90px}
-.board .b-title{font-size:clamp(30px,6.4vw,54px);font-weight:700;line-height:1.05;letter-spacing:-.015em;margin:0;padding-right:70px}
-.board.brand .b-title{padding-right:0}
+.b-kicker{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gray);margin:0 0 6px}
+.board .b-title{font-size:clamp(30px,6.4vw,54px);font-weight:700;line-height:1.05;letter-spacing:-.015em;margin:0}
 .board .b-title .acc{color:var(--red)}
 .board.hub .b-title{border-bottom:4px solid var(--red);padding-bottom:12px}
 .b-sub{font-size:clamp(18px,2.6vw,23px);font-weight:700;color:var(--red-700);line-height:1.3;margin:14px 0 0}
@@ -257,16 +302,16 @@ body{overflow-x:clip}
 .waffle i.on{background:var(--c)}
 .waffle.ten{grid-template-columns:repeat(10,12px);gap:5px;max-width:none}.waffle.ten i{border-radius:50%}
 /* closing, call to action, sources */
-.b-closing{margin:44px 0 0;border-top:4px solid var(--red);background:var(--off);padding:22px 20px;font-size:clamp(20px,3vw,26px);font-weight:700;line-height:1.3;border-radius:0 0 10px 10px}
-.b-cta{margin:36px 0 0;border-radius:18px;padding:24px;background:var(--c,var(--yellow));color:var(--charcoal)}
+.board .b-closing{margin:24px 0 0;border-left:5px solid var(--red);background:var(--off);padding:24px 28px;font-size:clamp(20px,3vw,26px);font-weight:700;line-height:1.3;border-radius:0 18px 18px 0}
+.b-cta{margin:44px 0 0;border-radius:18px;padding:28px;background:var(--c,var(--yellow));color:var(--charcoal)}
 .b-cta.t-red{background:linear-gradient(90deg,var(--red-700),#E03220);color:#fff}
 .b-cta .kick{color:inherit}
-.b-cta h3{font-size:clamp(22px,3.6vw,32px);margin:0 0 6px;line-height:1.15}
+.b-cta h3{font-size:clamp(22px,3.6vw,32px);margin:0 0 10px;line-height:1.15}
 .b-cta p{margin:0 0 14px}
-.b-cta a{display:inline-block;padding:10px 18px;border-radius:999px;background:var(--charcoal);color:#fff;font-weight:700;text-decoration:none}
+.b-cta a{display:inline-block;margin-top:10px;padding:10px 18px;border-radius:999px;background:var(--charcoal);color:#fff;font-weight:700;text-decoration:none}
 .b-cta.t-red a{background:#fff;color:var(--red-700)}
 .b-src{font-size:12px;color:var(--gray);margin:20px 0 0;line-height:1.45}
-.board .meta{margin-top:24px}
+.board .meta{margin-top:32px}
 /* two headed columns (¿Qué es? / ¿Por qué es importante?) */
 .b-cols{display:grid;gap:8px 40px}
 @media (min-width:760px){.b-cols{grid-template-columns:1fr 1fr}.b-cols>div+div{border-left:1px solid var(--gray-soft);padding-left:40px}}
@@ -300,7 +345,8 @@ body{overflow-x:clip}
 </head>
 <body>
 <header class="top"><div class="wrap">
-  <a href="#inicio" aria-label="Foundation for Puerto Rico"><img src="assets/fpr-logo.svg" alt="Foundation for Puerto Rico"></a>
+  <a class="brand" href="#inicio"><img src="assets/fpr15-logo.webp" alt="Foundation for Puerto Rico, 15 años" width="1000" height="427"></a>
+  <nav class="nav" id="nav" aria-label="Secciones"></nav>
   <div class="lang" role="group" aria-label="Idioma / Language">
     <button type="button" data-lang="es" aria-pressed="true">ES</button>
     <button type="button" data-lang="en" aria-pressed="false">EN</button>
@@ -338,6 +384,9 @@ body{overflow-x:clip}
     </div>`;
   }
 
+  // "photos": false in content.json hides every initiative photo; the files and captions stay for later.
+  const showPhotos = () => data.photos !== false;
+
   // The initiative named in the URL hash (#vepm), or null for the full page.
   const focusId = () => {
     const id = decodeURIComponent(location.hash.slice(1));
@@ -346,14 +395,19 @@ body{overflow-x:clip}
 
   // Index cards grouped by area, leaving out the initiative with id `skip`.
   // Initiatives with "hidden": true keep their own page (#id) but appear in no list.
+  // Each area gets a soft tile; colors cycle through the four brand hues.
+  const TILE = ["red", "yellow", "blue", "green"];
+  // Icon per area, keyed by its Spanish name; a new area gets the star.
+  const GROUP_ICON = {"Itinerarios y clústers": "map", "Manejo de activos": "landmark", "Visión estratégica": "compass", "Transportación y movilidad": "bus", "Gobernanza": "scale", "Economía del visitante": "plane", "Capital humano": "users", "Inteligencia artificial": "sparkle"};
   function cards(skip) {
     const groups = [...new Set(data.initiatives.map(i => t(i, "group")))];
-    return groups.map(g => {
+    const tiles = groups.map((g, n) => {
       const items = data.initiatives.filter(i => t(i, "group") === g && i.id !== skip && !i.hidden);
-      return items.length ? `<div class="index-group"><h3>${esc(g)}</h3><ul class="cards">
+      return items.length ? `<div class="index-group g-${TILE[n % 4]}"><h3><i aria-hidden="true"><svg viewBox="0 0 24 24">${ICONS[GROUP_ICON[items[0]?.group_es]] || ICONS.star}</svg></i>${esc(g)}</h3><ul class="cards">
         ${items.map(i => `<li><a href="#${i.id}"><span class="name">${esc(t(i, "name"))}</span></a></li>`).join("")}
       </ul></div>` : "";
     }).join("");
+    return `<div class="tiles">${tiles}</div>`;
   }
 
   function render() {
@@ -382,9 +436,24 @@ body{overflow-x:clip}
       document.title = ui.title;
       app.innerHTML = `
       <section class="hero" id="inicio">
-        <p class="kicker">${esc(ui.kicker)}</p>
-        <h1>${esc(ui.title)}</h1>
-        <p class="lede">${esc(ui.lede)}</p>
+        <div class="hero-grid">
+          <div>
+            <p class="live">${esc(ui.date)}</p>
+            <h1><span>${esc(ui.hero_1)}</span> <span class="acc">${esc(ui.hero_2)}</span> <span>${esc(ui.hero_3)}</span></h1>
+            <p class="lede">${esc(ui.lede)}</p>
+            <div class="hero-btns">
+              <a class="btn dark" href="#iniciativas">${esc(ui.explore)} <span aria-hidden="true">→</span></a>
+              <a class="btn light" href="https://foundationforpuertorico.org/${lang}/">${esc(ui.about)}</a>
+            </div>
+          </div>
+          <div class="hero-side">
+            <div class="hero-mark"><img src="assets/fpr15-mark.webp" alt="" width="500" height="495"></div>
+            <div class="hero-stats">
+              <div class="c1"><b>${data.initiatives.filter(i => !i.hidden).length}</b><span>${esc(ui.stat_count)}</span></div>
+              <div class="c2"><b>2011</b><span>${esc(ui.stat_year)}</span></div>
+            </div>
+          </div>
+        </div>
       </section>
       <section id="iniciativas" aria-labelledby="idx-h" style="scroll-margin-top:68px">
         <h2 class="groups" id="idx-h">${esc(ui.index)}</h2>
@@ -392,7 +461,8 @@ body{overflow-x:clip}
       </section>
       ${data.initiatives.filter(i => !i.hidden).map(i => article(i, false)).join("")}`;
     }
-    document.getElementById("foot").innerHTML = `<img src="assets/fpr-logo.svg" alt="Foundation for Puerto Rico"><p>${esc(ui.footer)} · <a href="https://foundationforpuertorico.org/${lang}/">foundationforpuertorico.org</a></p>`;
+    document.getElementById("nav").innerHTML = `<a href="#iniciativas">${esc(ui.index)}</a><a href="https://foundationforpuertorico.org/${lang}/">foundationforpuertorico.org</a>`;
+    document.getElementById("foot").innerHTML = `<img src="assets/fpr15-logo.webp" alt="Foundation for Puerto Rico, 15 años"><p>${esc(ui.footer)} · <a href="https://foundationforpuertorico.org/${lang}/">foundationforpuertorico.org</a></p>`;
   }
 
   // ===== Board renderer: initiative pages laid out like the printed dBoards =====
@@ -474,7 +544,7 @@ body{overflow-x:clip}
     callout: b => `<div class="${cls("callout", tone(b).trim(), b.style)}">${head(b)}<p>${tx(b, "text")}</p></div>`,
     panel: b => `<div class="${cls("panel", tone(b).trim(), b.style)}">${head(b)}${paras(b)}${b.blocks ? `<div class="b-blocks">${blocks(b.blocks)}</div>` : ""}</div>`,
     row: b => `<div class="b-row"${b.cols ? ` style="--cols:${esc(b.cols)}"` : ""}>${(b.blocks || []).map(x => `<div>${blocks([x])}</div>`).join("")}</div>`,
-    photo: b => `<figure class="${cls("b-photo", b.style)}"><img src="${esc(b.src)}" alt="${esc(t(b, "alt"))}" loading="lazy" decoding="async">${t(b, "caption") ? `<figcaption>${esc(t(b, "caption"))}</figcaption>` : ""}</figure>`,
+    photo: b => !showPhotos() ? "" : `<figure class="${cls("b-photo", b.style)}"><img src="${esc(b.src)}" alt="${esc(t(b, "alt"))}" loading="lazy" decoding="async">${t(b, "caption") ? `<figcaption>${esc(t(b, "caption"))}</figcaption>` : ""}</figure>`,
     chart: b => chart(b),
     compare: b => {
       const side = (s, c) => `<div class="${cls("panel", c, tone(s).trim())}"><p class="kick">${tx(s, "label")}</p><ul class="${b.flow === false ? "" : "flow"}">${(s.items || []).map(x => `<li>${icon(x.icon)}<span>${tx(x, "text")}</span></li>`).join("")}</ul></div>`;
@@ -524,7 +594,7 @@ body{overflow-x:clip}
 
   function board(i, solo) {
     const ui = data.ui[lang], b = i.board;
-    const img = b.photo === false ? null : (b.photo || i.image);
+    const img = b.photo === false || !showPhotos() ? null : (b.photo || i.image);
     const fig = c => img ? `<figure class="b-photo ${c}"><img src="${esc(img.src)}" alt="${esc(t(img, "alt"))}" decoding="async"${solo ? "" : ' loading="lazy"'}>${t(img, "caption") ? `<figcaption>${esc(t(img, "caption"))}</figcaption>` : ""}</figure>` : "";
     const top = img && b.photo_top;
     const intro = (t(b, "lead") ? `<p class="b-lead">${tx(b, "lead")}</p>` : "") + paras(b, "intro");
@@ -534,7 +604,6 @@ body{overflow-x:clip}
     const cta = ctaHref ? `<aside class="b-cta${tone(b.cta)}">${t(b.cta, "kicker") ? `<p class="kick">${tx(b.cta, "kicker")}</p>` : ""}<h3>${tx(b.cta, "title")}</h3>${t(b.cta, "text") ? `<p>${tx(b.cta, "text")}</p>` : ""}<a href="${esc(ctaHref)}"${ctaHref.startsWith("http") ? ' target="_blank" rel="noopener"' : ""}${b.cta.action === "form" ? ' data-form' : ""}>${esc(t(b.cta, "button") || ui.more)} →</a></aside>` : "";
     return `
       <article class="ini board ${b.style || "hub"}${solo ? " solo" : ""}"${solo ? "" : ` id="${i.id}"`} data-id="${i.id}" aria-labelledby="h-${i.id}">
-        ${b.style === "brand" ? "" : '<div class="b-deco" aria-hidden="true"></div>'}
         ${top ? fig("top") : ""}
         <header class="b-head">
           ${t(b, "kicker") ? `<p class="b-kicker">${tx(b, "kicker")}</p>` : ""}
@@ -564,7 +633,7 @@ body{overflow-x:clip}
         <p class="group">${esc(t(i, "group"))}</p><h2 id="h-${i.id}">${esc(t(i, "name"))}</h2>
         ${t(i, "tagline") ? `<p class="tagline">${esc(t(i, "tagline"))}</p>` : ""}
         ${(i[`body_${lang}`] || i.body_es || []).map(p => `<p>${rich(p)}</p>`).join("")}
-        ${i.image ? `<figure${i.image.logo ? ' class="logo"' : ""}><img src="${esc(i.image.src)}" alt="${esc(t(i.image, "alt"))}" loading="lazy" decoding="async">
+        ${i.image && showPhotos() ? `<figure${i.image.logo ? ' class="logo"' : ""}><img src="${esc(i.image.src)}" alt="${esc(t(i.image, "alt"))}" loading="lazy" decoding="async">
           ${t(i.image, "caption") ? `<figcaption>${esc(t(i.image, "caption"))}</figcaption>` : ""}</figure>` : ""}
         ${t(i, "challenge") ? `<div class="challenge"><h3>${esc(ui.challenge)}</h3><p>${esc(t(i, "challenge"))}</p></div>` : ""}
         ${i.steps ? `<div class="steps"><h3>${esc(t(i.steps, "title"))}</h3><ol class="${i.steps.unordered ? "unordered" : ""}"${i.steps.unordered ? ' role="list"' : ""}>
