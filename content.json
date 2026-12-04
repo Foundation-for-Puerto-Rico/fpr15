@@ -1242,7 +1242,7 @@
         "caption_es": "Antigua estación del tren, Las Piedras. Foto: Junoel Rosario Santana.",
         "caption_en": "Old train station, Las Piedras. Photo: Junoel Rosario Santana."
       },
-      "presenters": "Zoralys, Vanessa Muler",
+      "presenters": "Zoralis, Vanessa Muler",
       "form_choice": "Herramienta de línea base · Baseline Tool",
       "board": {
         "kicker_es": "Community Innovation Hub · Región Este",
@@ -1298,8 +1298,8 @@
                         "items": [
                           {
                             "tone": "navy",
-                            "value_es": "262",
-                            "value_en": "262",
+                            "value_es": "278",
+                            "value_en": "278",
                             "label_es": "activos en el universo",
                             "label_en": "assets in the universe"
                           },
@@ -1312,8 +1312,8 @@
                           },
                           {
                             "tone": "navy",
-                            "value_es": "~171",
-                            "value_en": "~171",
+                            "value_es": "~167",
+                            "value_en": "~167",
                             "label_es": "activos en la muestra",
                             "label_en": "assets in the sample"
                           }
@@ -1321,8 +1321,8 @@
                       },
                       {
                         "type": "note",
-                        "text_es": "De un universo de 262 activos en los 15 municipios de la Región Este, se seleccionó una muestra aleatoria estratificada de cerca de 171, distribuida por tipo de activo y por municipio.",
-                        "text_en": "From a universe of 262 assets in the 15 municipalities of the Eastern Region, a stratified random sample of about 171 was selected, spread by asset type and by municipality."
+                        "text_es": "De un universo de 278 activos en los 15 municipios de la Región Este, se seleccionó una muestra aleatoria estratificada de cerca de 167, distribuida por tipo de activo y por municipio.",
+                        "text_en": "From a universe of 278 assets in the 15 municipalities of the Eastern Region, a stratified random sample of about 167 was selected, spread by asset type and by municipality."
                       }
                     ]
                   }
@@ -3259,10 +3259,10 @@
                   {
                     "icon": "landmark",
                     "tone": "blue",
-                    "title_es": "Profesionalización municipal",
-                    "title_en": "Professional development for municipalities",
-                    "text_es": "Formación y certificación profesional en gestión de destinos y planificación turística, que culmina en una estrategia para cada municipio.",
-                    "text_en": "Professional training and certification in destination management and tourism planning, ending in a strategy for each municipality."
+                    "title_es": "Diseño de currículo y certificación profesional",
+                    "title_en": "Curriculum design and professional certification",
+                    "text_es": "Diseño de una certificación profesional en gestión de destinos y planificación turística, con currículo, temario y entregables prácticos que culminan en una estrategia turística municipal.",
+                    "text_en": "Design of a professional certification in destination management and tourism planning, with a curriculum, syllabus and hands-on deliverables that culminate in a municipal tourism strategy."
                   },
                   {
                     "icon": "chart",
