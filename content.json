@@ -85,11 +85,11 @@
         "subtitle_es": "El azúcar como territorio, memoria y futuro.",
         "subtitle_en": "Sugar as territory, memory and future.",
         "intro_es": [
-          "**Camina la historia de la caña.** Una ruta que conecta el patrimonio azucarero de los **15 municipios de la Región Este** mediante itinerarios curados, recorridos guiados y experiencias: ruinas industriales y museos, degustaciones de ron, restaurantes locales, arte y actividades comunitarias.",
+          "**Camina la historia de la caña.** Una ruta que conecta el patrimonio azucarero de los **municipios de la Región Este** mediante itinerarios curados, recorridos guiados y experiencias: ruinas industriales y museos, degustaciones de ron, restaurantes locales, arte y actividades comunitarias.",
           "Se gobierna desde la región, involucra a las comunidades en cada etapa y **reinvierte en conservar los activos** de los que depende."
         ],
         "intro_en": [
-          "**Walk the history of sugarcane.** A route that connects the sugar heritage of the **15 municipalities of the Eastern Region** through curated itineraries, guided tours and experiences: industrial ruins and museums, rum tastings, local restaurants, art and community activities.",
+          "**Walk the history of sugarcane.** A route that connects the sugar heritage of the **municipalities of the Eastern Region** through curated itineraries, guided tours and experiences: industrial ruins and museums, rum tastings, local restaurants, art and community activities.",
           "It is governed from the region, involves communities at every stage and **reinvests in conserving the assets** it depends on."
         ],
         "sections": [
@@ -1283,7 +1283,7 @@
                     "text_en": [
                       "**Asset Watch PR** is the tool FPR developed to set a regional baseline of natural, cultural and tourism-related assets.",
                       "The instrument uses criteria adapted to different types of assets and organizes qualitative and geospatial information to build a comparable view of their condition and management. Its methodology draws on international references and uses a separate evaluation structure for each type of asset.",
-                      "The methodology sets a stratified random sample spread across the **15 municipalities of the Eastern Region**, so we can analyze both different types of assets and differences between places."
+                      "The methodology sets a stratified random sample spread across the **municipalities of the Eastern Region**, so we can analyze both different types of assets and differences between places."
                     ]
                   },
                   {
@@ -3356,7 +3356,7 @@
       "form_choice": "VEPM",
       "board": {
         "style": "brand",
-        "title_es": "Modelo de Medición de la ==Economía del Visitante==",
+        "title_es": "Modelo de la ==Economía del Visitante==",
         "title_en": "Visitor Economy ==Performance Model==",
         "subtitle_es": "Desempeño de la Economía del Visitante · 2026",
         "subtitle_en": "Visitor Economy Performance · 2026",
@@ -3386,7 +3386,7 @@
             ]
           },
           {
-            "title_es": "Gasto total de visitantes",
+            "title_es": "Gasto Total de Visitantes",
             "title_en": "Total visitor spending",
             "blocks": [
               {
@@ -3417,7 +3417,7 @@
             ]
           },
           {
-            "title_es": "¿En qué gastan los ==visitantes==?",
+            "title_es": "¿En qué gastan los ==Visitantes==?",
             "title_en": "What do ==visitors== spend on?",
             "blocks": [
               {
@@ -3520,14 +3520,14 @@
                     "tone": "red",
                     "value_es": "$17.3B",
                     "value_en": "$17.3B",
-                    "label_es": "Impacto económico total",
+                    "label_es": "Impacto Económico Total",
                     "label_en": "Total economic impact"
                   },
                   {
                     "tone": "green",
                     "value_es": "95K",
                     "value_en": "95K",
-                    "label_es": "Empleos respaldados",
+                    "label_es": "Empleos Respaldados",
                     "label_en": "Jobs supported"
                   },
                   {
