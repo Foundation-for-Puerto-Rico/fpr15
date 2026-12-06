@@ -85,11 +85,11 @@
         "subtitle_es": "El azúcar como territorio, memoria y futuro.",
         "subtitle_en": "Sugar as territory, memory and future.",
         "intro_es": [
-          "**Camina la historia de la caña.** Una ruta que conecta el patrimonio azucarero de los **15 municipios de la Región Este** mediante itinerarios curados, recorridos guiados y experiencias: ruinas industriales y museos, degustaciones de ron, restaurantes locales, arte y actividades comunitarias.",
+          "**Camina la historia de la caña.** Una ruta que conecta el patrimonio azucarero de los **municipios de la Región Este** mediante itinerarios curados, recorridos guiados y experiencias: ruinas industriales y museos, degustaciones de ron, restaurantes locales, arte y actividades comunitarias.",
           "Se gobierna desde la región, involucra a las comunidades en cada etapa y **reinvierte en conservar los activos** de los que depende."
         ],
         "intro_en": [
-          "**Walk the history of sugarcane.** A route that connects the sugar heritage of the **15 municipalities of the Eastern Region** through curated itineraries, guided tours and experiences: industrial ruins and museums, rum tastings, local restaurants, art and community activities.",
+          "**Walk the history of sugarcane.** A route that connects the sugar heritage of the **municipalities of the Eastern Region** through curated itineraries, guided tours and experiences: industrial ruins and museums, rum tastings, local restaurants, art and community activities.",
           "It is governed from the region, involves communities at every stage and **reinvests in conserving the assets** it depends on."
         ],
         "sections": [
@@ -1242,7 +1242,7 @@
         "caption_es": "Antigua estación del tren, Las Piedras. Foto: Junoel Rosario Santana.",
         "caption_en": "Old train station, Las Piedras. Photo: Junoel Rosario Santana."
       },
-      "presenters": "Zoralys, Vanessa Muler",
+      "presenters": "Zoralis, Vanessa Muler",
       "form_choice": "Herramienta de línea base · Baseline Tool",
       "board": {
         "kicker_es": "Community Innovation Hub · Región Este",
@@ -3259,10 +3259,10 @@
                   {
                     "icon": "landmark",
                     "tone": "blue",
-                    "title_es": "Profesionalización municipal",
-                    "title_en": "Professional development for municipalities",
-                    "text_es": "Formación y certificación profesional en gestión de destinos y planificación turística, que culmina en una estrategia para cada municipio.",
-                    "text_en": "Professional training and certification in destination management and tourism planning, ending in a strategy for each municipality."
+                    "title_es": "Diseño de currículo y certificación profesional",
+                    "title_en": "Curriculum design and professional certification",
+                    "text_es": "Diseño de una certificación profesional en gestión de destinos y planificación turística, con currículo, temario y entregables prácticos que culminan en una estrategia turística municipal.",
+                    "text_en": "Design of a professional certification in destination management and tourism planning, with a curriculum, syllabus and hands-on deliverables that culminate in a municipal tourism strategy."
                   },
                   {
                     "icon": "chart",
@@ -3356,7 +3356,7 @@
       "form_choice": "VEPM",
       "board": {
         "style": "brand",
-        "title_es": "Modelo de Medición de la ==Economía del Visitante==",
+        "title_es": "Modelo de la ==Economía del Visitante==",
         "title_en": "Visitor Economy ==Performance Model==",
         "subtitle_es": "Desempeño de la Economía del Visitante · 2026",
         "subtitle_en": "Visitor Economy Performance · 2026",
@@ -3386,7 +3386,7 @@
             ]
           },
           {
-            "title_es": "Gasto total de visitantes",
+            "title_es": "Gasto Total de Visitantes",
             "title_en": "Total visitor spending",
             "blocks": [
               {
@@ -3417,7 +3417,7 @@
             ]
           },
           {
-            "title_es": "¿En qué gastan los ==visitantes==?",
+            "title_es": "¿En qué gastan los ==Visitantes==?",
             "title_en": "What do ==visitors== spend on?",
             "blocks": [
               {
@@ -3520,14 +3520,14 @@
                     "tone": "red",
                     "value_es": "$17.3B",
                     "value_en": "$17.3B",
-                    "label_es": "Impacto económico total",
+                    "label_es": "Impacto Económico Total",
                     "label_en": "Total economic impact"
                   },
                   {
                     "tone": "green",
                     "value_es": "95K",
                     "value_en": "95K",
-                    "label_es": "Empleos respaldados",
+                    "label_es": "Empleos Respaldados",
                     "label_en": "Jobs supported"
                   },
                   {
@@ -4116,7 +4116,7 @@
         "alt_es": "Un ingeniero con casco y una residente revisan una tableta junto a un puente dañado sobre una quebrada, mientras vecinos señalan el área.",
         "alt_en": "An engineer in a hard hat and a resident look at a tablet next to a damaged bridge over a creek, while neighbors point at the area."
       },
-      "presenters": "Sally, Bea, Nihar Shard · con apoyo de Francis, Ricardo y Sarah",
+      "presenters": "Sally, Bea, Nihar Shankar · con apoyo de Francis, Ricardo y Sarah",
       "form_choice": "PDFA",
       "board": {
         "style": "brand",
