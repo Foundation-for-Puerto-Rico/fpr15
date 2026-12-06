@@ -49,3 +49,60 @@ python3 -m http.server 8615
 ```
 
 Luego abre http://localhost:8615.
+
+## Orden y colores de las iniciativas
+
+La portada presenta primero la Visión Estratégica de la Región Este (ERSV) y agrupa las demás iniciativas según sus cuatro pilares. Cada pilar tiene un color de la marca. Los pilares están en `content.json`, dentro de `"pillars"`, y cada uno tiene su nombre, una descripción breve, un color (`tone`) y un ícono:
+
+| Pilar | `id` | Color |
+|---|---|---|
+| Transportación y movilidad | `pilar-movilidad` | azul |
+| Atracciones | `pilar-atracciones` | amarillo |
+| Capital humano | `pilar-capital-humano` | verde |
+| Gobernanza | `pilar-gobernanza` | rojo |
+| Datos y conocimiento para todo Puerto Rico (sirve a los cuatro pilares) | `transversal` | gris oscuro |
+
+Cada iniciativa indica su pilar en `"pillar"`. La ERSV usa `"feature"`, que la pone primero en una tarjeta destacada. Su descripción breve en la portada está en `brief_es` y `brief_en`. El orden de las iniciativas en `content.json` es el orden en que aparecen.
+
+## Redes sociales en el pie de página
+
+El pie de página muestra el logo, un ícono que lleva a foundationforpuertorico.org y los íconos de las redes de FPR. Los enlaces están en `content.json`, dentro de `"social"`. Cada red tiene su nombre (`label`), su ícono (`icon`: `facebook`, `instagram`, `youtube`, o `linkedin`) y su enlace (`url`).
+
+## Agenda y panelistas
+
+La agenda vive en `content.json`, dentro de `"event"`. La página muestra un bloque por sesión (AM y PM), cada uno con su agenda en orden:
+
+- `sessions`: las dos sesiones y sus partes, en orden. Cada parte tiene un `kind`: `opening` (bienvenida), `documentary`, `panel` (apunta a un panel por su clave), `showcase` o `text`.
+- `opening`: quiénes dan la bienvenida y los mensajes de apertura.
+- `documentary`: la descripción breve del documental (`summary`) y lo que se ve al tocar **Leer más** (actos, voces y nota).
+- `panels`: cada panel (`am1`, `am2`, `pm1`, `pm2`) con su título, una descripción breve (`summary`), el resto del texto para **Leer más** (`more`; una línea en blanco separa párrafos), quien modera y los panelistas.
+
+Cada persona tiene `name`, su cargo (`title_es` y `title_en`) y su foto en `photo`. Para cambiar una foto, sube un `.jpg` cuadrado (mínimo 300 × 300 px) a `assets/img/panelistas/` con el nombre de esta tabla. Si falta la foto, el círculo muestra las iniciales.
+
+| Persona | Archivo |
+|---|---|
+| Patsy Ramírez-Arroyo | `patsy-ramirez-arroyo.jpg` |
+| Jon Borschow | `jon-borschow.jpg` |
+| Zulmarie Urrutia | `zulmarie-urrutia.jpg` |
+| Yalixa Rivera Cruz | `yalixa-rivera-cruz.jpg` |
+| Dra. Yogani Govender | `yogani-govender.jpg` |
+| Annie Mayol | `annie-mayol.jpg` |
+| César Santos | `cesar-santos.jpg` |
+| Luis López | `luis-lopez.jpg` |
+| Alma Frontera | `alma-frontera.jpg` |
+| Hon. Juan Carlos «Tato» García Padilla | `juan-carlos-tato-garcia-padilla.jpg` |
+| Hon. Miguel Romero | `miguel-romero.jpg` |
+| Lcda. Karen Mojica Franceschi | `karen-mojica-franceschi.jpg` |
+| Javier de Jesús | `javier-de-jesus.jpg` |
+| Ema Marrero | `emarielys-marrero.jpg` |
+| Joanisabel González | `joanisabel-gonzalez.jpg` |
+| Jorge Pérez | `jorge-perez.jpg` |
+| Alberto Bacó | `alberto-baco.jpg` |
+| Manuel «Manolo» Cidre | `manuel-manolo-cidre-medina.jpg` |
+| Carlos J. Ríos | `carlos-rios.jpg` |
+| Francis Pérez | `francis-perez.jpg` |
+| Yolanda Rodríguez | `yolanda-rodriguez.jpg` |
+| Ing. Lucy Crespo | `lucy-crespo.jpg` |
+| Glorimar Ripoll | `glorimar-ripoll.jpg` |
+| Manuel Calderón | `manuel-calderon.jpg` |
+| José Pérez Betancourt | `jose-perez-betancourt.jpg` |
