@@ -46,11 +46,9 @@ article.ini,#otras,#iniciativas{scroll-margin-top:92px!important}
     #FFFBF4}
 .hero-grid{display:grid;gap:36px;align-items:center}
 @media (min-width:860px){.hero-grid{grid-template-columns:1.25fr 1fr}}
-.live{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;background:rgba(255,255,255,.85);border:1px solid rgba(42,46,46,.06);border-radius:999px;padding:6px 14px 6px 10px;margin:0 0 22px}
-.live::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px rgba(166,191,51,.25)}
 .hero h1{font-size:clamp(44px,8.4vw,84px);line-height:1;letter-spacing:-.025em;margin:0 0 22px}
 .hero h1 span{display:block}
-.hero h1 .acc{color:#B56D00}
+.hero h1 .acc{color:var(--yellow)}
 .hero .lede{font-size:clamp(17px,2vw,20px);max-width:34em;color:#3F4545}
 .hero-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;border:1px solid transparent}
@@ -77,7 +75,7 @@ h2.groups{font-size:clamp(24px,3.4vw,32px);letter-spacing:-.01em;margin:48px 0 1
 @media (min-width:560px){.tiles{grid-template-columns:1fr 1fr}}
 @media (min-width:960px){.tiles{grid-template-columns:repeat(4,1fr)}}
 .index-group{border-radius:22px;padding:18px;display:flex;flex-direction:column;gap:12px;--g1:#FFE3DE;--g2:#FFF1EC;--gi:var(--red-700)}
-.index-group.g-yellow{--g1:#FFEBC2;--g2:#FFF7E6;--gi:#8A5200}
+.index-group.g-yellow{--g1:#FFEBC2;--g2:#FFF7E6;--gi:var(--charcoal)}
 .index-group.g-blue{--g1:#D3EAF5;--g2:#EEF7FB;--gi:var(--blue-700)}
 .index-group.g-green{--g1:#E6EFC4;--g2:#F5F9E8;--gi:#47560F}
 .index-group{background:linear-gradient(160deg,var(--g1),var(--g2))}
@@ -147,13 +145,19 @@ figure.logo img{max-width:220px;aspect-ratio:600/340;object-fit:contain;backgrou
 .cta{display:inline-block;margin:18px 16px 0 0;padding:10px 18px;border-radius:999px;background:var(--red-700);color:#fff;font-weight:700;text-decoration:none}
 .cta:hover,.cta:focus-visible{background:var(--charcoal);color:#fff}
 .back{display:inline-block;margin-top:18px;font-weight:600;font-size:15px}
-footer{border-top:4px solid var(--yellow);margin-top:40px;padding:28px 0 48px;font-size:15px;color:var(--gray)}
-footer img{height:56px;width:auto;margin-bottom:10px}
+footer{margin-top:40px;padding:28px 0 48px;font-size:15px;color:var(--gray)}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
+footer img{height:56px;width:auto;display:block}
+.social{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.social a{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--off);color:var(--charcoal)}
+.social a:hover{background:var(--charcoal);color:#fff}
+.social svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.social svg .f{fill:currentColor;stroke:none}
 .noscript{padding:24px 0}
 /* ===== Boards: initiative pages laid out like the printed dBoards ===== */
 body{overflow-x:clip}
 .t-red{--c:var(--red);--cd:var(--red-700);--cl:#FFF0EE}
-.t-yellow{--c:var(--yellow);--cd:#8A5200;--cl:#FFF7E0}
+.t-yellow{--c:var(--yellow);--cd:var(--charcoal);--cl:#FFF7E0}
 .t-green{--c:var(--green);--cd:#47560F;--cl:#F4F8E3}
 .t-blue{--c:var(--blue);--cd:var(--blue-700);--cl:#E5F3FA}
 .t-navy{--c:var(--blue-700);--cd:var(--blue-700);--cl:#E5F3FA}
@@ -339,6 +343,82 @@ body{overflow-x:clip}
 .donut li i{width:16px;height:16px;border-radius:3px}
 .donut li b{font-variant-numeric:tabular-nums}
 .donut .hd{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gray);text-align:right;border:0;display:block}
+/* ===== Storytelling: hero motto, section kickers ===== */
+.motto{margin:22px 0 0;padding:4px 0 4px 18px;border-left:4px solid var(--yellow)}
+.motto p{margin:0;font-size:clamp(18px,2.2vw,22px);font-weight:700;line-height:1.3}
+.motto cite{display:block;font-style:normal;font-size:13px;color:var(--gray);margin-top:4px}
+.sec-kicker{margin:56px 0 0}.sec-kicker+h2.groups{margin-top:4px}
+.where{margin:-10px 0 20px;font-size:14px;font-weight:600;color:var(--gray)}
+/* ===== Initiatives: ERSV first, then grouped by its four pillars ===== */
+.t-charcoal{--c:var(--charcoal);--cd:var(--charcoal);--cl:var(--off)}
+.feature{display:grid;gap:8px;margin:8px 0 28px;padding:26px 28px;border-radius:24px;text-decoration:none;color:#fff;background:linear-gradient(135deg,var(--blue-700),#16384A)}
+.feature .kick{color:var(--yellow);margin:0}
+.feature b{font-size:clamp(22px,3.4vw,30px);line-height:1.15}
+.feature .fb{font-size:17px;max-width:44em;margin-bottom:10px;color:#E8F3F8}
+.feature .chips{display:flex;flex-wrap:wrap;gap:6px 22px}
+.feature .chips i{font-style:normal;font-size:15px;font-weight:600;color:#fff;display:inline-flex;align-items:center;gap:8px}
+.feature .chips i::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--c)}
+.feature .chips i.t-blue::before{box-shadow:0 0 0 2px #fff}
+.feature em{justify-self:start;font-style:normal;font-weight:700;font-size:15px;margin-top:12px;padding:10px 20px;border-radius:999px;background:var(--yellow);color:var(--charcoal)}
+.feature:hover em{background:#fff}
+.feature:hover{filter:brightness(1.08)}
+.pillar{margin:0 0 18px;padding:20px;border-radius:22px;background:linear-gradient(160deg,var(--cl),#fff 70%);border-top:6px solid var(--c);scroll-margin-top:92px}
+.pillar.cross{border-top-style:dashed}
+.pillar-h{display:flex;gap:14px;align-items:flex-start;margin:0 0 16px}
+.pillar-h h3{margin:2px 0 4px;font-size:clamp(20px,2.8vw,24px);line-height:1.2}
+.pillar-h p{margin:0;font-size:15px;color:#3F4545;max-width:46em}
+.ini-grid{list-style:none;margin:0;padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.ini-card{height:100%;display:flex;flex-direction:column;gap:6px;padding:16px 18px;border-radius:14px;background:#fff;border:1px solid rgba(42,46,46,.08);border-left:5px solid var(--c);text-decoration:none;color:var(--charcoal)}
+.ini-card b{font-size:17px;line-height:1.3}
+.ini-card span{font-size:14.5px;line-height:1.45;color:#3F4545}
+.ini-card em{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:999px;font-style:normal;font-weight:700;font-size:14px;background:var(--cl);color:var(--charcoal);box-shadow:inset 0 0 0 2px var(--c)}
+.ini-card{gap:8px}
+.ini-card:hover{box-shadow:0 6px 20px rgba(42,46,46,.1)}
+.ini-card:hover em{background:var(--c);color:#fff}
+.t-yellow .ini-card:hover em,.t-green .ini-card:hover em{color:var(--charcoal)}
+/* ===== Event: one block per session (agenda, speakers and descriptions together) ===== */
+#agenda,.sitting{scroll-margin-top:92px}
+.ev-lede{margin:-6px 0 18px;color:#3F4545;max-width:46em}
+.jump{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 8px}
+.jump a{display:inline-flex;gap:8px;align-items:center;padding:10px 18px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;background:var(--c);color:#fff}
+.jump a.t-yellow{color:var(--charcoal)}
+.jump a span{font-weight:600}
+.sitting{margin:28px 0 0;border-radius:24px;background:linear-gradient(170deg,var(--cl),#fff 320px);border:1px solid var(--cl);padding:24px 22px 10px}
+.sit-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin:0 0 8px}
+.sit-head h3{margin:0;font-size:clamp(26px,4.4vw,38px);line-height:1.1;letter-spacing:-.01em}
+.sit-head h3 small{display:block;font-size:15px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--cd);margin-bottom:4px}
+.sit-head p{margin:0;font-weight:600;color:#3F4545}
+.tl{list-style:none;margin:0;padding:0}
+.tl>li{position:relative;display:grid;grid-template-columns:96px 1fr;gap:16px;padding:18px 0;border-top:1px solid rgba(42,46,46,.08)}
+.tl>li:first-child{border-top:0}
+.tl time{font-weight:700;font-size:15px;color:var(--cd);font-variant-numeric:tabular-nums;padding-top:2px}
+.tl h4{margin:0;font-size:18px;line-height:1.3}
+.tl .note{margin:4px 0 0;font-size:15px;color:var(--gray)}
+.tl .kick{margin:0 0 4px}
+.tl .ptitle{font-size:clamp(19px,2.6vw,23px);line-height:1.25;margin:0 0 10px}
+.tl p.sum{margin:8px 0 0;font-size:16px;max-width:46em}
+.more{margin:8px 0 0;max-width:46em}
+.more summary{display:inline-flex;align-items:center;gap:6px;cursor:pointer;font-weight:700;font-size:15px;color:var(--cd);list-style:none;padding:4px 0}
+.more summary::-webkit-details-marker{display:none}
+.more summary::after{content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translate(-2px,-2px);transition:transform .15s}
+.more[open] summary::after{transform:rotate(-135deg) translate(-2px,-2px)}
+.more .l{display:none}.more[open] .m{display:none}.more[open] .l{display:inline}
+.more p{margin:6px 0 10px;font-size:16px}
+.more h5{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gray);margin:14px 0 8px}
+.acts{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.acts li{font-size:15px;line-height:1.45}
+.acts b{display:inline}
+.acts span{color:var(--gray);font-weight:600;font-size:13px;margin-left:6px}
+.more .b-note{font-size:13px}
+.tl .go{display:inline-block;margin-top:8px;font-weight:700;font-size:15px;color:var(--cd)}
+.people{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:18px 14px;grid-template-columns:repeat(auto-fill,minmax(136px,1fr))}
+.person{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px}
+.avatar{position:relative;width:96px;height:96px;margin-bottom:4px;border-radius:50%;background:#fff;color:var(--cd,var(--charcoal));display:grid;place-items:center;font-weight:700;font-size:26px;overflow:hidden;border:3px solid #fff;box-shadow:0 0 0 2px var(--c,var(--gray-soft))}
+.avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0}
+.person b{font-size:15px;line-height:1.25}
+.person small{font-size:12.5px;color:var(--gray);line-height:1.35}
+.person .role{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--cd,var(--gray))}
+@media (max-width:620px){.sitting{padding:20px 14px 6px;margin-left:-8px;margin-right:-8px}.tl>li{grid-template-columns:1fr;gap:6px}.avatar{width:84px;height:84px;font-size:22px}.people{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:520px){body{font-size:16px}.lede,.tagline{font-size:17px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -393,22 +473,89 @@ body{overflow-x:clip}
     return data.initiatives.some(i => i.id === id) ? id : null;
   };
 
-  // Index cards grouped by area, leaving out the initiative with id `skip`.
+  // Initiative index, leaving out the initiative with id `skip`.
+  // The one with "pillar": "feature" (the ERSV) goes first as a wide card; the rest are grouped
+  // under data.pillars, in that order, each pillar with its own brand color ("tone") and icon.
   // Initiatives with "hidden": true keep their own page (#id) but appear in no list.
-  // Each area gets a soft tile; colors cycle through the four brand hues.
-  const TILE = ["red", "yellow", "blue", "green"];
-  // Icon per area, keyed by its Spanish name; a new area gets the star.
-  const GROUP_ICON = {"Itinerarios y clústers": "map", "Manejo de activos": "landmark", "Visión estratégica": "compass", "Transportación y movilidad": "bus", "Gobernanza": "scale", "Economía del visitante": "plane", "Capital humano": "users", "Inteligencia artificial": "sparkle"};
   function cards(skip) {
-    const groups = [...new Set(data.initiatives.map(i => t(i, "group")))];
-    const tiles = groups.map((g, n) => {
-      const items = data.initiatives.filter(i => t(i, "group") === g && i.id !== skip && !i.hidden);
-      return items.length ? `<div class="index-group g-${TILE[n % 4]}"><h3><i aria-hidden="true"><svg viewBox="0 0 24 24">${ICONS[GROUP_ICON[items[0]?.group_es]] || ICONS.star}</svg></i>${esc(g)}</h3><ul class="cards">
-        ${items.map(i => `<li><a href="#${i.id}"><span class="name">${esc(t(i, "name"))}</span></a></li>`).join("")}
-      </ul></div>` : "";
+    const ui = data.ui[lang];
+    const shown = data.initiatives.filter(i => i.id !== skip && !i.hidden);
+    const card = i => `<li><a class="ini-card" href="#${i.id}"><b>${esc(t(i, "name"))}</b><span>${esc(t(i, "brief"))}</span><em>${esc(ui.open)} →</em></a></li>`;
+    const core = data.pillars.filter(p => !p.cross);
+    const feature = shown.filter(i => i.pillar === "feature").map(i => `<a class="feature" href="#${i.id}">
+        <span class="kick">${esc(ui.feature_label)}</span>
+        <b>${esc(t(i, "name"))}</b><span class="fb">${esc(t(i, "brief"))}</span>
+        <span class="kick">${esc(ui.pillars_of)}</span>
+        <span class="chips">${core.map(p => `<i class="t-${p.tone}">${esc(t(p, "name"))}</i>`).join("")}</span>
+        <em>${esc(ui.open)} →</em></a>`).join("");
+    const groups = data.pillars.map(p => {
+      const items = shown.filter(i => i.pillar === p.id);
+      return items.length ? `<div class="pillar t-${p.tone}${p.cross ? " cross" : ""}" id="${p.id}">
+        <div class="pillar-h"><i class="ico solid" aria-hidden="true"><svg viewBox="0 0 24 24">${ICONS[p.icon] || ICONS.star}</svg></i>
+          <div><h3>${esc(t(p, "name"))}</h3><p>${esc(t(p, "desc"))}</p></div></div>
+        <ul class="ini-grid">${items.map(card).join("")}</ul></div>` : "";
     }).join("");
-    return `<div class="tiles">${tiles}</div>`;
+    return `${feature}${groups}`;
   }
+
+  // ===== Event day (data.event in content.json): one block per session, AM then PM. =====
+  // Each block runs the agenda in order; the opening, documentary and panel items carry their
+  // speakers and a short description, with the rest behind "Read more".
+  // Each person's photo lives at their "photo" path; until the file exists, the circle shows initials.
+  const initials = n => n.replace(/\b(Hon|Lcda|Dra|Ing)\.\s*/g, "").replace(/[«“"][^»”"]*[»”"]\s*/g, "").split(/\s+/).filter(Boolean).filter((w, n, a) => n === 0 || n === a.length - 1).map(w => w[0].toUpperCase()).join("");
+  function person(p, role) {
+    const ui = data.ui[lang];
+    const sub = [t(p, "title"), p.virtual ? ui.virtual : ""].filter(Boolean).join(" · ");
+    return `<li class="person"><span class="avatar" aria-hidden="true">${esc(initials(p.name))}<img src="${esc(p.photo)}" alt="" loading="lazy" onload="this.style.opacity=1" onerror="this.remove()"></span>
+      ${role ? `<span class="role">${esc(role)}</span>` : ""}<b>${esc(p.name)}</b>${sub ? `<small>${esc(sub)}</small>` : ""}</li>`;
+  }
+  const readMore = inner => `<details class="more"><summary><span class="m">${esc(data.ui[lang].read_more)}</span><span class="l">${esc(data.ui[lang].read_less)}</span></summary>${inner}</details>`;
+  function agendaItem(i) {
+    const ui = data.ui[lang], ev = data.event;
+    let body;
+    if (i.kind === "opening") {
+      body = `<h4>${esc(t(i, "title"))}</h4><ul class="people">${ev.opening.map(x => person(x, t(x, "role"))).join("")}</ul>`;
+    } else if (i.kind === "documentary") {
+      const d = ev.documentary;
+      body = `<h4>${esc(t(d, "title"))}: ${esc(t(d, "name"))}</h4><p class="sum">${esc(t(d, "summary"))}</p>
+        ${readMore(`<h5>${esc(ui.doc_acts)}</h5><ul class="acts">${d.acts.map(a => `<li><b>${esc(t(a, "name"))}</b>${t(a, "years") ? `<span>${esc(t(a, "years"))}</span>` : ""}<br>${esc(t(a, "text"))}</li>`).join("")}</ul>
+          <h5>${esc(ui.doc_voices)}</h5><p>${esc(t(d, "voices"))}</p><p class="b-note">${esc(t(d, "note"))}</p>`)}`;
+    } else if (i.kind === "panel") {
+      const p = ev.panels[i.panel];
+      body = `<p class="kick">${esc(ui.panel)} ${esc(p.n)} · ${esc(t(p, "topic"))}</p><h4 class="ptitle">${esc(t(p, "title"))}</h4>
+        <p class="sum">${esc(t(p, "summary"))}</p>${readMore(t(p, "more").split(/\n\n+/).map(x => `<p>${esc(x)}</p>`).join(""))}
+        <ul class="people">${person(p.moderator, ui.moderator)}${p.panelists.map(x => person(x)).join("")}</ul>`;
+    } else {
+      body = `<h4>${esc(t(i, "title"))}</h4>${t(i, "note") ? `<p class="note">${esc(t(i, "note"))}</p>` : ""}${i.kind === "showcase" ? `<a class="go" href="#iniciativas">${esc(ui.see_initiatives)} →</a>` : ""}`;
+    }
+    return `<li><time>${esc(i.time)}</time><div>${body}</div></li>`;
+  }
+  function eventSections(ui) {
+    const ev = data.event;
+    if (!ev) return "";
+    return `
+      <section id="agenda" aria-labelledby="agenda-h">
+        <p class="kicker sec-kicker">${esc(ui.agenda_kicker)}</p>
+        <h2 class="groups" id="agenda-h">${esc(ui.agenda_title)}</h2>
+        <p class="ev-lede">${esc(ui.agenda_lede)}</p>
+        <p class="where">${esc(ui.agenda_where)}</p>
+        <nav class="jump" aria-label="${esc(ui.agenda)}">${ev.sessions.map(s => `<a class="${tone(s).trim()}" href="#${s.id}">${esc(t(s, "label"))} <span>${esc(s.hours)}</span></a>`).join("")}</nav>
+        ${ev.sessions.map(s => `<div class="sitting${tone(s)}" id="${s.id}" role="region" aria-labelledby="${s.id}-h">
+          <header class="sit-head"><h3 id="${s.id}-h"><small>${esc(t(s, "label"))}</small>${esc(s.hours)}</h3><p>${esc(t(s, "theme"))}</p></header>
+          <ol class="tl">${s.items.map(agendaItem).join("")}</ol>
+        </div>`).join("")}
+      </section>`;
+  }
+
+  // Simple line icons for the footer (24×24; class "f" marks a filled shape).
+  const SOCIAL_ICONS = {
+    globe: '<circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/>',
+    facebook: '<path d="M15 3h-2.5A3.5 3.5 0 0 0 9 6.5V9H6.5v3.5H9V21h3.5v-8.5H15l.5-3.5h-3V7a1 1 0 0 1 1-1H15z"/>',
+    instagram: '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="f" cx="17.3" cy="6.7" r="1.2"/>',
+    youtube: '<rect x="2" y="5" width="20" height="14" rx="4"/><path class="f" d="M10 9v6l5-3z"/>',
+    linkedin: '<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V17M8 7.5v.01M12 17v-6.5M12 13.5a2.5 2.5 0 0 1 5 0V17"/>',
+    x: '<path d="M4 4h4.5L20 20h-4.5zM4 20l6.6-7M20 4l-6.6 7"/>'
+  };
 
   function render() {
     const ui = data.ui[lang];
@@ -438,12 +585,12 @@ body{overflow-x:clip}
       <section class="hero" id="inicio">
         <div class="hero-grid">
           <div>
-            <p class="live">${esc(ui.date)}</p>
             <h1><span>${esc(ui.hero_1)}</span> <span class="acc">${esc(ui.hero_2)}</span> <span>${esc(ui.hero_3)}</span></h1>
             <p class="lede">${esc(ui.lede)}</p>
+            <blockquote class="motto"><p>${esc(ui.motto)}</p><cite>${esc(ui.motto_by)}</cite></blockquote>
             <div class="hero-btns">
-              <a class="btn dark" href="#iniciativas">${esc(ui.explore)} <span aria-hidden="true">→</span></a>
-              <a class="btn light" href="https://foundationforpuertorico.org/${lang}/">${esc(ui.about)}</a>
+              ${data.event ? `<a class="btn dark" href="#agenda">${esc(ui.see_agenda)} <span aria-hidden="true">→</span></a>` : ""}
+              <a class="btn ${data.event ? "light" : "dark"}" href="#iniciativas">${esc(ui.explore)}</a>
             </div>
           </div>
           <div class="hero-side">
@@ -455,13 +602,19 @@ body{overflow-x:clip}
           </div>
         </div>
       </section>
+      ${eventSections(ui)}
       <section id="iniciativas" aria-labelledby="idx-h" style="scroll-margin-top:68px">
-        <h2 class="groups" id="idx-h">${esc(ui.index)}</h2>
+        <p class="kicker sec-kicker">${esc(ui.ini_kicker)}</p>
+        <h2 class="groups" id="idx-h">${esc(ui.ini_title)}</h2>
+        <p class="ev-lede">${esc(ui.ini_lede)}</p>
         ${cards(null)}
       </section>`;
     }
-    document.getElementById("nav").innerHTML = `<a href="#iniciativas">${esc(ui.index)}</a><a href="https://foundationforpuertorico.org/${lang}/">foundationforpuertorico.org</a>`;
-    document.getElementById("foot").innerHTML = `<img src="assets/fpr15-logo.webp" alt="Foundation for Puerto Rico, 15 años"><p>${esc(ui.footer)} · <a href="https://foundationforpuertorico.org/${lang}/">foundationforpuertorico.org</a></p>`;
+    document.getElementById("nav").innerHTML = `${data.event ? data.event.sessions.map(s => `<a href="#${s.id}">${esc(t(s, "label"))}</a>`).join("") : ""}<a href="#iniciativas">${esc(ui.index)}</a><a href="https://foundationforpuertorico.org/${lang}/">foundationforpuertorico.org</a>`;
+    // Footer: logo, then the FPR website and social accounts as icons (links in content.json "social").
+    const site = { label: "foundationforpuertorico.org", icon: "globe", url: `https://foundationforpuertorico.org/${lang}/` };
+    document.getElementById("foot").innerHTML = `<img src="assets/fpr15-logo.webp" alt="Foundation for Puerto Rico, 15 años">
+      <ul class="social">${[site, ...(data.social || [])].map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener" aria-label="${esc(s.label)}" title="${esc(s.label)}"><svg viewBox="0 0 24 24" aria-hidden="true">${SOCIAL_ICONS[s.icon] || ""}</svg></a></li>`).join("")}</ul>`;
   }
 
   // ===== Board renderer: initiative pages laid out like the printed dBoards =====
