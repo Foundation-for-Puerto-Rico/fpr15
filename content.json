@@ -4031,7 +4031,7 @@
       "form_choice": "Modelo de Medición de la Economía del Visitante (VEPM)",
       "board": {
         "style": "brand",
-        "title_es": "Modelo de la ==Economía del Visitante==",
+        "title_es": "Modelo de Medición de la ==Economía del Visitante==",
         "title_en": "Visitor Economy ==Performance Model==",
         "subtitle_es": "Desempeño de la Economía del Visitante · 2026",
         "subtitle_en": "Visitor Economy Performance · 2026",
@@ -4380,8 +4380,8 @@
           "button_es": "Ver el informe",
           "button_en": "View the report"
         },
-        "sources_es": "Foundation for Puerto Rico Visitor Economy Model, 2026. Puedes encontrar más información sobre la metodología en el FPR Visitor Economy Performance Model Report, 2025. Las proyecciones son estimaciones y los datos de 2026 no son finales porque todavía están en proceso de recopilación.",
-        "sources_en": "Foundation for Puerto Rico Visitor Economy Model, 2026. More on the methodology is in the FPR Visitor Economy Performance Model Report, 2025. Projections are estimates, and 2026 data are not final because they are still being collected."
+        "sources_es": "El impacto económico total es calculado usando el gasto de visitantes total de VEP multiplicado por 1.67x multiplicador de ventas de Junta de Planificación de Puerto Rico 2017 más el gasto de los residentes locales. La cifra de trabajos que respalda usa datos de Bureau of Labor Statistics y Census Bureau para calcular empleos para 10 industrias principales de la economía del visitante. GDP está usando la proporción de 74% de la Junta de Planificación de tabla de Insumo Producto 2017, para enseñar el valor añadido de la economía de visitantes, proporción de 5.6% de GDP de Puerto Rico.",
+        "sources_en": "Total economic impact is calculated by multiplying total VEP visitor spending by the Puerto Rico Planning Board's 2017 sales multiplier of 1.67x, plus spending by local residents. The jobs supported figure uses Bureau of Labor Statistics and Census Bureau data to estimate employment in 10 core visitor economy industries. GDP uses the Planning Board's 74% ratio from the 2017 Input-Output table to show the value added of the visitor economy, a 5.6% share of Puerto Rico's GDP."
       },
       "pillar": "transversal",
       "brief_es": "Modelo desarrollado por FPR que estima cuánto gastan los visitantes, en qué lo gastan y qué sectores reciben esa actividad. Para 2026 estima $7.8B en gasto total de visitantes.",
