@@ -2170,10 +2170,10 @@
               {
                 "type": "text",
                 "text_es": [
-                  "Cada activo se evalúa con criterios propios de su tipo. El instrumento fue diseñado para implementarse mediante **ArcGIS Survey123**, permitiendo recopilar información georreferenciada, trabajar sin conexión en el campo y adaptar las preguntas al tipo de activo evaluado. Los datos pueden integrarse a ArcGIS Online para su análisis y representación espacial."
+                  "Cada activo se evalúa con criterios propios de su tipo. El instrumento fue diseñado para implementarse mediante **ArcGIS Survey123**, permitiendo recopilar información georreferenciada, trabajar sin conexión en el campo y adaptar las preguntas al tipo de activo evaluado."
                 ],
                 "text_en": [
-                  "Each asset is evaluated with criteria specific to its type. The instrument was designed to run on **ArcGIS Survey123**, so teams can collect georeferenced information, work offline in the field and adapt the questions to the type of asset. The data can be brought into ArcGIS Online for analysis and mapping."
+                  "Each asset is evaluated with criteria specific to its type. The instrument was designed to run on **ArcGIS Survey123**, so teams can collect georeferenced information, work offline in the field and adapt the questions to the type of asset."
                 ]
               },
               {
@@ -2241,11 +2241,11 @@
                   {
                     "type": "text",
                     "text_es": [
-                      "Junto con Asset Watch PR, FPR está desarrollando el **Marco de Gestión Sostenible de Activos (SAMF)**, una metodología para que los activos de la región generen valor duradero para sus comunidades y su economía. Parte de una premisa: un activo no genera valor solo porque existe, se restaura o atrae visitantes. Su valor a largo plazo depende de que la administración, el cuidado comunitario, el financiamiento, el uso económico apropiado y la medición de resultados funcionen en conjunto.",
+                      "Con el apoyo de Asset Watch PR, la herramienta en desarrollo **Marco de Gestión Sostenible de Activos (SAMF)** podrá ser una metodología sustancial para que el activo genere cierto valor para sus comunidades y su economía. Parte de una premisa: un activo no genera valor solo porque existe, se restaura o atrae visitantes. Su valor a largo plazo depende de que la administración, el cuidado comunitario, el financiamiento, el uso económico apropiado y la medición de resultados funcionen en conjunto.",
                       "El SAMF ofrece a quienes administran cada activo una guía para interpretar la evidencia de Asset Watch PR y definir sus próximos pasos. Plantea preguntas como:"
                     ],
                     "text_en": [
-                      "Alongside Asset Watch PR, FPR is developing the **Sustainable Asset Management Framework (SAMF)**, a method to help the region's assets create lasting value for their communities and economy. It starts from one premise: an asset does not create value just because it exists, is restored or draws visitors. Its long-term value depends on management, community care, funding, appropriate economic use and measuring results all working together.",
+                      "With support from Asset Watch PR, the **Sustainable Asset Management Framework (SAMF)**, a tool still in development, can become a key method to help each asset create value for its communities and economy. It starts from one premise: an asset does not create value just because it exists, is restored or draws visitors. Its long-term value depends on management, community care, funding, appropriate economic use and measuring results all working together.",
                       "The SAMF gives the people who manage each asset a guide to read the Asset Watch PR evidence and decide their next steps. It asks questions such as:"
                     ]
                   },
@@ -2282,11 +2282,6 @@
                         "tone": "green",
                         "text_es": "¿Cómo se financiarán su operación y su mantenimiento?",
                         "text_en": "How will its operation and maintenance be funded?"
-                      },
-                      {
-                        "tone": "green",
-                        "text_es": "¿Qué resultados se deben medir con el tiempo?",
-                        "text_en": "What results should be measured over time?"
                       }
                     ]
                   }
@@ -2429,10 +2424,10 @@
                     "kicker_es": "Ahora",
                     "kicker_en": "Now",
                     "text_es": [
-                      "**Completar y validar la línea base y el SAMF, y convertir Asset Watch PR en una aplicación** con indicadores, perfiles, mapas y visualizaciones que permitan a municipios, agencias, comunidades y gestores identificar necesidades, orientar intervenciones y dar seguimiento a los activos a través del tiempo."
+                      "**Completar y validar la línea base, y convertir Asset Watch PR en una aplicación** con indicadores, perfiles, mapas y visualizaciones que permitan a municipios, agencias, comunidades y gestores identificar necesidades, orientar intervenciones y dar seguimiento a los activos a través del tiempo."
                     ],
                     "text_en": [
-                      "**Complete and validate the baseline and the SAMF, and turn Asset Watch PR into an application** with indicators, profiles, maps and visualizations that help municipalities, agencies, communities and managers identify needs, guide interventions and track assets over time."
+                      "**Complete and validate the baseline, and turn Asset Watch PR into an application** with indicators, profiles, maps and visualizations that help municipalities, agencies, communities and managers identify needs, guide interventions and track assets over time."
                     ]
                   },
                   {
