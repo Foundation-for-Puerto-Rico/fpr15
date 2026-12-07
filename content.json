@@ -117,7 +117,7 @@
         "label_es": "Visión Estratégica de la Región Este",
         "label_en": "Eastern Region Strategic Vision"
       },
-      "form_choice": "ERSV",
+      "form_choice": "Visión Estratégica de la Región Este (ERSV)",
       "board": {
         "style": "brand",
         "kicker_es": "Eastern Region Strategic Vision · Foundation for Puerto Rico",
@@ -356,7 +356,7 @@
         "label_es": "Pilar de transporte y movilidad (en inglés)",
         "label_en": "Transportation & Mobility pillar"
       },
-      "form_choice": "MaaS",
+      "form_choice": "Mobility as a Service (MaaS)",
       "board": {
         "kicker_es": "Community Innovation Hub · Región Este",
         "kicker_en": "Community Innovation Hub · Eastern Region",
@@ -848,7 +848,7 @@
         "label_es": "La Ruta Patrimonial del Azúcar (en inglés)",
         "label_en": "The Sugar Heritage Route"
       },
-      "form_choice": "Ruta Patrimonial del Azúcar · Sugar Heritage Route",
+      "form_choice": "Ruta Patrimonial del Azúcar",
       "board": {
         "kicker_es": "Community Innovation Hub · Región Este",
         "kicker_en": "Community Innovation Hub · Eastern Region",
@@ -1125,7 +1125,7 @@
         "label_es": "Community Innovation Hub (en inglés)",
         "label_en": "Community Innovation Hub"
       },
-      "form_choice": "Distritos de Humacao y Luquillo · Humacao and Luquillo Districts",
+      "form_choice": "Distritos Culturales y Creativos del Este",
       "board": {
         "kicker_es": "Community Innovation Hub · Región Este",
         "kicker_en": "Community Innovation Hub · Eastern Region",
@@ -1553,7 +1553,7 @@
         "label_es": "La Ruta Patrimonial del Azúcar (en inglés)",
         "label_en": "The Sugar Heritage Route"
       },
-      "form_choice": "Central Roig",
+      "form_choice": "Guía para la reactivación del patrimonio cultural",
       "board": {
         "kicker_es": "Community Innovation Hub · Región Este",
         "kicker_en": "Community Innovation Hub · Eastern Region",
@@ -2022,7 +2022,7 @@
         "caption_en": "Old train station, Las Piedras. Photo: Junoel Rosario Santana."
       },
       "presenters": "Zoralis, Vanessa Muler",
-      "form_choice": "Herramienta de línea base · Baseline Tool",
+      "form_choice": "Asset Watch PR",
       "board": {
         "kicker_es": "Community Innovation Hub · Región Este",
         "kicker_en": "Community Innovation Hub · Eastern Region",
@@ -2468,7 +2468,7 @@
         "label_es": "Pilar de capital humano (en inglés)",
         "label_en": "Human Capital pillar"
       },
-      "form_choice": "Academia de Turismo · Tourism Academy",
+      "form_choice": "Academias de Turismo del Este",
       "board": {
         "kicker_es": "Community Innovation Hub · Región Este",
         "kicker_en": "Community Innovation Hub · Eastern Region",
@@ -2938,7 +2938,7 @@
         "label_es": "impactapr@foundationpr.org",
         "label_en": "impactapr@foundationpr.org"
       },
-      "form_choice": "Voluntariado + Impacta PR · Volunteering + Impacta PR",
+      "form_choice": "Impacta PR",
       "board": {
         "style": "brand",
         "photo_top": true,
@@ -3340,7 +3340,7 @@
         "label_es": "CDERE: preguntas frecuentes y proyecto de ley (en inglés)",
         "label_en": "CDERE: FAQ and bill"
       },
-      "form_choice": "CDERE",
+      "form_choice": "Consejo de Desarrollo Económico de la Región Este (CDERE)",
       "board": {
         "kicker_es": "Región Este · 15 municipios",
         "kicker_en": "Eastern Region · 15 municipalities",
@@ -3817,7 +3817,7 @@
         "alt_en": "An engineer in a hard hat and a resident look at a tablet next to a damaged bridge over a creek, while neighbors point at the area."
       },
       "presenters": "Sally, Bea, Nihar Shankar · con apoyo de Francis, Ricardo y Sarah",
-      "form_choice": "PDFA",
+      "form_choice": "PDFA: Asistente de Diseño y Financiamiento de Proyectos",
       "board": {
         "style": "brand",
         "photo_top": true,
@@ -4029,7 +4029,7 @@
         "label_es": "Informe completo (en inglés)",
         "label_en": "Full report"
       },
-      "form_choice": "VEPM",
+      "form_choice": "Modelo de Medición de la Economía del Visitante (VEPM)",
       "board": {
         "style": "brand",
         "title_es": "Modelo de la ==Economía del Visitante==",
@@ -4400,7 +4400,7 @@
         "alt_en": "Three people look together at a photo album and archive documents in an office with shelves of binders."
       },
       "presenters": "Sarah, Andrew Solbjor · con apoyo de Francis y Ricardo",
-      "form_choice": "Second Brain",
+      "form_choice": "Segundo Cerebro de FPR",
       "board": {
         "style": "brand",
         "photo_top": true,
