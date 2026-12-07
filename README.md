@@ -100,7 +100,6 @@ Cada persona tiene `name`, su cargo (`title_es` y `title_en`) y su foto en `phot
 | Alberto Bacó | `alberto-baco.jpg` |
 | Manuel «Manolo» Cidre | `manuel-manolo-cidre-medina.jpg` |
 | Carlos J. Ríos | `carlos-rios.jpg` |
-| Francis Pérez | `francis-perez.jpg` |
 | Yolanda Rodríguez | `yolanda-rodriguez.jpg` |
 | Ing. Lucy Crespo | `lucy-crespo.jpg` |
 | Glorimar Ripoll | `glorimar-ripoll.jpg` |

@@ -35,6 +35,14 @@ header.top .brand img{height:40px;width:auto;display:block}
 .lang button{font:700 13px var(--font);padding:7px 12px;border:0;border-radius:999px;background:transparent;color:var(--charcoal);cursor:pointer}
 .lang button[aria-pressed="true"]{background:var(--charcoal);color:var(--white)}
 article.ini,#otras,#iniciativas{scroll-margin-top:92px!important}
+/* ===== Landing closing box: "Déjanos tus datos" ===== */
+.join{margin:56px 0 8px;padding:36px clamp(24px,5vw,48px);border-radius:28px;background:var(--charcoal);color:#fff;border-top:8px solid var(--red);display:grid;gap:22px;align-items:center;box-shadow:0 14px 40px rgba(42,46,46,.18)}
+@media (min-width:760px){.join{grid-template-columns:1fr auto}}
+.join h2{font-size:clamp(26px,3.6vw,36px);line-height:1.15;margin:0 0 10px;color:#fff}
+.join p{margin:0;font-size:18px;max-width:36em;color:#fff}
+.join .btn{background:#fff;color:var(--charcoal);font-size:17px;padding:16px 28px;justify-self:start}
+.join .btn:hover{background:var(--off)}
+.join .btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
 /* ===== Landing hero: soft brand gradients ===== */
 .hero{position:relative;margin:-80px calc(50% - 50vw) 0;padding:128px calc(50vw - 50%) 64px;overflow:hidden;
   background:
@@ -603,7 +611,11 @@ body{overflow-x:clip}
         <h2 class="groups" id="idx-h">${esc(ui.ini_title)}</h2>
         <p class="ev-lede">${esc(ui.ini_lede)}</p>
         ${cards(null)}
-      </section>`;
+      </section>
+      ${data.form ? `<section class="join" aria-labelledby="join-h">
+        <div><h2 id="join-h">${esc(ui.join_title)}</h2><p>${esc(ui.join_text)}</p></div>
+        <a class="btn" href="${esc(data.form.url)}" target="_blank" rel="noopener" data-form="landing">${esc(ui.contact)} <span aria-hidden="true">→</span></a>
+      </section>` : ""}`;
     }
     document.getElementById("nav").innerHTML = `${data.event ? data.event.sessions.map(s => `<a href="#${s.id}">${esc(t(s, "label"))}</a>`).join("") : ""}<a href="#iniciativas">${esc(ui.index)}</a><a href="https://foundationforpuertorico.org/${lang}/">foundationforpuertorico.org</a>`;
     // Footer: logo, then the FPR website and social accounts as icons (links in content.json "social").
@@ -837,7 +849,7 @@ body{overflow-x:clip}
   // Count clicks on the form button as GoatCounter events, one per initiative.
   document.addEventListener("click", e => {
     const a = e.target.closest("a.cta, a[data-form]");
-    if (a) window.goatcounter?.count?.({ path: "form-" + a.closest("article").dataset.id, title: "Formulario", event: true });
+    if (a) window.goatcounter?.count?.({ path: "form-" + (a.closest("article")?.dataset.id || a.dataset.form), title: "Formulario", event: true });
   });
   fetch("content.json", { cache: "no-cache" }).then(r => r.json()).then(j => { data = j; render(); goToHash(); document.fonts?.ready.then(goToHash); })
     .catch(() => { document.getElementById("app").innerHTML = '<p class="noscript">No se pudo cargar el contenido. / Content could not be loaded. <a href="https://foundationforpuertorico.org">foundationforpuertorico.org</a></p>'; });

@@ -26,6 +26,8 @@
       "next": "Próximos pasos",
       "partners": "Aliados",
       "contact": "Déjanos tus datos",
+      "join_title": "¿Quieres ser parte de lo que viene?",
+      "join_text": "Déjanos tus datos y el equipo de FPR se comunicará contigo sobre las iniciativas que te interesan.",
       "sources": "Fuentes",
       "agenda": "Agenda",
       "agenda_title": "Un día para celebrar 15 años y pensar en los próximos",
@@ -73,6 +75,8 @@
       "next": "Next steps",
       "partners": "Partners",
       "contact": "Stay in touch",
+      "join_title": "Want to be part of what comes next?",
+      "join_text": "Leave us your details and the FPR team will reach out about the initiatives that interest you.",
       "sources": "Sources",
       "agenda": "Agenda",
       "agenda_title": "A day to celebrate 15 years and think about the next ones",
@@ -4748,12 +4752,6 @@
             "title_es": "Secretario, DDEC",
             "title_en": "Secretary, DDEC",
             "photo": "assets/img/panelistas/carlos-rios.jpg"
-          },
-          {
-            "name": "Francis Pérez",
-            "title_es": "Gerente de Investigación, FPR",
-            "title_en": "Research Manager, FPR",
-            "photo": "assets/img/panelistas/francis-perez.jpg"
           },
           {
             "name": "Yolanda Rodríguez",
