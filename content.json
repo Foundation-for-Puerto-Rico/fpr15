@@ -4368,18 +4368,6 @@
             ]
           }
         ],
-        "cta": {
-          "tone": "yellow",
-          "action": "link",
-          "kicker_es": "Más información",
-          "kicker_en": "Learn more",
-          "title_es": "FPR Visitor Economy Performance Model Report, 2025",
-          "title_en": "FPR Visitor Economy Performance Model Report, 2025",
-          "text_es": "El informe con la metodología completa del modelo.",
-          "text_en": "The report with the model's full methodology.",
-          "button_es": "Ver el informe",
-          "button_en": "View the report"
-        },
         "sources_es": "El impacto económico total es calculado usando el gasto de visitantes total de VEP multiplicado por 1.67x multiplicador de ventas de Junta de Planificación de Puerto Rico 2017 más el gasto de los residentes locales. La cifra de trabajos que respalda usa datos de Bureau of Labor Statistics y Census Bureau para calcular empleos para 10 industrias principales de la economía del visitante. GDP está usando la proporción de 74% de la Junta de Planificación de tabla de Insumo Producto 2017, para enseñar el valor añadido de la economía de visitantes, proporción de 5.6% de GDP de Puerto Rico.",
         "sources_en": "Total economic impact is calculated by multiplying total VEP visitor spending by the Puerto Rico Planning Board's 2017 sales multiplier of 1.67x, plus spending by local residents. The jobs supported figure uses Bureau of Labor Statistics and Census Bureau data to estimate employment in 10 core visitor economy industries. GDP uses the Planning Board's 74% ratio from the 2017 Input-Output table to show the value added of the visitor economy, a 5.6% share of Puerto Rico's GDP."
       },
