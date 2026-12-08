@@ -360,7 +360,7 @@ body{overflow-x:clip}
 .feature{display:grid;gap:8px;margin:8px 0 28px;padding:26px 28px;border-radius:24px;text-decoration:none;color:var(--charcoal);background:#fff;border:2px solid var(--blue);border-top-width:8px}
 .feature .kick{color:var(--blue);margin:0}
 .feature b{font-size:clamp(22px,3.4vw,30px);line-height:1.15}
-.feature .fb{font-size:17px;max-width:44em;margin-bottom:10px}
+.feature .fb{margin-bottom:10px}
 .feature .chips{display:flex;flex-wrap:wrap;gap:6px 22px}
 .feature .chips i{font-style:normal;font-size:15px;font-weight:600;display:inline-flex;align-items:center;gap:8px}
 .feature .chips i::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--c)}
@@ -389,19 +389,34 @@ body{overflow-x:clip}
 .jump a.t-yellow{color:var(--charcoal)}
 .jump a span{font-weight:600}
 .sitting{margin:28px 0 0;border-radius:24px;background:linear-gradient(170deg,var(--cl),#fff 320px);border:1px solid var(--cl);padding:24px 22px 10px}
+.sitting{padding-bottom:20px}
+.sitting[open]{padding-bottom:10px}
+.sitting>summary{list-style:none;cursor:pointer}
+.sitting>summary::-webkit-details-marker{display:none}
+.sitting>summary:focus-visible{outline:3px solid var(--c);outline-offset:6px;border-radius:12px}
+.sit-preview{list-style:none;margin:6px 0 12px;padding:0;display:grid;gap:4px;max-width:46em}
+.sit-preview li{font-size:15.5px;line-height:1.4}
+.sit-preview b{color:var(--cd);font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin-right:4px}
+.sitting[open] .sit-preview{display:none}
+.sit-toggle{display:inline-flex;align-items:center;gap:8px;padding:9px 18px;border-radius:999px;background:var(--c);color:#fff;font-weight:700;font-size:15px}
+.t-yellow .sit-toggle{color:var(--charcoal)}
+.sit-toggle::after{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translate(-2px,-2px);transition:transform .15s}
+.sitting[open] .sit-toggle{margin-bottom:8px}
+.sitting[open] .sit-toggle::after{transform:rotate(-135deg) translate(-2px,-2px)}
+.sit-toggle .l{display:none}.sitting[open] .sit-toggle .m{display:none}.sitting[open] .sit-toggle .l{display:inline}
 .sit-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin:0 0 8px}
 .sit-head h3{margin:0;font-size:clamp(26px,4.4vw,38px);line-height:1.1;letter-spacing:-.01em}
 .sit-head h3 small{display:block;font-size:15px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--cd);margin-bottom:4px}
 .sit-head p{margin:0;font-weight:600;color:var(--charcoal)}
 .tl{list-style:none;margin:0;padding:0}
-.tl>li{position:relative;display:grid;grid-template-columns:96px 1fr;gap:16px;padding:18px 0;border-top:1px solid rgba(42,46,46,.08)}
+.tl>li{position:relative;display:grid;grid-template-columns:96px 1fr;gap:16px;padding:12px 0;border-top:1px solid rgba(42,46,46,.08)}
 .tl>li:first-child{border-top:0}
 .tl time{font-weight:700;font-size:15px;color:var(--cd);font-variant-numeric:tabular-nums;padding-top:2px}
 .tl h4{margin:0;font-size:18px;line-height:1.3}
 .tl .note{margin:4px 0 0;font-size:15px;color:var(--gray)}
 .tl .kick{margin:0 0 4px}
-.tl .ptitle{font-size:clamp(19px,2.6vw,23px);line-height:1.25;margin:0 0 10px}
-.tl p.sum{margin:8px 0 0;font-size:16px;max-width:46em}
+.tl .ptitle{font-size:clamp(18px,2.4vw,21px);line-height:1.25;margin:0 0 4px}
+.tl p.sum{margin:4px 0 0;font-size:15.5px;max-width:46em}
 .more{margin:8px 0 0;max-width:46em}
 .more summary{display:inline-flex;align-items:center;gap:6px;cursor:pointer;font-weight:700;font-size:15px;color:var(--cd);list-style:none;padding:4px 0}
 .more summary::-webkit-details-marker{display:none}
@@ -416,14 +431,15 @@ body{overflow-x:clip}
 .acts span{color:var(--gray);font-weight:600;font-size:13px;margin-left:6px}
 .more .b-note{font-size:13px}
 .tl .go{display:inline-block;margin-top:8px;font-weight:700;font-size:15px;color:var(--cd)}
-.people{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:18px 14px;grid-template-columns:repeat(auto-fill,minmax(136px,1fr))}
-.person{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px}
-.avatar{position:relative;width:96px;height:96px;margin-bottom:4px;border-radius:50%;background:#fff;color:var(--cd,var(--charcoal));display:grid;place-items:center;font-weight:700;font-size:26px;overflow:hidden;border:3px solid #fff;box-shadow:0 0 0 2px var(--c,var(--gray-soft))}
+.people{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:10px 18px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.person{display:grid;grid-template-columns:52px 1fr;column-gap:10px;align-items:center;align-content:center}
+.person>*{grid-column:2}
+.avatar{grid-column:1;grid-row:1/span 3;position:relative;width:52px;height:52px;border-radius:50%;background:#fff;color:var(--cd,var(--charcoal));display:grid;place-items:center;font-weight:700;font-size:16px;overflow:hidden;border:2px solid #fff;box-shadow:0 0 0 2px var(--c,var(--gray-soft))}
 .avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0}
-.person b{font-size:15px;line-height:1.25}
-.person small{font-size:12.5px;color:var(--gray);line-height:1.35}
-.person .role{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--cd,var(--gray))}
-@media (max-width:620px){.sitting{padding:20px 14px 6px;margin-left:-8px;margin-right:-8px}.tl>li{grid-template-columns:1fr;gap:6px}.avatar{width:84px;height:84px;font-size:22px}.people{grid-template-columns:repeat(2,1fr)}}
+.person b{font-size:14.5px;line-height:1.25}
+.person small{font-size:12.5px;color:var(--gray);line-height:1.3}
+.person .role{font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--cd,var(--gray))}
+@media (max-width:620px){.sitting{padding:20px 14px 6px;margin-left:-8px;margin-right:-8px}.tl>li{grid-template-columns:1fr;gap:4px}.people{grid-template-columns:1fr}}
 @media (max-width:520px){body{font-size:16px}.lede,.tagline{font-size:17px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -485,11 +501,11 @@ body{overflow-x:clip}
   function cards(skip) {
     const ui = data.ui[lang];
     const shown = data.initiatives.filter(i => i.id !== skip && !i.hidden);
-    const card = i => `<li><a class="ini-card" href="#${i.id}"><b>${esc(t(i, "name"))}</b><span>${esc(t(i, "brief"))}</span><em>${esc(ui.open)} →</em></a></li>`;
+    const card = i => `<li><a class="ini-card" href="#${i.id}"><b>${esc(t(i, "name"))}</b><em>${esc(ui.open)} →</em></a></li>`;
     const core = data.pillars.filter(p => !p.cross);
     const feature = shown.filter(i => i.pillar === "feature").map(i => `<a class="feature" href="#${i.id}">
         <span class="kick">${esc(ui.feature_label)}</span>
-        <b>${esc(t(i, "name"))}</b><span class="fb">${esc(t(i, "brief"))}</span>
+        <b class="fb">${esc(t(i, "name"))}</b>
         <span class="kick">${esc(ui.pillars_of)}</span>
         <span class="chips">${core.map(p => `<i class="t-${p.tone}">${esc(t(p, "name"))}</i>`).join("")}</span>
         <em>${esc(ui.open)} →</em></a>`).join("");
@@ -541,11 +557,12 @@ body{overflow-x:clip}
         <p class="kicker sec-kicker">${esc(ui.agenda_kicker)}</p>
         <h2 class="groups" id="agenda-h">${esc(ui.agenda_title)}</h2>
         ${ui.agenda_lede.split(/\n\n+/).map(x => `<p class="ev-lede">${esc(x)}</p>`).join("")}
-        <nav class="jump" aria-label="${esc(ui.agenda)}">${ev.sessions.map(s => `<a class="${tone(s).trim()}" href="#${s.id}">${esc(t(s, "label"))} <span>${esc(s.hours)}</span></a>`).join("")}</nav>
-        ${ev.sessions.map(s => `<div class="sitting${tone(s)}" id="${s.id}" role="region" aria-labelledby="${s.id}-h">
-          <header class="sit-head"><h3 id="${s.id}-h"><small>${esc(t(s, "label"))}</small>${esc(s.hours)}</h3></header>
+        ${ev.sessions.map(s => `<details class="sitting${tone(s)}" id="${s.id}">
+          <summary><header class="sit-head"><h3><small>${esc(t(s, "label"))}</small>${esc(s.hours)}</h3></header>
+            <ul class="sit-preview">${s.items.filter(i => i.kind === "panel").map(i => { const p = ev.panels[i.panel]; return `<li><b>${esc(ui.panel)} ${esc(p.n)}</b> ${esc(t(p, "title"))}</li>`; }).join("")}</ul>
+            <span class="sit-toggle"><span class="m">${esc(ui.session_open)}</span><span class="l">${esc(ui.session_close)}</span></span></summary>
           <ol class="tl">${s.items.map(agendaItem).join("")}</ol>
-        </div>`).join("")}
+        </details>`).join("")}
       </section>`;
   }
 
@@ -823,6 +840,7 @@ body{overflow-x:clip}
   function goToHash() {
     if (focusId() || !location.hash) return scrollTo(0, 0);
     const el = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (el?.tagName === "DETAILS") el.open = true; // a link to a session (#sesion-am) opens its agenda
     if (el) requestAnimationFrame(() => el.scrollIntoView({ block: "start" }));
   }
 
