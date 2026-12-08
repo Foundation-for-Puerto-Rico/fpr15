@@ -31,7 +31,7 @@
       "sources": "Fuentes",
       "agenda": "Agenda",
       "agenda_title": "Un día para celebrar 15 años y pensar en los próximos",
-      "agenda_lede": "Dos sesiones con la misma secuencia y conversaciones distintas. Cada una abre con el estreno del documental «15 años de Foundation for Puerto Rico», sigue con dos paneles y cierra con un recorrido por las iniciativas que impulsamos hoy. La mañana se dedica a la resiliencia y la gobernanza; la tarde, al desarrollo económico y la inteligencia artificial.",
+      "agenda_lede": "Acompáñanos a celebrar 15 años transformando el conocimiento en acción e impulsando el desarrollo socioeconómico de Puerto Rico.\n\nDesde sus comienzos, Foundation for Puerto Rico ha apostado por la colaboración, la innovación y la sostenibilidad como motores de cambio para nuestra isla. Será una ocasión para reencontrarnos con quienes han sido parte de esta historia, revivir los momentos que nos han definido y compartir hacia dónde vamos en los próximos años.",
       "moderator": "Modera",
       "virtual": "virtual",
       "read_more": "Leer más",
@@ -43,9 +43,9 @@
       "see_agenda": "Ver la agenda",
       "agenda_kicker": "Miércoles 9 de diciembre de 2026",
       "agenda_where": "El Colaboratorio, 1511 Calle Antonsanti, La Ciudadela, San Juan · En vivo por YouTube · Primer encuentro de una serie que continuará durante 2027",
-      "ini_kicker": "Recorrido de iniciativas",
+      "ini_kicker": "Showcase de Iniciativas",
       "ini_title": "Lo que impulsamos hoy",
-      "ini_lede": "Los Foundation Fellows y el equipo de FPR presentan estas iniciativas en persona durante el recorrido. Varias nacen del Laboratorio Comunitario de Innovación y se enfocan en los 15 municipios de la Región Este. Las organizamos según los cuatro pilares de la Visión Estratégica de la Región Este.",
+      "ini_lede": "Desde nuestra fundación hemos trabajado en un sinnúmero de programas clave que son la base de lo que hacemos hoy. De ese trabajo nacen iniciativas como el Laboratorio Comunitario de Innovación y la Visión Estratégica de la Región Este, donde reunimos nuestros enfoques por tema y junto a aliados, para conectar los problemas que identificamos con las soluciones que diseñamos. Explora cada una con mente abierta y descubre cómo colaborar con nuestro trabajo.",
       "pillars_of": "Sus cuatro pilares",
       "feature_label": "El punto de partida",
       "open": "Ver más"
@@ -80,7 +80,7 @@
       "sources": "Sources",
       "agenda": "Agenda",
       "agenda_title": "A day to celebrate 15 years and think about the next ones",
-      "agenda_lede": "Two sessions with the same sequence and different conversations. Each opens with the premiere of the documentary “15 Years of Foundation for Puerto Rico,” continues with two panels and closes with a walkthrough of the initiatives we drive today. The morning focuses on resilience and governance; the afternoon, on economic development and artificial intelligence.",
+      "agenda_lede": "Join us to celebrate 15 years of turning knowledge into action and driving Puerto Rico's socioeconomic development.\n\nSince its beginnings, Foundation for Puerto Rico has bet on collaboration, innovation and sustainability as engines of change for our island. It will be a chance to reconnect with those who have been part of this story, relive the moments that have defined us and share where we are headed in the years ahead.",
       "moderator": "Moderator",
       "virtual": "virtual",
       "read_more": "Read more",
@@ -92,9 +92,9 @@
       "see_agenda": "See the agenda",
       "agenda_kicker": "Wednesday, December 9, 2026",
       "agenda_where": "El Colaboratorio, 1511 Calle Antonsanti, La Ciudadela, San Juan · Live on YouTube · The first event in a series that continues through 2027",
-      "ini_kicker": "Initiatives walkthrough",
+      "ini_kicker": "Initiatives Showcase",
       "ini_title": "What we're working on today",
-      "ini_lede": "The Foundation Fellows and the FPR team present these initiatives in person during the walkthrough. Several grew out of the Community Innovation Lab and focus on the 15 municipalities of the Eastern Region. We've organized them around the four pillars of the Eastern Region Strategic Vision.",
+      "ini_lede": "Since our founding, we have worked on countless key programs that are the building blocks of what we do today. From that work come initiatives like the Community Innovation Lab and the Eastern Region Strategic Vision, where we bring our approaches together by theme and with partners, to connect the problems we identify with the solutions we design. Explore each one with an open mind and discover how you can collaborate with our work.",
       "pillars_of": "Its four pillars",
       "feature_label": "Where it starts",
       "open": "See more"
@@ -4743,8 +4743,8 @@
           },
           {
             "name": "Yolanda Rodríguez",
-            "title_es": "Rural Business Program Director",
-            "title_en": "Rural Business Program Director",
+            "title_es": "Rural Business Services (RBS) Program Director, USDA Rural Development Puerto Rico",
+            "title_en": "Rural Business Services (RBS) Program Director, USDA Rural Development Puerto Rico",
             "photo": "assets/img/panelistas/yolanda-rodriguez.jpg"
           }
         ]
@@ -4840,8 +4840,8 @@
           {
             "time": "11:20 a.m.",
             "kind": "showcase",
-            "title_es": "Recorrido de iniciativas y networking",
-            "title_en": "Initiatives walkthrough and networking",
+            "title_es": "Showcase de Iniciativas y networking",
+            "title_en": "Initiatives Showcase and networking",
             "note_es": "Nuestras iniciativas, de la mano de los Foundation Fellows y el equipo de FPR.",
             "note_en": "Our initiatives, presented by the Foundation Fellows and the FPR team."
           },
@@ -4893,8 +4893,8 @@
           {
             "time": "4:20 p.m.",
             "kind": "showcase",
-            "title_es": "Recorrido de iniciativas y networking",
-            "title_en": "Initiatives walkthrough and networking",
+            "title_es": "Showcase de Iniciativas y networking",
+            "title_en": "Initiatives Showcase and networking",
             "note_es": "Nuestras iniciativas, de la mano de los Foundation Fellows y el equipo de FPR.",
             "note_en": "Our initiatives, presented by the Foundation Fellows and the FPR team."
           },

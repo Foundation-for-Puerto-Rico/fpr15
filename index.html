@@ -522,9 +522,7 @@ body{overflow-x:clip}
       body = `<h4>${esc(t(i, "title"))}</h4><ul class="people">${ev.opening.map(x => person(x, t(x, "role"))).join("")}</ul>`;
     } else if (i.kind === "documentary") {
       const d = ev.documentary;
-      body = `<h4>${esc(t(d, "title"))}: ${esc(t(d, "name"))}</h4><p class="sum">${esc(t(d, "summary"))}</p>
-        ${readMore(`<h5>${esc(ui.doc_acts)}</h5><ul class="acts">${d.acts.map(a => `<li><b>${esc(t(a, "name"))}</b>${t(a, "years") ? `<span>${esc(t(a, "years"))}</span>` : ""}<br>${esc(t(a, "text"))}</li>`).join("")}</ul>
-          <h5>${esc(ui.doc_voices)}</h5><p>${esc(t(d, "voices"))}</p><p class="b-note">${esc(t(d, "note"))}</p>`)}`;
+      body = `<h4>${esc(t(d, "title"))}: ${esc(t(d, "name"))}</h4><p class="sum">${esc(t(d, "summary"))}</p>`;
     } else if (i.kind === "panel") {
       const p = ev.panels[i.panel];
       body = `<p class="kick">${esc(ui.panel)} ${esc(p.n)} · ${esc(t(p, "topic"))}</p><h4 class="ptitle">${esc(t(p, "title"))}</h4>
@@ -542,11 +540,10 @@ body{overflow-x:clip}
       <section id="agenda" aria-labelledby="agenda-h">
         <p class="kicker sec-kicker">${esc(ui.agenda_kicker)}</p>
         <h2 class="groups" id="agenda-h">${esc(ui.agenda_title)}</h2>
-        <p class="ev-lede">${esc(ui.agenda_lede)}</p>
-        <p class="where">${esc(ui.agenda_where)}</p>
+        ${ui.agenda_lede.split(/\n\n+/).map(x => `<p class="ev-lede">${esc(x)}</p>`).join("")}
         <nav class="jump" aria-label="${esc(ui.agenda)}">${ev.sessions.map(s => `<a class="${tone(s).trim()}" href="#${s.id}">${esc(t(s, "label"))} <span>${esc(s.hours)}</span></a>`).join("")}</nav>
         ${ev.sessions.map(s => `<div class="sitting${tone(s)}" id="${s.id}" role="region" aria-labelledby="${s.id}-h">
-          <header class="sit-head"><h3 id="${s.id}-h"><small>${esc(t(s, "label"))}</small>${esc(s.hours)}</h3><p>${esc(t(s, "theme"))}</p></header>
+          <header class="sit-head"><h3 id="${s.id}-h"><small>${esc(t(s, "label"))}</small>${esc(s.hours)}</h3></header>
           <ol class="tl">${s.items.map(agendaItem).join("")}</ol>
         </div>`).join("")}
       </section>`;
@@ -618,9 +615,9 @@ body{overflow-x:clip}
         <a class="btn" href="${esc(data.form.url)}" target="_blank" rel="noopener" data-form="landing">${esc(ui.contact)} <span aria-hidden="true">→</span></a>
       </section>` : ""}`;
     }
-    document.getElementById("nav").innerHTML = `${data.event ? data.event.sessions.map(s => `<a href="#${s.id}">${esc(t(s, "label"))}</a>`).join("") : ""}<a href="#iniciativas">${esc(ui.index)}</a><a href="https://foundationforpuertorico.org/${lang}/">foundationforpuertorico.org</a>`;
+    document.getElementById("nav").innerHTML = `${data.event ? data.event.sessions.map(s => `<a href="#${s.id}">${esc(t(s, "label"))}</a>`).join("") : ""}<a href="#iniciativas">${esc(ui.index)}</a><a href="https://foundationforpuertorico.org/${lang}/">FPR Website</a>`;
     // Footer: logo, then the FPR website and social accounts as icons (links in content.json "social").
-    const site = { label: "foundationforpuertorico.org", icon: "globe", url: `https://foundationforpuertorico.org/${lang}/` };
+    const site = { label: "FPR Website", icon: "globe", url: `https://foundationforpuertorico.org/${lang}/` };
     document.getElementById("foot").innerHTML = `<img src="assets/fpr15-logo.webp" alt="Foundation for Puerto Rico, 15 años">
       <ul class="social">${[site, ...(data.social || [])].map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener" aria-label="${esc(s.label)}" title="${esc(s.label)}"><svg viewBox="0 0 24 24" aria-hidden="true">${SOCIAL_ICONS[s.icon] || ""}</svg></a></li>`).join("")}</ul>`;
   }
