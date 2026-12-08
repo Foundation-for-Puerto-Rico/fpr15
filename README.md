@@ -84,7 +84,7 @@ Cada persona tiene `name`, su cargo (`title_es` y `title_en`) y su foto en `phot
 | Patsy Ramírez-Arroyo | `patsy-ramirez-arroyo.jpg` |
 | Jon Borschow | `jon-borschow.jpg` |
 | Zulmarie Urrutia | `zulmarie-urrutia.jpg` |
-| Yalixa Rivera Cruz | `yalixa-rivera-cruz.jpg` |
+| Efraín Montalbán | `efrain-montalban.jpg` |
 | Dra. Yogani Govender | `yogani-govender.jpg` |
 | Annie Mayol | `annie-mayol.jpg` |
 | César Santos | `cesar-santos.jpg` |
