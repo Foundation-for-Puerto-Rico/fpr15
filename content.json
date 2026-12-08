@@ -189,8 +189,8 @@
                   },
                   {
                     "tone": "yellow",
-                    "kicker_es": "Aporte al PIB",
-                    "kicker_en": "GDP contribution",
+                    "kicker_es": "Impacto económico total",
+                    "kicker_en": "Total economic impact",
                     "value_es": "~$2.8B",
                     "value_en": "~$2.8B",
                     "text_es": "a la economía de Puerto Rico en 2024",
