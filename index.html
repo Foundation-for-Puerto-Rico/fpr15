@@ -153,6 +153,31 @@ figure.logo img{max-width:220px;aspect-ratio:600/340;object-fit:contain;backgrou
 .cta{display:inline-block;margin:18px 16px 0 0;padding:10px 18px;border-radius:999px;background:var(--red-700);color:#fff;font-weight:700;text-decoration:none}
 .cta:hover,.cta:focus-visible{background:var(--charcoal);color:#fff}
 .back{display:inline-block;margin-top:18px;font-weight:600;font-size:15px}
+/* ===== End of each initiative: large "Déjanos tus datos" block ===== */
+.ini-join{margin:40px 0 8px;padding:32px clamp(22px,4vw,40px);border-radius:24px;background:var(--charcoal);color:#fff;border-top:8px solid var(--red);display:grid;gap:20px;align-items:center;box-shadow:0 12px 32px rgba(42,46,46,.16)}
+@media (min-width:760px){.ini-join{grid-template-columns:1fr auto}}
+.ini-join h3{font-size:clamp(24px,3.2vw,32px);line-height:1.15;margin:0 0 8px;color:#fff}
+.ini-join p{margin:0;font-size:18px;max-width:34em;color:#fff}
+.ini-join .cta{margin:0;justify-self:start;font-size:18px;padding:16px 30px;background:var(--red);color:#fff}
+.ini-join .cta:hover,.ini-join .cta:focus-visible{background:#fff;color:var(--charcoal)}
+.ini-join .cta:focus-visible{outline:3px solid #fff;outline-offset:3px}
+/* ===== Floating button and pop-up with the contact form, on every view ===== */
+.fab{position:fixed;right:20px;bottom:20px;z-index:20;display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border:0;border-radius:999px;background:var(--red);color:#fff;font:700 16px var(--font);cursor:pointer;box-shadow:0 10px 30px rgba(42,46,46,.28)}
+.fab:hover{background:var(--charcoal)}
+.fab svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:520px){.fab{right:12px;bottom:12px;padding:13px 18px;font-size:15px}}
+body.dlg-open{overflow:hidden}
+dialog.form-dlg{width:min(760px,calc(100vw - 24px));height:min(860px,calc(100dvh - 24px));max-width:none;max-height:none;padding:0;border:0;border-radius:24px;overflow:hidden;box-shadow:0 24px 70px rgba(0,0,0,.35)}
+dialog.form-dlg[open]{display:flex;flex-direction:column}
+dialog.form-dlg::backdrop{background:rgba(42,46,46,.6)}
+.dlg-head{display:flex;align-items:center;gap:12px;padding:14px 14px 14px 24px;background:var(--charcoal);color:#fff;border-top:6px solid var(--red)}
+.dlg-head h2{font-size:20px;margin:0;flex:1;line-height:1.2}
+.dlg-head a{color:#fff;font-size:14px;font-weight:600}
+.dlg-x{width:44px;height:44px;flex:none;border:0;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;font-size:26px;line-height:1;cursor:pointer}
+.dlg-x:hover{background:rgba(255,255,255,.28)}
+dialog.form-dlg iframe{flex:1;width:100%;border:0;background:var(--paper)}
+@media (max-width:520px){dialog.form-dlg{width:100vw;height:100dvh;border-radius:0}.dlg-head a{display:none}}
+footer{padding-bottom:96px!important}
 footer{margin-top:40px;padding:28px 0 48px;font-size:15px;color:var(--gray)}
 footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
 footer img{height:56px;width:auto;display:block}
@@ -441,6 +466,11 @@ body{overflow-x:clip}
   <noscript><p class="noscript">Esta página necesita JavaScript. / This page requires JavaScript. <a href="https://foundationforpuertorico.org">foundationforpuertorico.org</a></p></noscript>
 </main>
 <footer><div class="wrap" id="foot"></div></footer>
+<button type="button" class="fab" id="fab" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H8l-4 4z"/></svg><span></span></button>
+<dialog class="form-dlg" id="form-dlg" aria-labelledby="dlg-h">
+  <div class="dlg-head"><h2 id="dlg-h"></h2><a id="dlg-new" href="#" target="_blank" rel="noopener"></a><button type="button" class="dlg-x" id="dlg-x">×</button></div>
+  <iframe id="dlg-frame" title="" loading="lazy"></iframe>
+</dialog>
 <script>
 (() => {
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -615,6 +645,10 @@ body{overflow-x:clip}
         <a class="btn" href="${esc(data.form.url)}" target="_blank" rel="noopener" data-form="landing">${esc(ui.contact)} <span aria-hidden="true">→</span></a>
       </section>` : ""}`;
     }
+    // Floating button: opens the form in a pop-up, preselecting the initiative in view if any.
+    const fab = document.getElementById("fab");
+    fab.hidden = !data.form;
+    fab.querySelector("span").textContent = ui.contact;
     document.getElementById("nav").innerHTML = `${data.event ? data.event.sessions.map(s => `<a href="#${s.id}">${esc(t(s, "label"))}</a>`).join("") : ""}<a href="#iniciativas">${esc(ui.index)}</a><a href="https://foundationforpuertorico.org/${lang}/">FPR Website</a>`;
     // Footer: logo, then the FPR website and social accounts as icons (links in content.json "social").
     const site = { label: "FPR Website", icon: "globe", url: `https://foundationforpuertorico.org/${lang}/` };
@@ -777,7 +811,7 @@ body{overflow-x:clip}
           ${i.presenters ? `<div><dt>${ui.presenters}:</dt> <dd>${esc(i.presenters)}</dd></div>` : ""}
           ${i.link ? `<div><dt>${ui.more}:</dt> <dd><a href="${esc(linkUrl)}" rel="noopener">${esc(t(i.link, "label"))}</a></dd></div>` : ""}
         </dl>
-        ${formUrl && b.cta?.action !== "form" ? `<a class="cta" href="${esc(formUrl)}" target="_blank" rel="noopener">${esc(ui.contact)} →</a>` : ""}
+        ${formUrl && b.cta?.action !== "form" ? `<div class="ini-join"><div><h3>${esc(ui.join_title)}</h3><p>${esc(ui.join_text)}</p></div><a class="cta" href="${esc(formUrl)}" target="_blank" rel="noopener">${esc(ui.contact)} <span aria-hidden="true">→</span></a></div>` : ""}
         ${solo ? `<a class="back" href="#otras" data-scroll>↓ ${esc(ui.back)}</a>` : `<a class="back" href="#iniciativas">↑ ${esc(ui.back)}</a>`}
       </article>`;
   }
@@ -814,7 +848,7 @@ body{overflow-x:clip}
           ${i.presenters ? `<div><dt>${ui.presenters}:</dt> <dd>${esc(i.presenters)}</dd></div>` : ""}
           ${i.link ? `<div><dt>${ui.more}:</dt> <dd><a href="${esc(i.link.url || t(i.link, "url"))}" rel="noopener">${esc(t(i.link, "label"))}</a></dd></div>` : ""}
         </dl>
-        ${data.form && i.form_choice ? `<a class="cta" href="${esc(data.form.url + "&" + data.form.question + "=" + encodeURIComponent('"' + i.form_choice + '"'))}" target="_blank" rel="noopener">${esc(ui.contact)} →</a>` : ""}
+        ${data.form && i.form_choice ? `<div class="ini-join"><div><h3>${esc(ui.join_title)}</h3><p>${esc(ui.join_text)}</p></div><a class="cta" href="${esc(data.form.url + "&" + data.form.question + "=" + encodeURIComponent('"' + i.form_choice + '"'))}" target="_blank" rel="noopener">${esc(ui.contact)} <span aria-hidden="true">→</span></a></div>` : ""}
         ${solo ? `<a class="back" href="#otras" data-scroll>↓ ${esc(ui.back)}</a>` : `<a class="back" href="#iniciativas">↑ ${esc(ui.back)}</a>`}
       </article>`;
   }
@@ -843,6 +877,39 @@ body{overflow-x:clip}
     try { localStorage.setItem("fpr15-lang", lang); } catch (e) {}
     const y = scrollY; render(); scrollTo(0, y);
   }));
+
+  // Form links open in a pop-up (Microsoft Forms embed) instead of a new tab.
+  // The "open in a new tab" link in the pop-up header stays as a fallback.
+  const dlg = document.getElementById("form-dlg");
+  function openForm(url) {
+    const ui = data.ui[lang];
+    document.getElementById("dlg-h").textContent = ui.join_title;
+    const nw = document.getElementById("dlg-new");
+    nw.href = url; nw.textContent = ui.form_new_tab;
+    const x = document.getElementById("dlg-x");
+    x.setAttribute("aria-label", ui.close);
+    const fr = document.getElementById("dlg-frame");
+    fr.title = ui.contact;
+    fr.src = url + (url.includes("?") ? "&" : "?") + "embed=true";
+    if (typeof dlg.showModal !== "function") return open(url, "_blank", "noopener");
+    dlg.showModal(); document.body.classList.add("dlg-open");
+  }
+  dlg.addEventListener("close", () => { document.body.classList.remove("dlg-open"); document.getElementById("dlg-frame").src = "about:blank"; });
+  document.getElementById("dlg-x").addEventListener("click", () => dlg.close());
+  dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
+  document.addEventListener("click", e => {
+    const a = e.target.closest("a.cta, a[data-form]");
+    if (!a || !data?.form || !a.href.startsWith(data.form.url) || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
+    openForm(a.href);
+  });
+  document.getElementById("fab").addEventListener("click", () => {
+    // In the single-initiative view, preselect that initiative in the form.
+    const i = data.initiatives.find(i => i.id === focusId());
+    const url = i?.form_choice ? data.form.url + "&" + data.form.question + "=" + encodeURIComponent('"' + i.form_choice + '"') : data.form.url;
+    window.goatcounter?.count?.({ path: "form-fab" + (i ? "-" + i.id : ""), title: "Formulario", event: true });
+    openForm(url);
+  });
 
   // Count clicks on the form button as GoatCounter events, one per initiative.
   document.addEventListener("click", e => {
