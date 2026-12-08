@@ -174,17 +174,20 @@ figure.logo img{max-width:220px;aspect-ratio:600/340;object-fit:contain;backgrou
 .fab:hover{background:var(--charcoal)}
 .fab svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 @media (max-width:520px){.fab{right:12px;bottom:12px;padding:13px 18px;font-size:15px}}
-body.dlg-open{overflow:hidden}
-dialog.form-dlg{width:min(760px,calc(100vw - 24px));height:min(860px,calc(100dvh - 24px));max-width:none;max-height:none;padding:0;border:0;border-radius:24px;overflow:hidden;box-shadow:0 24px 70px rgba(0,0,0,.35)}
-dialog.form-dlg[open]{display:flex;flex-direction:column}
-dialog.form-dlg::backdrop{background:rgba(42,46,46,.6)}
-.dlg-head{display:flex;align-items:center;gap:12px;padding:14px 14px 14px 24px;background:var(--charcoal);color:#fff;border-top:6px solid var(--red)}
-.dlg-head h2{font-size:20px;margin:0;flex:1;line-height:1.2}
-.dlg-head a{color:#fff;font-size:14px;font-weight:600}
-.dlg-x{width:44px;height:44px;flex:none;border:0;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;font-size:26px;line-height:1;cursor:pointer}
-.dlg-x:hover{background:rgba(255,255,255,.28)}
-dialog.form-dlg iframe{flex:1;width:100%;border:0;background:var(--paper)}
-@media (max-width:520px){dialog.form-dlg{width:100vw;height:100dvh;border-radius:0}.dlg-head a{display:none}}
+/* Corner box: opens by itself on an initiative page; the X folds it back into the bubble. */
+.form-box{position:fixed;right:20px;bottom:20px;z-index:21;width:min(420px,calc(100vw - 24px));height:min(640px,calc(100dvh - 110px));display:flex;flex-direction:column;border-radius:22px;overflow:hidden;background:var(--paper);box-shadow:0 18px 60px rgba(0,0,0,.32);transform-origin:bottom right;animation:boxin .25s ease-out}
+.form-box[hidden]{display:none}
+@keyframes boxin{from{opacity:0;transform:translateY(16px) scale(.96)}to{opacity:1;transform:none}}
+.box-head{display:flex;align-items:flex-start;gap:10px;padding:14px 12px 12px 20px;background:var(--charcoal);color:#fff;border-top:6px solid var(--red)}
+.box-head div{flex:1;min-width:0}
+.box-head h2{font-size:18px;margin:2px 0 4px;line-height:1.2;color:#fff}
+.box-head a{color:#fff;font-size:13px;font-weight:600;opacity:.85}
+.box-x{width:40px;height:40px;flex:none;border:0;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;font-size:24px;line-height:1;cursor:pointer}
+.box-x:hover{background:rgba(255,255,255,.28)}
+.box-x:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.form-box iframe{flex:1;width:100%;border:0;background:var(--paper)}
+@media (max-width:520px){.form-box{right:8px;left:8px;bottom:8px;width:auto;height:min(72dvh,600px)}}
+@media (prefers-reduced-motion:reduce){.form-box{animation:none}}
 footer{padding-bottom:96px!important}
 footer{margin-top:40px;padding:28px 0 48px;font-size:15px;color:var(--gray)}
 footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
@@ -475,10 +478,10 @@ body{overflow-x:clip}
 </main>
 <footer><div class="wrap" id="foot"></div></footer>
 <button type="button" class="fab" id="fab" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H8l-4 4z"/></svg><span></span></button>
-<dialog class="form-dlg" id="form-dlg" aria-labelledby="dlg-h">
-  <div class="dlg-head"><h2 id="dlg-h"></h2><a id="dlg-new" href="#" target="_blank" rel="noopener"></a><button type="button" class="dlg-x" id="dlg-x">×</button></div>
-  <iframe id="dlg-frame" title="" loading="lazy"></iframe>
-</dialog>
+<div class="form-box" id="form-box" role="dialog" aria-labelledby="box-h" hidden>
+  <div class="box-head"><div><h2 id="box-h"></h2><a id="box-new" href="#" target="_blank" rel="noopener"></a></div><button type="button" class="box-x" id="box-x">×</button></div>
+  <iframe id="box-frame" title=""></iframe>
+</div>
 <script>
 (() => {
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -668,6 +671,7 @@ body{overflow-x:clip}
     const fab = document.getElementById("fab");
     fab.hidden = !data.form;
     fab.querySelector("span").textContent = ui.contact;
+    if (typeof autoOpen === "function") autoOpen();
     document.getElementById("nav").innerHTML = `${data.event ? data.event.sessions.map(s => `<a href="#${s.id}">${esc(t(s, "label"))}</a>`).join("") : ""}<a href="#iniciativas">${esc(ui.index)}</a><a href="https://foundationforpuertorico.org/${lang}/">FPR Website</a>`;
     // Footer: logo, then the FPR website and social accounts as icons (links in content.json "social").
     const site = { label: "FPR Website", icon: "globe", url: `https://foundationforpuertorico.org/${lang}/` };
@@ -897,37 +901,57 @@ body{overflow-x:clip}
     const y = scrollY; render(); scrollTo(0, y);
   }));
 
-  // Form links open in a pop-up (Microsoft Forms embed) instead of a new tab.
-  // The "open in a new tab" link in the pop-up header stays as a fallback.
-  const dlg = document.getElementById("form-dlg");
-  function openForm(url) {
+  // The form lives in a small box in the bottom-right corner (Microsoft Forms embed).
+  // On an initiative page it opens by itself with that initiative preselected. The X folds it
+  // into the bubble ("Déjanos tus datos"); once closed, it stays closed for the rest of the visit.
+  // The "open in a new tab" link in the box header stays as a fallback.
+  const box = document.getElementById("form-box"), fr = document.getElementById("box-frame"), fabBtn = document.getElementById("fab");
+  const formFor = i => i?.form_choice ? data.form.url + "&" + data.form.question + "=" + encodeURIComponent('"' + i.form_choice + '"') : data.form.url;
+  let closedByUser = false;
+  try { closedByUser = sessionStorage.getItem("fpr15-form-closed") === "1"; } catch (e) {}
+  function openForm(url, focus) {
     const ui = data.ui[lang];
-    document.getElementById("dlg-h").textContent = ui.join_title;
-    const nw = document.getElementById("dlg-new");
+    document.getElementById("box-h").textContent = ui.join_title;
+    const nw = document.getElementById("box-new");
     nw.href = url; nw.textContent = ui.form_new_tab;
-    const x = document.getElementById("dlg-x");
-    x.setAttribute("aria-label", ui.close);
-    const fr = document.getElementById("dlg-frame");
+    document.getElementById("box-x").setAttribute("aria-label", ui.close);
     fr.title = ui.contact;
-    fr.src = url + (url.includes("?") ? "&" : "?") + "embed=true";
-    if (typeof dlg.showModal !== "function") return open(url, "_blank", "noopener");
-    dlg.showModal(); document.body.classList.add("dlg-open");
+    const src = url + (url.includes("?") ? "&" : "?") + "embed=true";
+    if (fr.dataset.src !== src) { fr.src = src; fr.dataset.src = src; } // reopening keeps what was typed
+    box.hidden = false; fabBtn.hidden = true;
+    if (focus) document.getElementById("box-x").focus();
   }
-  dlg.addEventListener("close", () => { document.body.classList.remove("dlg-open"); document.getElementById("dlg-frame").src = "about:blank"; });
-  document.getElementById("dlg-x").addEventListener("click", () => dlg.close());
-  dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
+  function closeForm() {
+    box.hidden = true; fabBtn.hidden = !data.form;
+    closedByUser = true;
+    try { sessionStorage.setItem("fpr15-form-closed", "1"); } catch (e) {}
+    fabBtn.focus();
+  }
+  // Called after every render: open the box by itself on an initiative page.
+  function autoOpen() {
+    if (!data.form) return;
+    if (!box.hidden) { // language switch while open: refresh the header only
+      const ui = data.ui[lang];
+      document.getElementById("box-h").textContent = ui.join_title;
+      document.getElementById("box-new").textContent = ui.form_new_tab;
+      document.getElementById("box-x").setAttribute("aria-label", ui.close);
+      fabBtn.hidden = true; return;
+    }
+    const i = data.initiatives.find(i => i.id === focusId());
+    if (i && !closedByUser) setTimeout(() => { if (box.hidden && focusId() === i.id) openForm(formFor(i), false); }, 700);
+  }
+  document.getElementById("box-x").addEventListener("click", closeForm);
+  box.addEventListener("keydown", e => { if (e.key === "Escape") closeForm(); });
   document.addEventListener("click", e => {
     const a = e.target.closest("a.cta, a[data-form]");
     if (!a || !data?.form || !a.href.startsWith(data.form.url) || e.ctrlKey || e.metaKey || e.shiftKey) return;
     e.preventDefault();
-    openForm(a.href);
+    openForm(a.href, true);
   });
-  document.getElementById("fab").addEventListener("click", () => {
-    // In the single-initiative view, preselect that initiative in the form.
+  fabBtn.addEventListener("click", () => {
     const i = data.initiatives.find(i => i.id === focusId());
-    const url = i?.form_choice ? data.form.url + "&" + data.form.question + "=" + encodeURIComponent('"' + i.form_choice + '"') : data.form.url;
     window.goatcounter?.count?.({ path: "form-fab" + (i ? "-" + i.id : ""), title: "Formulario", event: true });
-    openForm(url);
+    openForm(formFor(i), true);
   });
 
   // Count clicks on the form button as GoatCounter events, one per initiative.
