@@ -122,7 +122,6 @@
         "caption_es": "Vista desde El Yunque.",
         "caption_en": "View from El Yunque."
       },
-      "presenters": "Equipo de FPR",
       "link": {
         "url_es": "https://foundationforpuertorico.org/es/ersv/",
         "url_en": "https://foundationforpuertorico.org/en/ersv/",
@@ -144,9 +143,17 @@
         ],
         "intro_blocks": [
           {
+            "type": "map",
+            "src": "assets/img/ersv/mapa-region-este.svg",
+            "alt_es": "Mapa de puntos de Puerto Rico con la Región Este resaltada en rojo, incluidas las islas de Vieques y Culebra.",
+            "alt_en": "Dot map of Puerto Rico with the Eastern Region highlighted in red, including the islands of Vieques and Culebra.",
+            "caption_es": "Los 15 municipios de la Región Este.",
+            "caption_en": "The 15 municipalities of the Eastern Region."
+          },
+          {
             "type": "callout",
             "tone": "red",
-            "style": "plain",
+            "style": "plain bare",
             "text_es": "**Canóvanas · Ceiba · Culebra · Fajardo · Humacao · Juncos · Las Piedras · Loíza · Luquillo · Maunabo · Naguabo · Río Grande · San Lorenzo · Vieques · Yabucoa**",
             "text_en": "**Canóvanas · Ceiba · Culebra · Fajardo · Humacao · Juncos · Las Piedras · Loíza · Luquillo · Maunabo · Naguabo · Río Grande · San Lorenzo · Vieques · Yabucoa**"
           }
@@ -214,7 +221,7 @@
                 "items": [
                   {
                     "tone": "blue",
-                    "icon": "arrows",
+                    "icon": "img:assets/img/ersv/pilar-transportacion.svg",
                     "title_es": "Transportación y movilidad",
                     "title_en": "Transportation and mobility",
                     "text_es": [
@@ -226,7 +233,7 @@
                   },
                   {
                     "tone": "green",
-                    "icon": "sparkle",
+                    "icon": "img:assets/img/ersv/pilar-atracciones.webp",
                     "title_es": "Atracciones",
                     "title_en": "Attractions",
                     "text_es": [
@@ -238,7 +245,7 @@
                   },
                   {
                     "tone": "yellow",
-                    "icon": "grad",
+                    "icon": "img:assets/img/ersv/pilar-capital-humano.webp",
                     "title_es": "Capital humano",
                     "title_en": "Human capital",
                     "text_es": [
@@ -250,7 +257,7 @@
                   },
                   {
                     "tone": "red",
-                    "icon": "users",
+                    "icon": "img:assets/img/ersv/pilar-gobernanza.webp",
                     "title_es": "Gobernanza regional",
                     "title_en": "Regional governance",
                     "text_es": [
@@ -340,16 +347,18 @@
           }
         ],
         "cta": {
-          "tone": "red",
+          "style": "text",
           "action": "link",
           "kicker_es": "Conoce más",
           "kicker_en": "Learn more",
-          "title_es": "Conoce la Visión Estratégica",
-          "title_en": "Explore the Strategic Vision",
-          "text_es": "El informe completo de la Visión Estratégica de la Región Este y sus cuatro pilares.",
-          "text_en": "The full Eastern Region Strategic Vision report and its four pillars.",
-          "button_es": "Ir a la Visión Estratégica",
-          "button_en": "Go to the Strategic Vision"
+          "title_es": "Acerca de la Visión Estratégica del Este",
+          "title_en": "About the Eastern Region Strategic Vision",
+          "text_es": "El informe completo y sus cuatro pilares ofrecen más información sobre las propuestas, las ideas transformadoras y las iniciativas para el conjunto de los 15 municipios de la región.",
+          "text_en": "The full report and its four pillars offer more detail on the proposals, transformative ideas and initiatives for all 15 municipalities in the region.",
+          "link_lead_es": "Lea el informe en ",
+          "link_lead_en": "Read the report at ",
+          "link_es": "Visión Estratégica de la Región Este",
+          "link_en": "Eastern Region Strategic Vision"
         }
       },
       "pillar": "feature",
