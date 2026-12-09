@@ -371,6 +371,10 @@ body{overflow-x:clip}
 .b-cta.t-red a{background:#fff;color:var(--red-700)}
 .ini .b-src{font-size:12px;color:var(--gray);margin:24px 0 0;line-height:1.45}
 .ini .b-cta+.b-src{margin-top:36px}
+.b-more{margin:44px 0 0}
+.b-more h3{font-size:clamp(22px,3.6vw,30px);margin:0 0 10px;line-height:1.15}
+.b-more p{margin:0;max-width:70ch}
+.b-more a{color:var(--red-700);font-weight:700}
 .board .meta{margin-top:32px}
 /* two headed columns (¿Qué es? / ¿Por qué es importante?) */
 .b-cols{display:grid;gap:8px 40px}
@@ -844,7 +848,10 @@ body{overflow-x:clip}
     const linkUrl = i.link ? (i.link.url || t(i.link, "url")) : "";
     const formUrl = data.form && i.form_choice ? data.form.url + "&" + data.form.question + "=" + encodeURIComponent('"' + i.form_choice + '"') : "";
     const ctaHref = b.cta && b.cta.action !== "form" ? linkUrl : "";
-    const cta = ctaHref ? `<aside class="b-cta${tone(b.cta)}">${t(b.cta, "kicker") ? `<p class="kick">${tx(b.cta, "kicker")}</p>` : ""}<h3>${tx(b.cta, "title")}</h3>${t(b.cta, "text") ? `<p>${tx(b.cta, "text")}</p>` : ""}<a href="${esc(ctaHref)}"${ctaHref.startsWith("http") ? ' target="_blank" rel="noopener"' : ""}${b.cta.action === "form" ? ' data-form' : ""}>${esc(t(b.cta, "button") || ui.more)} →</a></aside>` : "";
+    // cta.style "text": a plain paragraph (no box, no button) with the official link inline.
+    const ctaLink = ctaHref ? `<a href="${esc(ctaHref)}"${ctaHref.startsWith("http") ? ' target="_blank" rel="noopener"' : ""}>${esc(t(b.cta, "link") || t(i.link, "label"))}</a>` : "";
+    const cta = ctaHref && b.cta.style === "text" ? `<section class="b-more">${t(b.cta, "kicker") ? `<p class="kick">${tx(b.cta, "kicker")}</p>` : ""}<h3>${tx(b.cta, "title")}</h3><p>${tx(b.cta, "text")} ${esc(t(b.cta, "link_lead") || "")}${ctaLink}.</p></section>`
+      : ctaHref ? `<aside class="b-cta${tone(b.cta)}">${t(b.cta, "kicker") ? `<p class="kick">${tx(b.cta, "kicker")}</p>` : ""}<h3>${tx(b.cta, "title")}</h3>${t(b.cta, "text") ? `<p>${tx(b.cta, "text")}</p>` : ""}<a href="${esc(ctaHref)}"${ctaHref.startsWith("http") ? ' target="_blank" rel="noopener"' : ""}${b.cta.action === "form" ? ' data-form' : ""}>${esc(t(b.cta, "button") || ui.more)} →</a></aside>` : "";
     return `
       <article class="ini board ${b.style || "hub"}${solo ? " solo" : ""}"${solo ? "" : ` id="${i.id}"`} data-id="${i.id}" aria-labelledby="h-${i.id}">
         ${top ? fig("top") : ""}
