@@ -279,6 +279,9 @@ body{overflow-x:clip}
 .ico{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--cl,var(--off));color:var(--cd,var(--charcoal))}
 .ico svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .ico.txt{font-weight:700;font-size:17px}
+.ico.img{background:none;border-radius:0;width:56px;height:56px}.ico.img img{width:100%;height:100%;object-fit:contain}
+.b-map{margin:0}.b-map img{display:block;width:100%;max-width:760px;height:auto;aspect-ratio:868/536;object-fit:contain;background:none;border-radius:0;margin:0 auto}
+.b-map figcaption{font-size:14px;color:var(--gray);text-align:center;margin-top:6px}
 .ico.solid{background:var(--c,var(--blue));color:#fff;width:56px;height:56px}.ico.solid svg{width:26px;height:26px}
 .t-yellow .ico.solid,.t-green .ico.solid{color:var(--charcoal)}
 /* compare: today vs. with the initiative */
@@ -778,8 +781,9 @@ body{overflow-x:clip}
     filedollar:'<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4M12 18v-1M12 11v-1M14 11h-2.5a1.5 1.5 0 0 0 0 3h1a1.5 1.5 0 0 1 0 3H10"/>',
     arrows:'<path d="M4 7h14l-3-3M4 12h16l-3-3M4 17h14l-3-3"/>'
   };
-  // An icon name from ICONS, or "txt:1ª" for a short text badge.
-  const icon = (n, cls = "") => !n ? "" : n.startsWith("txt:") ? `<span class="ico txt ${cls}" aria-hidden="true">${esc(n.slice(4))}</span>`
+  // An icon name from ICONS, "txt:1ª" for a short text badge, or "img:path" for an image icon.
+  const icon = (n, cls = "") => !n ? "" : n.startsWith("img:") ? `<span class="ico img ${cls}" aria-hidden="true"><img src="${esc(n.slice(4))}" alt="" loading="lazy" decoding="async"></span>`
+    : n.startsWith("txt:") ? `<span class="ico txt ${cls}" aria-hidden="true">${esc(n.slice(4))}</span>`
     : `<span class="ico ${cls}" aria-hidden="true"><svg viewBox="0 0 24 24">${ICONS[n] || ICONS.dots}</svg></span>`;
   const paras = (o, k = "text") => arr(o, k).map(p => `<p>${md(p)}</p>`).join("");
   const head = (o, h = "h4") => (t(o, "kicker") ? `<p class="kick">${tx(o, "kicker")}</p>` : "") + (t(o, "title") ? `<${h} class="b-h4">${tx(o, "title")}</${h}>` : "");
@@ -792,6 +796,8 @@ body{overflow-x:clip}
     panel: b => `<div class="${cls("panel", tone(b).trim(), b.style)}">${head(b)}${paras(b)}${b.blocks ? `<div class="b-blocks">${blocks(b.blocks)}</div>` : ""}</div>`,
     row: b => `<div class="b-row"${b.cols ? ` style="--cols:${esc(b.cols)}"` : ""}>${(b.blocks || []).map(x => `<div>${blocks([x])}</div>`).join("")}</div>`,
     photo: b => !showPhotos() ? "" : `<figure class="${cls("b-photo", b.style)}"><img src="${esc(b.src)}" alt="${esc(t(b, "alt"))}" loading="lazy" decoding="async">${t(b, "caption") ? `<figcaption>${esc(t(b, "caption"))}</figcaption>` : ""}</figure>`,
+    // A map or diagram: always shown, even when photos are turned off.
+    map: b => `<figure class="${cls("b-map", b.style)}"><img src="${esc(b.src)}" alt="${esc(t(b, "alt"))}" loading="lazy" decoding="async">${t(b, "caption") ? `<figcaption>${esc(t(b, "caption"))}</figcaption>` : ""}</figure>`,
     chart: b => chart(b),
     compare: b => {
       const side = (s, c) => `<div class="${cls("panel", c, tone(s).trim())}"><p class="kick">${tx(s, "label")}</p><ul class="${b.flow === false ? "" : "flow"}">${(s.items || []).map(x => `<li>${icon(x.icon)}<span>${tx(x, "text")}</span></li>`).join("")}</ul></div>`;
