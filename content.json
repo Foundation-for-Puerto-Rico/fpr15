@@ -144,9 +144,9 @@
         "intro_blocks": [
           {
             "type": "map",
-            "src": "assets/img/ersv/mapa-region-este.png",
-            "alt_es": "Imagen satelital de la Región Este de Puerto Rico: los 15 municipios, desde Loíza y Canóvanas hasta Yabucoa, con las islas de Vieques y Culebra.",
-            "alt_en": "Satellite image of Puerto Rico's Eastern Region: the 15 municipalities, from Loíza and Canóvanas to Yabucoa, with the islands of Vieques and Culebra.",
+            "src": "assets/img/ersv/mapa-region-este.svg",
+            "alt_es": "Mapa de puntos de Puerto Rico con la Región Este resaltada en rojo, incluidas las islas de Vieques y Culebra.",
+            "alt_en": "Dot map of Puerto Rico with the Eastern Region highlighted in red, including the islands of Vieques and Culebra.",
             "caption_es": "Los 15 municipios de la Región Este.",
             "caption_en": "The 15 municipalities of the Eastern Region."
           },
