@@ -30,7 +30,19 @@ header.top .brand img{height:40px;width:auto;display:block}
 .nav{display:flex;gap:4px;margin-left:auto}
 .nav a{font-size:14px;font-weight:600;color:var(--charcoal);text-decoration:none;padding:8px 14px;border-radius:999px}
 .nav a:hover{background:var(--off)}
-@media (max-width:640px){.nav{display:none}}
+.menu-btn{display:none;align-items:center;gap:6px;font:700 13px var(--font);padding:10px 14px;border:0;border-radius:999px;background:var(--off);color:var(--charcoal);cursor:pointer}
+.menu-btn svg{width:16px;height:16px;stroke:currentColor;stroke-width:2.4;fill:none;stroke-linecap:round}
+.nav .m-only{display:none}
+@media (max-width:640px){
+  header.top .wrap{position:relative;gap:8px}
+  header.top .brand{margin-right:auto}
+  .menu-btn{display:inline-flex}
+  .nav{display:none;position:absolute;top:calc(100% + 8px);left:0;right:0;flex-direction:column;gap:2px;margin:0;padding:8px;background:#fff;border:1px solid rgba(42,46,46,.08);border-radius:20px;box-shadow:0 12px 32px rgba(42,46,46,.16)}
+  .nav.open{display:flex}
+  header.top.menu-open{z-index:30}
+  .nav a{font-size:16px;padding:12px 16px;border-radius:12px}
+  .nav .m-only{display:block}
+}
 .lang{display:flex;gap:2px;background:var(--off);border-radius:999px;padding:3px}
 .lang button{font:700 13px var(--font);padding:7px 12px;border:0;border-radius:999px;background:transparent;color:var(--charcoal);cursor:pointer}
 .lang button[aria-pressed="true"]{background:var(--charcoal);color:var(--white)}
@@ -484,6 +496,7 @@ body{overflow-x:clip}
 <header class="top"><div class="wrap">
   <a class="brand" href="#inicio"><img src="assets/fpr15-logo.webp" alt="Foundation for Puerto Rico, 15 años" width="1000" height="427"></a>
   <nav class="nav" id="nav" aria-label="Secciones"></nav>
+  <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menú</span></button>
   <div class="lang" role="group" aria-label="Idioma / Language">
     <button type="button" data-lang="es" aria-pressed="true">ES</button>
     <button type="button" data-lang="en" aria-pressed="false">EN</button>
@@ -689,7 +702,8 @@ body{overflow-x:clip}
     fab.hidden = !data.form;
     fab.querySelector("span").textContent = ui.contact;
     if (typeof autoOpen === "function") autoOpen();
-    document.getElementById("nav").innerHTML = `${data.event ? data.event.sessions.map(s => `<a href="#${s.id}">${esc(t(s, "label"))}</a>`).join("") : ""}<a href="#iniciativas">${esc(ui.index)}</a><a href="https://foundationforpuertorico.org/${lang}/">FPR Website</a>`;
+    document.querySelector("#menu-btn span").textContent = lang === "en" ? "Menu" : "Menú";
+    document.getElementById("nav").innerHTML = `<a class="m-only" href="#inicio">${lang === "en" ? "Home" : "Inicio"}</a>${data.event ? data.event.sessions.map(s => `<a href="#${s.id}">${esc(t(s, "label"))}</a>`).join("") : ""}<a href="#iniciativas">${esc(ui.index)}</a><a href="https://foundationforpuertorico.org/${lang}/">FPR Website</a>`;
     // Footer: logo, then the FPR website and social accounts as icons (links in content.json "social").
     const site = { label: "FPR Website", icon: "globe", url: `https://foundationforpuertorico.org/${lang}/` };
     document.getElementById("foot").innerHTML = `<img src="assets/fpr15-logo.webp" alt="Foundation for Puerto Rico, 15 años">
@@ -912,6 +926,14 @@ body{overflow-x:clip}
     e.preventDefault();
     document.querySelector(a.getAttribute("href"))?.scrollIntoView({ block: "start" });
   });
+
+  // Phone menu: the section links fold into a drop-down next to the language switch.
+  const nav = document.getElementById("nav"), menuBtn = document.getElementById("menu-btn");
+  const setMenu = open => { nav.classList.toggle("open", open); nav.closest("header").classList.toggle("menu-open", open); menuBtn.setAttribute("aria-expanded", open); };
+  menuBtn.addEventListener("click", () => setMenu(!nav.classList.contains("open")));
+  nav.addEventListener("click", e => { if (e.target.closest("a")) setMenu(false); });
+  document.addEventListener("click", e => { if (!e.target.closest("header.top")) setMenu(false); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && nav.classList.contains("open")) { setMenu(false); menuBtn.focus(); } });
 
   document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click", () => {
     lang = b.dataset.lang;
