@@ -334,6 +334,7 @@ body{overflow-x:clip}
 .nrow li::before{content:counter(n,decimal-leading-zero);display:block;font-size:30px;font-weight:700;color:var(--blue-700);line-height:1.1;margin-bottom:6px}
 .nrow.boxes li{background:var(--off);border:0;display:flex;gap:10px;align-items:flex-start}
 .nrow.boxes li::before{content:counter(n);font-size:14px;flex:none;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--blue-700);color:#fff;margin:0}
+@media (max-width:559px){.nrow.boxes{grid-template-columns:1fr}}
 /* stats */
 .st{display:flex;flex-direction:column;gap:4px;background:var(--white);border:1px solid var(--gray-soft);border-radius:10px;padding:14px 16px}
 .st.bar{border:0;border-top:5px solid var(--c);border-radius:0;padding:14px 0 0;background:none}
