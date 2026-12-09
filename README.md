@@ -73,7 +73,7 @@ El pie de página muestra el logo, un ícono que lleva a foundationforpuertorico
 La agenda vive en `content.json`, dentro de `"event"`. La página muestra un bloque por sesión (AM y PM), cada uno con su agenda en orden:
 
 - `sessions`: las dos sesiones y sus partes, en orden. Cada parte tiene un `kind`: `opening` (bienvenida), `documentary`, `panel` (apunta a un panel por su clave), `showcase` o `text`.
-- `opening`: quiénes dan la bienvenida y los mensajes de apertura.
+- `opening`: quiénes dan la bienvenida y los mensajes de apertura. Una parte `opening` muestra a todas estas personas, o solo a las que nombra su lista `speakers` (por ejemplo, `"speakers": ["Zulmarie Urrutia"]`).
 - `documentary`: la descripción breve del documental (`summary`) y lo que se ve al tocar **Leer más** (actos, voces y nota).
 - `panels`: cada panel (`am1`, `am2`, `pm1`, `pm2`) con su título, una descripción breve (`summary`), el resto del texto para **Leer más** (`more`; una línea en blanco separa párrafos), quien modera y los panelistas.
 
@@ -84,7 +84,7 @@ Cada persona tiene `name`, su cargo (`title_es` y `title_en`) y su foto en `phot
 | Patsy Ramírez-Arroyo | `patsy-ramirez-arroyo.jpg` |
 | Jon Borschow | `jon-borschow.jpg` |
 | Zulmarie Urrutia | `zulmarie-urrutia.jpg` |
-| Efraín Montalbán | `efrain-montalban.jpg` |
+| Yalixa Rivera Cruz | `yalixa-rivera-cruz.jpg` |
 | Dra. Yogani Govender | `yogani-govender.jpg` |
 | Annie Mayol | `annie-mayol.jpg` |
 | César Santos | `cesar-santos.jpg` |

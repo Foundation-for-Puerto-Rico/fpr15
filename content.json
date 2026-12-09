@@ -4624,10 +4624,10 @@
         "more_es": "Depende también de la economía local, la infraestructura, la salud, el ambiente, la vivienda y la capacidad de las comunidades para organizarse y decidir.\n\nEl panel presenta la resiliencia multidimensional, un concepto que amplía la mirada habitual centrada en los desastres. La conversación parte del programa Whole Community Resilience Planning (WCRP) y de los planes de resiliencia comunitaria que los subrecipientes crearon junto a las comunidades. FPR integra esas experiencias con su propia perspectiva para construir una visión estratégica de resiliencia para todo Puerto Rico.",
         "more_en": "It also depends on the local economy, infrastructure, health, the environment, housing and the ability of communities to organize and decide.\n\nThe panel presents multidimensional resilience, a concept that widens the usual disaster-centered view. The conversation draws on the Whole Community Resilience Planning (WCRP) program and the community resilience plans that subrecipients created with communities. FPR brings those experiences together with its own perspective to build a strategic vision of resilience for all of Puerto Rico.",
         "moderator": {
-          "name": "Efraín Montalbán",
-          "title_es": "Reportero de Negocios, El Nuevo Día",
-          "title_en": "Business Reporter, El Nuevo Día",
-          "photo": "assets/img/panelistas/efrain-montalban.jpg"
+          "name": "Yalixa Rivera Cruz",
+          "title_es": "Directora de Contenido, GFR Media",
+          "title_en": "Content Director, GFR Media",
+          "photo": "assets/img/panelistas/yalixa-rivera-cruz.jpg"
         },
         "panelists": [
           {
@@ -4674,10 +4674,10 @@
         "more_es": "El panel propone mirar la gobernanza más allá de los modelos de gobierno, hacia modelos multisectoriales que construyen una visión compartida e impulsan estrategias y proyectos en alianza.\n\nFPR lo practica en su propio modelo organizacional: una estructura plana, un reclutamiento intencional, una cultura de colaboración abierta a ideas audaces y la inteligencia artificial como tejido conector. FPR entiende que otras organizaciones pueden adoptarlo, incluidos los municipios. Con voces del gobierno municipal y del sector privado, la conversación explorará cómo estos modelos sostienen las iniciativas y convierten los planes en resultados duraderos.",
         "more_en": "The panel proposes looking at governance beyond models of government, toward multisector models that build a shared vision and drive strategies and projects through partnerships.\n\nFPR practices this in its own organizational model: a flat structure, intentional recruiting, a culture of collaboration open to bold ideas, and artificial intelligence as connective tissue. FPR believes other organizations, municipalities included, can adopt it. With voices from municipal government and the private sector, the conversation will explore how these models sustain initiatives and turn plans into lasting results.",
         "moderator": {
-          "name": "Efraín Montalbán",
-          "title_es": "Reportero de Negocios, El Nuevo Día",
-          "title_en": "Business Reporter, El Nuevo Día",
-          "photo": "assets/img/panelistas/efrain-montalban.jpg"
+          "name": "Yalixa Rivera Cruz",
+          "title_es": "Directora de Contenido, GFR Media",
+          "title_en": "Content Director, GFR Media",
+          "photo": "assets/img/panelistas/yalixa-rivera-cruz.jpg"
         },
         "panelists": [
           {
@@ -4817,50 +4817,69 @@
         "tone": "blue",
         "label_es": "Sesión AM",
         "label_en": "AM session",
-        "hours": "8:00 a.m. – 12:00 p.m.",
+        "hours": "8:15 a.m. – 12:35 p.m.",
         "theme_es": "Resiliencia y gobernanza",
         "theme_en": "Resilience and governance",
         "items": [
           {
-            "time": "8:00 a.m.",
+            "time": "8:15 a.m.",
             "kind": "text",
-            "title_es": "Registro y café",
-            "title_en": "Registration and coffee",
-            "note_es": "Llegada de invitados · acomodo en asientos 8:30–8:45",
-            "note_en": "Guest arrival · seating 8:30–8:45"
+            "title_es": "Registro, café y desayuno",
+            "title_en": "Registration, coffee and breakfast",
+            "note_es": "Acomodo en asientos 8:45–9:20",
+            "note_en": "Seating 8:45–9:20"
           },
           {
-            "time": "8:45 a.m.",
+            "time": "9:20 a.m.",
             "kind": "opening",
-            "title_es": "Bienvenida y mensajes de apertura",
+            "speakers": [
+              "Patsy Ramírez-Arroyo",
+              "Jon Borschow"
+            ],
+            "title_es": "Bienvenida y mensaje de apertura",
             "title_en": "Welcome and opening remarks"
           },
           {
-            "time": "8:55 a.m.",
+            "time": "9:35 a.m.",
             "kind": "documentary"
           },
           {
-            "time": "9:40 a.m.",
+            "time": "9:55 a.m.",
+            "kind": "text",
+            "title_es": "Reacción al documental",
+            "title_en": "Reaction to the documentary"
+          },
+          {
+            "time": "10:00 a.m.",
+            "kind": "opening",
+            "speakers": [
+              "Zulmarie Urrutia"
+            ],
+            "title_es": "Mensaje: la visión de FPR",
+            "title_en": "Keynote: FPR’s vision"
+          },
+          {
+            "time": "10:15 a.m.",
             "kind": "panel",
             "panel": "am1"
           },
           {
-            "time": "10:30 a.m.",
+            "time": "11:05 a.m.",
             "kind": "panel",
             "panel": "am2"
           },
           {
-            "time": "11:20 a.m.",
+            "time": "11:50 a.m.",
             "kind": "showcase",
-            "title_es": "Showcase de Iniciativas y networking",
-            "title_en": "Initiatives Showcase and networking",
-            "note_es": "Nuestras iniciativas, de la mano de los Foundation Fellows y el equipo de FPR.",
-            "note_en": "Our initiatives, presented by the Foundation Fellows and the FPR team."
+            "title_es": "Ruta por El Colaboratorio, networking y almuerzo ligero",
+            "title_en": "Colaboratorio tour, networking and light lunch",
+            "note_es": "Recorrido guiado en el que los Foundation Fellows presentan sus iniciativas.",
+            "note_en": "A guided walk in which the Foundation Fellows present their initiatives."
           },
           {
-            "time": "12:00 p.m.",
+            "time": "12:35 p.m.",
             "kind": "text",
-            "title_es": "Cierre de actividad",
+            "title_es": "Cierre de la sesión",
             "title_en": "Closing"
           }
         ]
