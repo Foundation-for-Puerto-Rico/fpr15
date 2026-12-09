@@ -4693,12 +4693,6 @@
             "photo": "assets/img/panelistas/miguel-romero.jpg"
           },
           {
-            "name": "Lcda. Karen Mojica Franceschi",
-            "title_es": "CEO, Asociación de Industriales de Puerto Rico",
-            "title_en": "CEO, Puerto Rico Manufacturers Association",
-            "photo": "assets/img/panelistas/karen-mojica-franceschi.jpg"
-          },
-          {
             "name": "Javier de Jesús",
             "title_es": "Decano, Escuela de Artes, Diseño e Industrias Creativas, Universidad del Sagrado Corazón; pasado estratega de innovación y diseño de impacto de FPR",
             "title_en": "Dean, School of Arts, Design and Creative Industries, Universidad del Sagrado Corazón; former innovation and impact design strategist, FPR",
@@ -4817,50 +4811,69 @@
         "tone": "blue",
         "label_es": "Sesión AM",
         "label_en": "AM session",
-        "hours": "8:00 a.m. – 12:00 p.m.",
+        "hours": "8:15 a.m. – 12:35 p.m.",
         "theme_es": "Resiliencia y gobernanza",
         "theme_en": "Resilience and governance",
         "items": [
           {
-            "time": "8:00 a.m.",
+            "time": "8:15 a.m.",
             "kind": "text",
-            "title_es": "Registro y café",
-            "title_en": "Registration and coffee",
-            "note_es": "Llegada de invitados · acomodo en asientos 8:30–8:45",
-            "note_en": "Guest arrival · seating 8:30–8:45"
+            "title_es": "Registro, café y desayuno",
+            "title_en": "Registration, coffee and breakfast",
+            "note_es": "Acomodo en asientos 8:45–9:20",
+            "note_en": "Seating 8:45–9:20"
           },
           {
-            "time": "8:45 a.m.",
+            "time": "9:20 a.m.",
             "kind": "opening",
-            "title_es": "Bienvenida y mensajes de apertura",
+            "speakers": [
+              "Patsy Ramírez-Arroyo",
+              "Jon Borschow"
+            ],
+            "title_es": "Bienvenida y mensaje de apertura",
             "title_en": "Welcome and opening remarks"
           },
           {
-            "time": "8:55 a.m.",
+            "time": "9:35 a.m.",
             "kind": "documentary"
           },
           {
-            "time": "9:40 a.m.",
+            "time": "9:55 a.m.",
+            "kind": "text",
+            "title_es": "Reacción al documental",
+            "title_en": "Reaction to the documentary"
+          },
+          {
+            "time": "10:00 a.m.",
+            "kind": "opening",
+            "speakers": [
+              "Zulmarie Urrutia"
+            ],
+            "title_es": "Mensaje: la visión de FPR",
+            "title_en": "Keynote: FPR’s vision"
+          },
+          {
+            "time": "10:15 a.m.",
             "kind": "panel",
             "panel": "am1"
           },
           {
-            "time": "10:30 a.m.",
+            "time": "11:05 a.m.",
             "kind": "panel",
             "panel": "am2"
           },
           {
-            "time": "11:20 a.m.",
+            "time": "11:50 a.m.",
             "kind": "showcase",
-            "title_es": "Showcase de Iniciativas y networking",
-            "title_en": "Initiatives Showcase and networking",
-            "note_es": "Nuestras iniciativas, de la mano de los Foundation Fellows y el equipo de FPR.",
-            "note_en": "Our initiatives, presented by the Foundation Fellows and the FPR team."
+            "title_es": "Ruta por El Colaboratorio, networking y almuerzo ligero",
+            "title_en": "Colaboratorio tour, networking and light lunch",
+            "note_es": "Recorrido guiado en el que los Foundation Fellows presentan sus iniciativas.",
+            "note_en": "A guided walk in which the Foundation Fellows present their initiatives."
           },
           {
-            "time": "12:00 p.m.",
+            "time": "12:35 p.m.",
             "kind": "text",
-            "title_es": "Cierre de actividad",
+            "title_es": "Cierre de la sesión",
             "title_en": "Closing"
           }
         ]

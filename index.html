@@ -608,7 +608,8 @@ body{overflow-x:clip}
     const ui = data.ui[lang], ev = data.event;
     let body;
     if (i.kind === "opening") {
-      body = `<h4>${esc(t(i, "title"))}</h4><ul class="people">${ev.opening.map(x => person(x, t(x, "role"))).join("")}</ul>`;
+      const who = i.speakers ? ev.opening.filter(x => i.speakers.includes(x.name)) : ev.opening; // "speakers" picks who speaks at this point
+      body = `<h4>${esc(t(i, "title"))}</h4><ul class="people">${who.map(x => person(x, t(x, "role"))).join("")}</ul>`;
     } else if (i.kind === "documentary") {
       const d = ev.documentary;
       body = `<h4>${esc(t(d, "title"))}: ${esc(t(d, "name"))}</h4><p class="sum">${esc(t(d, "summary"))}</p>`;
