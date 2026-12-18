@@ -29,28 +29,25 @@
       "join_title": "¿Quieres ser parte de lo que viene?",
       "join_text": "Déjanos tus datos y el equipo de FPR se comunicará contigo sobre las iniciativas que te interesan.",
       "sources": "Fuentes",
-      "agenda": "Agenda",
-      "agenda_title": "Un día para celebrar 15 años y pensar en los próximos",
-      "agenda_lede": "Acompáñanos a celebrar 15 años transformando el conocimiento en acción e impulsando el desarrollo socioeconómico de Puerto Rico.\n\nDesde sus comienzos, Foundation for Puerto Rico ha apostado por la colaboración, la innovación y la sostenibilidad como motores de cambio para nuestra isla. Será una ocasión para reencontrarnos con quienes han sido parte de esta historia, revivir los momentos que nos han definido y compartir hacia dónde vamos en los próximos años.",
+      "agenda": "Conversaciones",
+      "agenda_title": "Cuatro conversaciones sobre el futuro de Puerto Rico",
+      "agenda_lede": "Foundation for Puerto Rico celebró sus 15 años con un día de conversación en El Colaboratorio. Cuatro paneles reunieron a voces de las comunidades, el gobierno, la academia y el sector privado para pensar en los próximos años de Puerto Rico.\n\nCada panel tiene su video completo. Antes de cada uno, un breve contexto explica de qué trata la conversación y quiénes participan.",
       "moderator": "Modera",
       "virtual": "virtual",
-      "read_more": "Leer más",
-      "read_less": "Leer menos",
-      "session_open": "Ver agenda completa",
-      "session_close": "Ocultar agenda",
       "doc_acts": "La historia, en una apertura y cinco actos",
       "doc_voices": "Quiénes cuentan la historia",
       "see_initiatives": "Ver las iniciativas",
       "panel": "Panel",
-      "see_agenda": "Ver la agenda",
-      "agenda_kicker": "Miércoles 9 de diciembre de 2026",
-      "agenda_where": "El Colaboratorio, 1511 Calle Antonsanti, La Ciudadela, San Juan · En vivo por YouTube · Primer encuentro de una serie que continuará durante 2027",
+      "see_agenda": "Ver las conversaciones",
+      "agenda_kicker": "9 de diciembre de 2026 · El Colaboratorio, San Juan",
       "ini_kicker": "Showcase de Iniciativas",
       "ini_title": "Lo que impulsamos hoy",
       "ini_lede": "Desde nuestra fundación hemos trabajado en un sinnúmero de programas clave que son la base de lo que hacemos hoy. De ese trabajo nacen iniciativas como el Laboratorio Comunitario de Innovación y la Visión Estratégica de la Región Este, donde reunimos nuestros enfoques por tema y junto a aliados, para conectar los problemas que identificamos con las soluciones que diseñamos. Explora cada una con mente abierta y descubre cómo colaborar con nuestro trabajo.",
       "pillars_of": "Sus cuatro pilares",
       "feature_label": "El punto de partida",
-      "open": "Ver más"
+      "open": "Ver más",
+      "watch_on_youtube": "Ver en YouTube",
+      "participants": "Participan"
     },
     "en": {
       "kicker": "15 years · Foundation for Puerto Rico",
@@ -80,28 +77,25 @@
       "join_title": "Want to be part of what comes next?",
       "join_text": "Leave us your details and the FPR team will reach out about the initiatives that interest you.",
       "sources": "Sources",
-      "agenda": "Agenda",
-      "agenda_title": "A day to celebrate 15 years and think about the next ones",
-      "agenda_lede": "Join us to celebrate 15 years of turning knowledge into action and driving Puerto Rico's socioeconomic development.\n\nSince its beginnings, Foundation for Puerto Rico has bet on collaboration, innovation and sustainability as engines of change for our island. It will be a chance to reconnect with those who have been part of this story, relive the moments that have defined us and share where we are headed in the years ahead.",
+      "agenda": "Conversations",
+      "agenda_title": "Four conversations about Puerto Rico’s future",
+      "agenda_lede": "Foundation for Puerto Rico celebrated its 15th anniversary with a day of conversation at El Colaboratorio. Four panels brought together voices from communities, government, academia and the private sector to think about Puerto Rico’s years ahead.\n\nEach panel has its full video. Before each one, a short context explains what the conversation is about and who takes part.",
       "moderator": "Moderator",
       "virtual": "virtual",
-      "read_more": "Read more",
-      "read_less": "Read less",
-      "session_open": "See full agenda",
-      "session_close": "Hide agenda",
       "doc_acts": "The story, in an opening and five acts",
       "doc_voices": "Who tells the story",
       "see_initiatives": "See the initiatives",
       "panel": "Panel",
-      "see_agenda": "See the agenda",
-      "agenda_kicker": "Wednesday, December 9, 2026",
-      "agenda_where": "El Colaboratorio, 1511 Calle Antonsanti, La Ciudadela, San Juan · Live on YouTube · The first event in a series that continues through 2027",
+      "see_agenda": "Watch the conversations",
+      "agenda_kicker": "December 9, 2026 · El Colaboratorio, San Juan",
       "ini_kicker": "Initiatives Showcase",
       "ini_title": "What we're working on today",
       "ini_lede": "Since our founding, we have worked on countless key programs that are the building blocks of what we do today. From that work come initiatives like the Community Innovation Lab and the Eastern Region Strategic Vision, where we bring our approaches together by theme and with partners, to connect the problems we identify with the solutions we design. Explore each one with an open mind and discover how you can collaborate with our work.",
       "pillars_of": "Its four pillars",
       "feature_label": "Where it starts",
-      "open": "See more"
+      "open": "See more",
+      "watch_on_youtube": "Watch on YouTube",
+      "participants": "Speakers"
     }
   },
   "initiatives": [
@@ -4520,101 +4514,17 @@
     "question": "r603ef3bf50494104bd03963b50706d93"
   },
   "event": {
-    "opening": [
-      {
-        "name": "Patsy Ramírez-Arroyo",
-        "title_es": "Directora de Desarrollo y Mercadeo, FPR",
-        "title_en": "Director of Development and Marketing, FPR",
-        "photo": "assets/img/panelistas/patsy-ramirez-arroyo.jpg",
-        "role_es": "Bienvenida",
-        "role_en": "Welcome"
-      },
-      {
-        "name": "Jon Borschow",
-        "title_es": "Fundador y presidente, FPR",
-        "title_en": "Founder and President, FPR",
-        "photo": "assets/img/panelistas/jon-borschow.jpg",
-        "role_es": "Mensaje",
-        "role_en": "Remarks"
-      },
-      {
-        "name": "Zulmarie Urrutia",
-        "title_es": "Directora de Gestión de Riesgos, Fulcro Insurance; tesorera de la Junta de Directores de FPR",
-        "title_en": "Risk Management Director, Fulcro Insurance; Treasurer, FPR Board of Directors",
-        "photo": "assets/img/panelistas/zulmarie-urrutia.jpg",
-        "role_es": "Mensaje",
-        "role_en": "Remarks"
-      }
-    ],
-    "documentary": {
-      "title_es": "Estreno del documental",
-      "title_en": "Documentary premiere",
-      "name_es": "«15 años de Foundation for Puerto Rico»",
-      "name_en": "“15 Years of Foundation for Puerto Rico”",
-      "summary_es": "Cómo una idea se convirtió en estrategia, la estrategia en industria y la industria en instituciones. Parte del lema que ha guiado a FPR desde 2011: no hay futuro en reconstruir el pasado.",
-      "summary_en": "How an idea became a strategy, the strategy an industry and the industry institutions. It starts from the motto that has guided FPR since 2011: there is no future in rebuilding the past.",
-      "acts": [
-        {
-          "name_es": "Apertura",
-          "name_en": "Opening",
-          "text_es": "De dónde venía Puerto Rico y qué es FPR: una organización que busca la raíz de los problemas y diseña soluciones implementables.",
-          "text_en": "Where Puerto Rico was coming from and what FPR is: an organization that looks for the root of problems and designs solutions that can be put into practice."
-        },
-        {
-          "name_es": "1. La Idea",
-          "name_en": "1. The Idea",
-          "years_es": "2011–2015",
-          "years_en": "2011–2015",
-          "text_es": "La fundación de FPR y la alianza con el MIT, el retiro multisectorial en Vieques, las 57 ideas agrupadas en cuatro plataformas y tres estrategias, Imagine Santurce, Kiva y la apertura de El Colaboratorio como casa para la colaboración.",
-          "text_en": "FPR’s founding and the partnership with MIT, the multisector retreat in Vieques, the 57 ideas grouped into four platforms and three strategies, Imagine Santurce, Kiva and the opening of El Colaboratorio as a home for collaboration."
-        },
-        {
-          "name_es": "2. La Idea se Vuelve Política",
-          "name_en": "2. The Idea Becomes Policy",
-          "years_es": "2015–2017",
-          "years_en": "2015–2017",
-          "text_es": "La economía del visitante como estrategia que va más allá del turismo, los estudios que la sustentaron, la visión «2+2=7» y el modelo de mercadeo de destino que se hizo ley y dio origen a Discover Puerto Rico.",
-          "text_en": "The visitor economy as a strategy that goes beyond tourism, the studies behind it, the “2+2=7” vision and the destination marketing model that became law and gave rise to Discover Puerto Rico."
-        },
-        {
-          "name_es": "3. La Prueba",
-          "name_en": "3. The Test",
-          "years_es": "2017–2022",
-          "years_en": "2017–2022",
-          "text_es": "La respuesta al huracán María: más de 500 voluntarios desde El Colaboratorio, el Small Business Cash Grant Program a semanas de la tormenta, la iniciativa Bottom Up, los primeros fondos federales, el programa WCRP y las respuestas a los terremotos, la pandemia y el huracán Fiona.",
-          "text_en": "The response to Hurricane María: more than 500 volunteers working from El Colaboratorio, the Small Business Cash Grant Program weeks after the storm, the Bottom Up initiative, the first federal funds, the WCRP program and the responses to the earthquakes, the pandemic and Hurricane Fiona."
-        },
-        {
-          "name_es": "4. De Vuelta a las Ideas",
-          "name_en": "4. Back to Ideas",
-          "years_es": "2021–hoy",
-          "years_en": "2021–today",
-          "text_es": "La inteligencia artificial al servicio de Puerto Rico, el estudio sobre vivienda, la alianza en El Yunque, el Laboratorio Comunitario de Innovación, la Visión Estratégica de la Región Este, la Ruta Patrimonial del Azúcar, las alianzas con universidades, el modelo organizacional por equipos y los Foundation Fellows.",
-          "text_en": "Artificial intelligence in service of Puerto Rico, the housing study, the partnership in El Yunque, the Community Innovation Lab, the Eastern Region Strategic Vision, the Sugar Heritage Route, university partnerships, the team-based organizational model and the Foundation Fellows."
-        },
-        {
-          "name_es": "5. El Legado",
-          "name_en": "5. The Legacy",
-          "text_es": "El balance de 15 años: más de 2,000 negocios respaldados, más de 1,000 aliados y 78 comunidades más resilientes. Cierra con una invitación de Jon Borschow a sumarse a lo que viene.",
-          "text_en": "The balance of 15 years: more than 2,000 businesses supported, more than 1,000 partners and 78 more resilient communities. It closes with an invitation from Jon Borschow to join what comes next."
-        }
-      ],
-      "voices_es": "El documental reúne entrevistas con Jon Borschow y Damaris Ocasio, miembros de la Junta de Directores, personal actual y pasado de FPR, Foundation Fellows, aliados de la academia y del ecosistema empresarial, exgobernadores de distintos partidos y exsecretarios del Departamento de Desarrollo Económico y Comercio (DDEC). Varias de esas voces participan también en los paneles del día.",
-      "voices_en": "The documentary brings together interviews with Jon Borschow and Damaris Ocasio, members of the Board of Directors, current and former FPR staff, Foundation Fellows, partners from academia and the business ecosystem, former governors from different parties and former secretaries of the Department of Economic Development and Commerce (DDEC). Several of those voices also take part in the day’s panels.",
-      "note_es": "Este resumen anticipa lo que posiblemente se presente; el corte final puede variar.",
-      "note_en": "This is a preview of what may be shown; the final cut may change."
-    },
     "panels": {
       "am1": {
         "n": "I",
+        "tone": "blue",
+        "video": "rU0FznkYGlI",
         "topic_es": "Resiliencia multidimensional",
         "topic_en": "Multidimensional resilience",
         "title_es": "Hacia una resiliencia multidimensional: comunidades que miran al futuro",
         "title_en": "Toward multidimensional resilience: communities looking to the future",
-        "summary_es": "Puerto Rico ha vivido huracanes, terremotos y una pandemia en menos de una década. Esas experiencias dejaron una lección: la resiliencia no se limita a responder a la emergencia ni a reconstruir lo perdido.",
-        "summary_en": "Puerto Rico has lived through hurricanes, earthquakes and a pandemic in less than a decade. Those experiences left a lesson: resilience is not only about responding to an emergency or rebuilding what was lost.",
-        "more_es": "Depende también de la economía local, la infraestructura, la salud, el ambiente, la vivienda y la capacidad de las comunidades para organizarse y decidir.\n\nEl panel presenta la resiliencia multidimensional, un concepto que amplía la mirada habitual centrada en los desastres. La conversación parte del programa Whole Community Resilience Planning (WCRP) y de los planes de resiliencia comunitaria que los subrecipientes crearon junto a las comunidades. FPR integra esas experiencias con su propia perspectiva para construir una visión estratégica de resiliencia para todo Puerto Rico.",
-        "more_en": "It also depends on the local economy, infrastructure, health, the environment, housing and the ability of communities to organize and decide.\n\nThe panel presents multidimensional resilience, a concept that widens the usual disaster-centered view. The conversation draws on the Whole Community Resilience Planning (WCRP) program and the community resilience plans that subrecipients created with communities. FPR brings those experiences together with its own perspective to build a strategic vision of resilience for all of Puerto Rico.",
+        "context_es": "Puerto Rico ha vivido huracanes, terremotos y una pandemia en menos de una década. Esas experiencias dejaron una lección: la resiliencia no se limita a responder a la emergencia ni a reconstruir lo perdido. Depende también de la economía local, la infraestructura, la salud, el ambiente, la vivienda y la capacidad de las comunidades para organizarse y decidir.\n\nEste panel presenta la resiliencia multidimensional, un concepto que amplía la mirada habitual centrada en los desastres. La conversación parte del programa Whole Community Resilience Planning (WCRP) y de los planes de resiliencia comunitaria que los subrecipientes crearon junto a las comunidades. FPR integra esas experiencias con su propia perspectiva para construir una visión estratégica de resiliencia para todo Puerto Rico.",
+        "context_en": "Puerto Rico has lived through hurricanes, earthquakes and a pandemic in less than a decade. Those experiences left a lesson: resilience is not only about responding to an emergency or rebuilding what was lost. It also depends on the local economy, infrastructure, health, the environment, housing and the ability of communities to organize and decide.\n\nThis panel presents multidimensional resilience, a concept that widens the usual disaster-centered view. The conversation draws on the Whole Community Resilience Planning (WCRP) program and the community resilience plans that subrecipients created with communities. FPR brings those experiences together with its own perspective to build a strategic vision of resilience for all of Puerto Rico.",
         "moderator": {
           "name": "Efraín Montalbán",
           "title_es": "Reportero de Negocios, El Nuevo Día",
@@ -4657,14 +4567,14 @@
       },
       "am2": {
         "n": "II",
+        "tone": "blue",
+        "video": "dV_4PavbkIE",
         "topic_es": "Modelos de gobernanza",
         "topic_en": "Governance models",
         "title_es": "De la visión a la acción: gobernanza para transformar Puerto Rico",
         "title_en": "From vision to action: governance to transform Puerto Rico",
-        "summary_es": "Puerto Rico cuenta con planes y talento para su desarrollo. El reto está en darles continuidad: una iniciativa perdura cuando tiene el respaldo de muchos sectores.",
-        "summary_en": "Puerto Rico has plans and talent for its development. The challenge is keeping them going: an initiative lasts when many sectors support it.",
-        "more_es": "El panel propone mirar la gobernanza más allá de los modelos de gobierno, hacia modelos multisectoriales que construyen una visión compartida e impulsan estrategias y proyectos en alianza.\n\nFPR lo practica en su propio modelo organizacional: una estructura plana, un reclutamiento intencional, una cultura de colaboración abierta a ideas audaces y la inteligencia artificial como tejido conector. FPR entiende que otras organizaciones pueden adoptarlo, incluidos los municipios. Con voces del gobierno municipal y del sector privado, la conversación explorará cómo estos modelos sostienen las iniciativas y convierten los planes en resultados duraderos.",
-        "more_en": "The panel proposes looking at governance beyond models of government, toward multisector models that build a shared vision and drive strategies and projects through partnerships.\n\nFPR practices this in its own organizational model: a flat structure, intentional recruiting, a culture of collaboration open to bold ideas, and artificial intelligence as connective tissue. FPR believes other organizations, municipalities included, can adopt it. With voices from municipal government and the private sector, the conversation will explore how these models sustain initiatives and turn plans into lasting results.",
+        "context_es": "Puerto Rico cuenta con planes y talento para su desarrollo. El reto está en darles continuidad: una iniciativa perdura cuando tiene el respaldo de muchos sectores.\n\nEste panel propone mirar la gobernanza más allá de los modelos de gobierno, hacia modelos multisectoriales que construyen una visión compartida e impulsan estrategias y proyectos en alianza. FPR lo practica en su propio modelo organizacional: una estructura plana, un reclutamiento intencional, una cultura de colaboración abierta a ideas audaces y la inteligencia artificial como tejido conector. FPR entiende que otras organizaciones pueden adoptarlo, incluidos los municipios.\n\nCon voces del gobierno municipal y del sector privado, la conversación explora cómo estos modelos sostienen las iniciativas y convierten los planes en resultados duraderos.",
+        "context_en": "Puerto Rico has plans and talent for its development. The challenge is keeping them going: an initiative lasts when many sectors support it.\n\nThis panel proposes looking at governance beyond models of government, toward multisector models that build a shared vision and drive strategies and projects through partnerships. FPR practices this in its own organizational model: a flat structure, intentional recruiting, a culture of collaboration open to bold ideas, and artificial intelligence as connective tissue. FPR believes other organizations, municipalities included, can adopt it.\n\nWith voices from municipal government and the private sector, the conversation explores how these models sustain initiatives and turn plans into lasting results.",
         "moderator": {
           "name": "Efraín Montalbán",
           "title_es": "Reportero de Negocios, El Nuevo Día",
@@ -4706,14 +4616,14 @@
       },
       "pm1": {
         "n": "I",
+        "tone": "yellow",
+        "video": "k79pcxzUubM",
         "topic_es": "Desarrollo económico",
         "topic_en": "Economic development",
         "title_es": "La próxima economía de Puerto Rico: oportunidades para crecer y prosperar",
         "title_en": "Puerto Rico’s next economy: opportunities to grow and prosper",
-        "summary_es": "¿Qué oportunidades tiene Puerto Rico para crecer y prosperar en la próxima década? FPR propone una visión económica que traiga ingreso nuevo desde fuera, cree oportunidades de ingreso para su gente y se organice alrededor de sus activos existentes y sus regiones.",
-        "summary_en": "What opportunities does Puerto Rico have to grow and prosper in the next decade? FPR proposes an economic vision that brings in new income from outside, creates income opportunities for its people and is organized around its existing assets and its regions.",
-        "more_es": "Sobre la base industrial de la isla se continúan sumando otros motores de crecimiento, como los servicios de conocimiento, el trabajo remoto y la economía del visitante. Esta última demuestra lo que logra una visión compartida.\n\nEl panel reúne a líderes empresariales y a voces con experiencia en política pública económica. Conversarán sobre los sectores con mayor potencial, el uso de la inteligencia artificial, el desarrollo de conocimiento y las oportunidades que harían que más personas se queden donde viven o regresen. Parte del diálogo cubrirá cómo integrar esfuerzos entre regiones, municipios y sectores para que una visión económica compartida tenga continuidad.",
-        "more_en": "On top of the island’s industrial base, other growth engines keep adding up, such as knowledge services, remote work and the visitor economy. The visitor economy shows what a shared vision can achieve.\n\nThe panel brings together business leaders and voices with experience in economic public policy. They will discuss the sectors with the greatest potential, the use of artificial intelligence, knowledge development and the opportunities that would lead more people to stay where they live or come back. Part of the conversation will cover how to bring regions, municipalities and sectors together so that a shared economic vision has continuity.",
+        "context_es": "¿Qué oportunidades tiene Puerto Rico para crecer y prosperar en la próxima década? FPR propone una visión económica que traiga ingreso nuevo desde fuera, cree oportunidades de ingreso para su gente y se organice alrededor de sus activos existentes y sus regiones. Sobre la base industrial de la isla se continúan sumando otros motores de crecimiento, como los servicios de conocimiento, el trabajo remoto y la economía del visitante. Esta última demuestra lo que logra una visión compartida.\n\nEste panel reúne a líderes empresariales y a voces con experiencia en política pública económica. La conversación cubre los sectores con mayor potencial, el uso de la inteligencia artificial, el desarrollo de conocimiento y las oportunidades que harían que más personas se queden donde viven o regresen. También aborda cómo integrar esfuerzos entre regiones, municipios y sectores para que una visión económica compartida tenga continuidad.",
+        "context_en": "What opportunities does Puerto Rico have to grow and prosper in the next decade? FPR proposes an economic vision that brings in new income from outside, creates income opportunities for its people and is organized around its existing assets and its regions. On top of the island’s industrial base, other growth engines keep adding up, such as knowledge services, remote work and the visitor economy. The visitor economy shows what a shared vision can achieve.\n\nThis panel brings together business leaders and voices with experience in economic public policy. The conversation covers the sectors with the greatest potential, the use of artificial intelligence, knowledge development and the opportunities that would lead more people to stay where they live or come back. It also addresses how to bring regions, municipalities and sectors together so that a shared economic vision has continuity.",
         "moderator": {
           "name": "Joanisabel González",
           "title_es": "Periodista, GFR Media",
@@ -4755,14 +4665,14 @@
       },
       "pm2": {
         "n": "II",
+        "tone": "yellow",
+        "video": "xozPIx0qLAw",
         "topic_es": "Inteligencia artificial",
         "topic_en": "Artificial intelligence",
         "title_es": "Inteligencia artificial: ¿cómo transformará el futuro de Puerto Rico?",
         "title_en": "Artificial intelligence: how will it transform Puerto Rico’s future?",
-        "summary_es": "La capacidad de la inteligencia artificial (IA) crece de forma exponencial. La pregunta para Puerto Rico es qué hacer con esa capacidad.",
-        "summary_en": "The capacity of artificial intelligence (AI) is growing exponentially. The question for Puerto Rico is what to do with that capacity.",
-        "more_es": "En manos de maestros, médicos, empresarios, servidores públicos y líderes comunitarios, la IA puede ampliar sus capacidades: más tiempo para el estudiante y el paciente, mejores datos para decidir, servicios que llegan más rápido y a más pueblos. La tecnología aporta velocidad y alcance; el criterio, la experiencia y la responsabilidad siguen siendo de las personas.\n\nEsa transformación depende de que el acceso llegue a todos. El panel explorará si la IA debe tratarse como una utilidad pública, quién garantizaría el acceso y qué papel les toca al gobierno, al sector privado y a las organizaciones sin fines de lucro. También abordará qué hace falta para democratizar el acceso y acelerar su adopción.",
-        "more_en": "In the hands of teachers, doctors, business owners, public servants and community leaders, AI can expand what they can do: more time for the student and the patient, better data for decisions, services that arrive faster and reach more towns. Technology brings speed and reach; judgment, experience and responsibility remain with people.\n\nThat transformation depends on access reaching everyone. The panel will explore whether AI should be treated as a public utility, who would guarantee access and what role government, the private sector and nonprofits should play. It will also address what it takes to democratize access and speed up adoption.",
+        "context_es": "La capacidad de la inteligencia artificial (IA) crece de forma exponencial. La pregunta para Puerto Rico es qué hacer con esa capacidad. En manos de maestros, médicos, empresarios, servidores públicos y líderes comunitarios, la IA puede ampliar sus capacidades: más tiempo para el estudiante y el paciente, mejores datos para decidir, servicios que llegan más rápido y a más pueblos. La tecnología aporta velocidad y alcance; el criterio, la experiencia y la responsabilidad siguen siendo de las personas.\n\nEsa transformación depende de que el acceso llegue a todos. Este panel explora si la IA debe tratarse como una utilidad pública, quién garantizaría el acceso y qué papel les toca al gobierno, al sector privado y a las organizaciones sin fines de lucro. También aborda qué hace falta para democratizar el acceso y acelerar su adopción.",
+        "context_en": "The capacity of artificial intelligence (AI) is growing exponentially. The question for Puerto Rico is what to do with that capacity. In the hands of teachers, doctors, business owners, public servants and community leaders, AI can expand what they can do: more time for the student and the patient, better data for decisions, services that arrive faster and reach more towns. Technology brings speed and reach; judgment, experience and responsibility remain with people.\n\nThat transformation depends on access reaching everyone. This panel explores whether AI should be treated as a public utility, who would guarantee access and what role government, the private sector and nonprofits should play. It also addresses what it takes to democratize access and speed up adoption.",
         "moderator": {
           "name": "Joanisabel González",
           "title_es": "Periodista, GFR Media",
@@ -4803,114 +4713,13 @@
         ]
       }
     },
-    "sessions": [
-      {
-        "id": "sesion-am",
-        "tone": "blue",
-        "label_es": "Sesión AM",
-        "label_en": "AM session",
-        "hours": "8:00 a.m. – 12:00 p.m.",
-        "theme_es": "Resiliencia y gobernanza",
-        "theme_en": "Resilience and governance",
-        "items": [
-          {
-            "time": "8:00 a.m.",
-            "kind": "text",
-            "title_es": "Registro y café",
-            "title_en": "Registration and coffee",
-            "note_es": "Llegada de invitados · acomodo en asientos 8:30–8:45",
-            "note_en": "Guest arrival · seating 8:30–8:45"
-          },
-          {
-            "time": "8:45 a.m.",
-            "kind": "opening",
-            "title_es": "Bienvenida y mensajes de apertura",
-            "title_en": "Welcome and opening remarks"
-          },
-          {
-            "time": "8:55 a.m.",
-            "kind": "documentary"
-          },
-          {
-            "time": "9:40 a.m.",
-            "kind": "panel",
-            "panel": "am1"
-          },
-          {
-            "time": "10:30 a.m.",
-            "kind": "panel",
-            "panel": "am2"
-          },
-          {
-            "time": "11:20 a.m.",
-            "kind": "showcase",
-            "title_es": "Showcase de Iniciativas y networking",
-            "title_en": "Initiatives Showcase and networking",
-            "note_es": "Nuestras iniciativas, de la mano de los Foundation Fellows y el equipo de FPR.",
-            "note_en": "Our initiatives, presented by the Foundation Fellows and the FPR team."
-          },
-          {
-            "time": "12:00 p.m.",
-            "kind": "text",
-            "title_es": "Cierre de actividad",
-            "title_en": "Closing"
-          }
-        ]
-      },
-      {
-        "id": "sesion-pm",
-        "tone": "yellow",
-        "label_es": "Sesión PM",
-        "label_en": "PM session",
-        "hours": "1:00 p.m. – 5:00 p.m.",
-        "theme_es": "Desarrollo económico e inteligencia artificial",
-        "theme_en": "Economic development and artificial intelligence",
-        "items": [
-          {
-            "time": "1:00 p.m.",
-            "kind": "text",
-            "title_es": "Registro y café",
-            "title_en": "Registration and coffee",
-            "note_es": "Llegada de invitados · acomodo en asientos 1:30–1:45",
-            "note_en": "Guest arrival · seating 1:30–1:45"
-          },
-          {
-            "time": "1:45 p.m.",
-            "kind": "opening",
-            "title_es": "Bienvenida y mensajes de apertura",
-            "title_en": "Welcome and opening remarks"
-          },
-          {
-            "time": "1:55 p.m.",
-            "kind": "documentary"
-          },
-          {
-            "time": "2:40 p.m.",
-            "kind": "panel",
-            "panel": "pm1"
-          },
-          {
-            "time": "3:30 p.m.",
-            "kind": "panel",
-            "panel": "pm2"
-          },
-          {
-            "time": "4:20 p.m.",
-            "kind": "showcase",
-            "title_es": "Showcase de Iniciativas y networking",
-            "title_en": "Initiatives Showcase and networking",
-            "note_es": "Nuestras iniciativas, de la mano de los Foundation Fellows y el equipo de FPR.",
-            "note_en": "Our initiatives, presented by the Foundation Fellows and the FPR team."
-          },
-          {
-            "time": "5:00 p.m.",
-            "kind": "text",
-            "title_es": "Cierre de actividad",
-            "title_en": "Closing"
-          }
-        ]
-      }
-    ]
+    "livestream": {
+      "video": "v03SjEaW3DE",
+      "title_es": "La transmisión completa del día",
+      "title_en": "The full livestream of the day",
+      "context_es": "La transmisión en vivo del 9 de diciembre dura unas ocho horas. Además de los paneles, recoge los mensajes de apertura y el estreno del documental «15 años de Foundation for Puerto Rico».",
+      "context_en": "The December 9 livestream runs about eight hours. Besides the panels, it includes the opening remarks and the premiere of the documentary “15 Years of Foundation for Puerto Rico.”"
+    }
   },
   "pillars": [
     {
