@@ -638,8 +638,7 @@ body{overflow-x:clip}
             <h1><span>${esc(ui.hero_1)}</span> <span class="acc">${esc(ui.hero_2)}</span> <span>${esc(ui.hero_3)}</span></h1>
             <p class="lede">${esc(ui.lede)}</p>
             <div class="hero-btns">
-              ${data.event ? `<a class="btn dark" href="#conversaciones">${esc(ui.see_agenda)} <span aria-hidden="true">→</span></a>` : ""}
-              <a class="btn ${data.event ? "light" : "dark"}" href="#iniciativas">${esc(ui.explore)}</a>
+              <a class="btn dark" href="#iniciativas">${esc(ui.explore)} <span aria-hidden="true">→</span></a>
             </div>
           </div>
           <div class="hero-side">
