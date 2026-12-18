@@ -437,56 +437,18 @@ body{overflow-x:clip}
 .ini-card:hover{box-shadow:0 6px 20px rgba(42,46,46,.1)}
 .ini-card:hover em{background:var(--c);color:#fff}
 .t-yellow .ini-card:hover em,.t-green .ini-card:hover em{color:var(--charcoal)}
-/* ===== Event: one block per session (agenda, speakers and descriptions together) ===== */
-#agenda,.sitting{scroll-margin-top:92px}
+/* ===== Event: one block per panel (context, speakers, then the video) ===== */
+#conversaciones,.talk{scroll-margin-top:92px}
 .ev-lede{margin:-6px 0 18px;color:var(--charcoal);max-width:46em}
-.jump{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 8px}
-.jump a{display:inline-flex;gap:8px;align-items:center;padding:10px 18px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;background:var(--c);color:#fff}
-.jump a.t-yellow{color:var(--charcoal)}
-.jump a span{font-weight:600}
-.sitting{margin:28px 0 0;border-radius:24px;background:linear-gradient(170deg,var(--cl),#fff 320px);border:1px solid var(--cl);padding:24px 22px 10px}
-.sitting{padding-bottom:20px}
-.sitting[open]{padding-bottom:10px}
-.sitting>summary{list-style:none;cursor:pointer}
-.sitting>summary::-webkit-details-marker{display:none}
-.sitting>summary:focus-visible{outline:3px solid var(--c);outline-offset:6px;border-radius:12px}
-.sit-preview{list-style:none;margin:6px 0 12px;padding:0;display:grid;gap:4px;max-width:46em}
-.sit-preview li{font-size:15.5px;line-height:1.4}
-.sit-preview b{color:var(--cd);font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin-right:4px}
-.sitting[open] .sit-preview{display:none}
-.sit-toggle{display:inline-flex;align-items:center;gap:8px;padding:9px 18px;border-radius:999px;background:var(--c);color:#fff;font-weight:700;font-size:15px}
-.t-yellow .sit-toggle{color:var(--charcoal)}
-.sit-toggle::after{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translate(-2px,-2px);transition:transform .15s}
-.sitting[open] .sit-toggle{margin-bottom:8px}
-.sitting[open] .sit-toggle::after{transform:rotate(-135deg) translate(-2px,-2px)}
-.sit-toggle .l{display:none}.sitting[open] .sit-toggle .m{display:none}.sitting[open] .sit-toggle .l{display:inline}
-.sit-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin:0 0 8px}
-.sit-head h3{margin:0;font-size:clamp(26px,4.4vw,38px);line-height:1.1;letter-spacing:-.01em}
-.sit-head h3 small{display:block;font-size:15px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--cd);margin-bottom:4px}
-.sit-head p{margin:0;font-weight:600;color:var(--charcoal)}
-.tl{list-style:none;margin:0;padding:0}
-.tl>li{position:relative;display:grid;grid-template-columns:96px 1fr;gap:16px;padding:12px 0;border-top:1px solid rgba(42,46,46,.08)}
-.tl>li:first-child{border-top:0}
-.tl time{font-weight:700;font-size:15px;color:var(--cd);font-variant-numeric:tabular-nums;padding-top:2px}
-.tl h4{margin:0;font-size:18px;line-height:1.3}
-.tl .note{margin:4px 0 0;font-size:15px;color:var(--gray)}
-.tl .kick{margin:0 0 4px}
-.tl .ptitle{font-size:clamp(18px,2.4vw,21px);line-height:1.25;margin:0 0 4px}
-.tl p.sum{margin:4px 0 0;font-size:15.5px;max-width:46em}
-.more{margin:8px 0 0;max-width:46em}
-.more summary{display:inline-flex;align-items:center;gap:6px;cursor:pointer;font-weight:700;font-size:15px;color:var(--cd);list-style:none;padding:4px 0}
-.more summary::-webkit-details-marker{display:none}
-.more summary::after{content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translate(-2px,-2px);transition:transform .15s}
-.more[open] summary::after{transform:rotate(-135deg) translate(-2px,-2px)}
-.more .l{display:none}.more[open] .m{display:none}.more[open] .l{display:inline}
-.more p{margin:6px 0 10px;font-size:16px}
-.more h5{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gray);margin:14px 0 8px}
-.acts{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.acts li{font-size:15px;line-height:1.45}
-.acts b{display:inline}
-.acts span{color:var(--gray);font-weight:600;font-size:13px;margin-left:6px}
-.more .b-note{font-size:13px}
-.tl .go{display:inline-block;margin-top:8px;font-weight:700;font-size:15px;color:var(--cd)}
+.talk{margin:28px 0 0;border-radius:24px;background:linear-gradient(170deg,var(--cl),#fff 320px);border:1px solid var(--cl);padding:24px 22px}
+.talk .kick{margin:0 0 6px;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--cd)}
+.talk h3{margin:0 0 12px;font-size:clamp(22px,3.4vw,30px);line-height:1.15;letter-spacing:-.01em}
+.talk .ctx p{margin:0 0 12px;font-size:16.5px;max-width:46em}
+.talk h4{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gray);margin:16px 0 0}
+.video{position:relative;margin:20px 0 0;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#111;box-shadow:0 6px 24px rgba(42,46,46,.14)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.yt{display:inline-block;margin-top:10px;font-weight:700;font-size:15px;color:var(--cd)}
+.talk.full{background:#fff;border-color:rgba(42,46,46,.1)}
 .people{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:10px 18px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
 .person{display:grid;grid-template-columns:52px 1fr;column-gap:10px;align-items:center;align-content:center}
 .person>*{grid-column:2}
@@ -495,7 +457,7 @@ body{overflow-x:clip}
 .person b{font-size:14.5px;line-height:1.25}
 .person small{font-size:12.5px;color:var(--gray);line-height:1.3}
 .person .role{font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--cd,var(--gray))}
-@media (max-width:620px){.sitting{padding:20px 14px 6px;margin-left:-8px;margin-right:-8px}.tl>li{grid-template-columns:1fr;gap:4px}.people{grid-template-columns:1fr}}
+@media (max-width:620px){.talk{padding:20px 14px;margin-left:-8px;margin-right:-8px}.people{grid-template-columns:1fr}}
 @media (max-width:520px){body{font-size:16px}.lede,.tagline{font-size:17px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -592,9 +554,9 @@ body{overflow-x:clip}
     }).join("")}</div>`;
   }
 
-  // ===== Event day (data.event in content.json): one block per session, AM then PM. =====
-  // Each block runs the agenda in order; the opening, documentary and panel items carry their
-  // speakers and a short description, with the rest behind "Read more".
+  // ===== Event day (data.event in content.json): one block per panel, in order. =====
+  // Each block gives the context of the conversation, who takes part, then its YouTube video
+  // ("video" is the YouTube id). "livestream" adds the full day's broadcast at the end.
   // Each person's photo lives at their "photo" path; until the file exists, the circle shows initials.
   const initials = n => n.replace(/\b(Hon|Lcda|Dra|Ing)\.\s*/g, "").replace(/[«“"][^»”"]*[»”"]\s*/g, "").split(/\s+/).filter(Boolean).filter((w, n, a) => n === 0 || n === a.length - 1).map(w => w[0].toUpperCase()).join("");
   function person(p, role) {
@@ -603,40 +565,36 @@ body{overflow-x:clip}
     return `<li class="person"><span class="avatar" aria-hidden="true">${esc(initials(p.name))}<img src="${esc(p.photo)}" alt="" loading="lazy" onload="this.style.opacity=1" onerror="this.remove()"></span>
       ${role ? `<span class="role">${esc(role)}</span>` : ""}<b>${esc(p.name)}</b>${sub ? `<small>${esc(sub)}</small>` : ""}</li>`;
   }
-  const readMore = inner => `<details class="more"><summary><span class="m">${esc(data.ui[lang].read_more)}</span><span class="l">${esc(data.ui[lang].read_less)}</span></summary>${inner}</details>`;
-  function agendaItem(i) {
-    const ui = data.ui[lang], ev = data.event;
-    let body;
-    if (i.kind === "opening") {
-      const who = i.speakers ? ev.opening.filter(x => i.speakers.includes(x.name)) : ev.opening; // "speakers" picks who speaks at this point
-      body = `<h4>${esc(t(i, "title"))}</h4><ul class="people">${who.map(x => person(x, t(x, "role"))).join("")}</ul>`;
-    } else if (i.kind === "documentary") {
-      const d = ev.documentary;
-      body = `<h4>${esc(t(d, "title"))}: ${esc(t(d, "name"))}</h4><p class="sum">${esc(t(d, "summary"))}</p>`;
-    } else if (i.kind === "panel") {
-      const p = ev.panels[i.panel];
-      body = `<p class="kick">${esc(ui.panel)} ${esc(p.n)} · ${esc(t(p, "topic"))}</p><h4 class="ptitle">${esc(t(p, "title"))}</h4>
-        <p class="sum">${esc(t(p, "summary"))}</p>${readMore(t(p, "more").split(/\n\n+/).map(x => `<p>${esc(x)}</p>`).join(""))}
-        <ul class="people">${person(p.moderator, ui.moderator)}${p.panelists.map(x => person(x)).join("")}</ul>`;
-    } else {
-      body = `<h4>${esc(t(i, "title"))}</h4>${t(i, "note") ? `<p class="note">${esc(t(i, "note"))}</p>` : ""}${i.kind === "showcase" ? `<a class="go" href="#iniciativas">${esc(ui.see_initiatives)} →</a>` : ""}`;
-    }
-    return `<li><time>${esc(i.time)}</time><div>${body}</div></li>`;
+  const ctxParas = s => s.split(/\n\n+/).map(x => `<p>${esc(x)}</p>`).join("");
+  function video(id, title) {
+    const ui = data.ui[lang];
+    return `<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/${esc(id)}" title="${esc(title)}" loading="lazy"
+        allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+      <a class="yt" href="https://www.youtube.com/watch?v=${esc(id)}" target="_blank" rel="noopener">${esc(ui.watch_on_youtube)} →</a>`;
   }
   function eventSections(ui) {
     const ev = data.event;
     if (!ev) return "";
+    const talk = ([id, p]) => `<article class="talk${tone(p)}" id="panel-${id}" aria-labelledby="panel-${id}-h">
+        <p class="kick">${esc(ui.panel)} · ${esc(t(p, "topic"))}</p>
+        <h3 id="panel-${id}-h">${esc(t(p, "title"))}</h3>
+        <div class="ctx">${ctxParas(t(p, "context"))}</div>
+        <h4>${esc(ui.participants)}</h4>
+        <ul class="people">${person(p.moderator, ui.moderator)}${p.panelists.map(x => person(x)).join("")}</ul>
+        ${p.video ? video(p.video, t(p, "title")) : ""}
+      </article>`;
+    const l = ev.livestream;
     return `
-      <section id="agenda" aria-labelledby="agenda-h">
+      <section id="conversaciones" aria-labelledby="conv-h">
         <p class="kicker sec-kicker">${esc(ui.agenda_kicker)}</p>
-        <h2 class="groups" id="agenda-h">${esc(ui.agenda_title)}</h2>
+        <h2 class="groups" id="conv-h">${esc(ui.agenda_title)}</h2>
         ${ui.agenda_lede.split(/\n\n+/).map(x => `<p class="ev-lede">${esc(x)}</p>`).join("")}
-        ${ev.sessions.map(s => `<details class="sitting${tone(s)}" id="${s.id}">
-          <summary><header class="sit-head"><h3><small>${esc(t(s, "label"))}</small>${esc(s.hours)}</h3></header>
-            <ul class="sit-preview">${s.items.filter(i => i.kind === "panel").map(i => { const p = ev.panels[i.panel]; return `<li><b>${esc(ui.panel)} ${esc(p.n)}</b> ${esc(t(p, "title"))}</li>`; }).join("")}</ul>
-            <span class="sit-toggle"><span class="m">${esc(ui.session_open)}</span><span class="l">${esc(ui.session_close)}</span></span></summary>
-          <ol class="tl">${s.items.map(agendaItem).join("")}</ol>
-        </details>`).join("")}
+        ${Object.entries(ev.panels).map(talk).join("")}
+        ${l ? `<article class="talk full" id="transmision" aria-labelledby="transmision-h">
+          <h3 id="transmision-h">${esc(t(l, "title"))}</h3>
+          <div class="ctx">${ctxParas(t(l, "context"))}</div>
+          ${video(l.video, t(l, "title"))}
+        </article>` : ""}
       </section>`;
   }
 
@@ -680,7 +638,7 @@ body{overflow-x:clip}
             <h1><span>${esc(ui.hero_1)}</span> <span class="acc">${esc(ui.hero_2)}</span> <span>${esc(ui.hero_3)}</span></h1>
             <p class="lede">${esc(ui.lede)}</p>
             <div class="hero-btns">
-              ${data.event ? `<a class="btn dark" href="#agenda">${esc(ui.see_agenda)} <span aria-hidden="true">→</span></a>` : ""}
+              ${data.event ? `<a class="btn dark" href="#conversaciones">${esc(ui.see_agenda)} <span aria-hidden="true">→</span></a>` : ""}
               <a class="btn ${data.event ? "light" : "dark"}" href="#iniciativas">${esc(ui.explore)}</a>
             </div>
           </div>
@@ -711,7 +669,7 @@ body{overflow-x:clip}
     fab.querySelector("span").textContent = ui.contact;
     if (typeof autoOpen === "function") autoOpen();
     document.querySelector("#menu-btn span").textContent = lang === "en" ? "Menu" : "Menú";
-    document.getElementById("nav").innerHTML = `<a class="m-only" href="#inicio">${lang === "en" ? "Home" : "Inicio"}</a>${data.event ? data.event.sessions.map(s => `<a href="#${s.id}">${esc(t(s, "label"))}</a>`).join("") : ""}<a href="#iniciativas">${esc(ui.index)}</a><a href="https://foundationforpuertorico.org/${lang}/">FPR Website</a>`;
+    document.getElementById("nav").innerHTML = `<a class="m-only" href="#inicio">${lang === "en" ? "Home" : "Inicio"}</a>${data.event ? `<a href="#conversaciones">${esc(ui.agenda)}</a>` : ""}<a href="#iniciativas">${esc(ui.index)}</a><a href="https://foundationforpuertorico.org/${lang}/">FPR Website</a>`;
     // Footer: logo, then the FPR website and social accounts as icons (links in content.json "social").
     const site = { label: "FPR Website", icon: "globe", url: `https://foundationforpuertorico.org/${lang}/` };
     document.getElementById("foot").innerHTML = `<img src="assets/fpr15-logo.webp" alt="Foundation for Puerto Rico, 15 años">
@@ -924,8 +882,10 @@ body{overflow-x:clip}
   // Single view opens at the top; the full page scrolls to #iniciativas or an older anchor.
   function goToHash() {
     if (focusId() || !location.hash) return scrollTo(0, 0);
-    const el = document.getElementById(decodeURIComponent(location.hash.slice(1)));
-    if (el?.tagName === "DETAILS") el.open = true; // a link to a session (#sesion-am) opens its agenda
+    // Older links to the agenda and its sessions land on the matching panels.
+    const old = { agenda: "conversaciones", "sesion-am": "panel-am1", "sesion-pm": "panel-pm1" };
+    const h = decodeURIComponent(location.hash.slice(1));
+    const el = document.getElementById(old[h] || h);
     if (el) requestAnimationFrame(() => el.scrollIntoView({ block: "start" }));
   }
 
