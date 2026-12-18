@@ -30,7 +30,19 @@ header.top .brand img{height:40px;width:auto;display:block}
 .nav{display:flex;gap:4px;margin-left:auto}
 .nav a{font-size:14px;font-weight:600;color:var(--charcoal);text-decoration:none;padding:8px 14px;border-radius:999px}
 .nav a:hover{background:var(--off)}
-@media (max-width:640px){.nav{display:none}}
+.menu-btn{display:none;align-items:center;gap:6px;font:700 13px var(--font);padding:10px 14px;border:0;border-radius:999px;background:var(--off);color:var(--charcoal);cursor:pointer}
+.menu-btn svg{width:16px;height:16px;stroke:currentColor;stroke-width:2.4;fill:none;stroke-linecap:round}
+.nav .m-only{display:none}
+@media (max-width:640px){
+  header.top .wrap{position:relative;gap:8px}
+  header.top .brand{margin-right:auto}
+  .menu-btn{display:inline-flex}
+  .nav{display:none;position:absolute;top:calc(100% + 8px);left:0;right:0;flex-direction:column;gap:2px;margin:0;padding:8px;background:#fff;border:1px solid rgba(42,46,46,.08);border-radius:20px;box-shadow:0 12px 32px rgba(42,46,46,.16)}
+  .nav.open{display:flex}
+  header.top.menu-open{z-index:30}
+  .nav a{font-size:16px;padding:12px 16px;border-radius:12px}
+  .nav .m-only{display:block}
+}
 .lang{display:flex;gap:2px;background:var(--off);border-radius:999px;padding:3px}
 .lang button{font:700 13px var(--font);padding:7px 12px;border:0;border-radius:999px;background:transparent;color:var(--charcoal);cursor:pointer}
 .lang button[aria-pressed="true"]{background:var(--charcoal);color:var(--white)}
@@ -97,9 +109,16 @@ h2.groups{font-size:clamp(24px,3.4vw,32px);letter-spacing:-.01em;margin:48px 0 1
 .cards .name{font-weight:600;font-size:15px;line-height:1.3}
 article.ini{padding:44px 0 36px;border-top:1px solid var(--gray-soft);scroll-margin-top:68px}
 article.ini.solo{padding-top:28px;border-top:0}
-.solo-kicker{margin:0;padding-top:28px}
 #otras{border-top:4px solid var(--yellow);padding-top:4px;scroll-margin-top:68px}
 .all{display:inline-block;margin-top:20px;font-weight:600;font-size:15px}
+/* ===== "Other initiatives" at the end of a single initiative: titles only ===== */
+.mini{display:grid;gap:14px;align-items:start;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.mini-g{padding:16px 18px;border-radius:16px;background:linear-gradient(160deg,var(--cl),#fff 75%);border-top:5px solid var(--c)}
+.mini-g h3{margin:0 0 8px;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--charcoal)}
+.mini-g ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.mini-g a{display:block;padding:6px 0;font-size:15.5px;font-weight:600;line-height:1.3;color:var(--charcoal);text-decoration:none}
+.mini-g a::after{content:" →";color:var(--cd)}
+.mini-g a:hover{text-decoration:underline}
 .group{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gray);margin:0 0 4px}
 .ini h2{font-size:clamp(24px,4.6vw,32px);line-height:1.15;margin:0}
 .tagline{font-size:19px;font-weight:600;color:var(--blue-700);margin:14px 0 12px}
@@ -153,6 +172,34 @@ figure.logo img{max-width:220px;aspect-ratio:600/340;object-fit:contain;backgrou
 .cta{display:inline-block;margin:18px 16px 0 0;padding:10px 18px;border-radius:999px;background:var(--red-700);color:#fff;font-weight:700;text-decoration:none}
 .cta:hover,.cta:focus-visible{background:var(--charcoal);color:#fff}
 .back{display:inline-block;margin-top:18px;font-weight:600;font-size:15px}
+/* ===== End of each initiative: large "Déjanos tus datos" block ===== */
+.ini-join{margin:40px 0 8px;padding:32px clamp(22px,4vw,40px);border-radius:24px;background:var(--charcoal);color:#fff;border-top:8px solid var(--red);display:grid;gap:20px;align-items:center;box-shadow:0 12px 32px rgba(42,46,46,.16)}
+@media (min-width:760px){.ini-join{grid-template-columns:1fr auto}}
+.ini-join h3{font-size:clamp(24px,3.2vw,32px);line-height:1.15;margin:0 0 8px;color:#fff}
+.ini-join p{margin:0;font-size:18px;max-width:34em;color:#fff}
+.ini-join .cta{margin:0;justify-self:start;font-size:18px;padding:16px 30px;background:var(--red);color:#fff}
+.ini-join .cta:hover,.ini-join .cta:focus-visible{background:#fff;color:var(--charcoal)}
+.ini-join .cta:focus-visible{outline:3px solid #fff;outline-offset:3px}
+/* ===== Floating button and pop-up with the contact form, on every view ===== */
+.fab{position:fixed;right:20px;bottom:20px;z-index:20;display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border:0;border-radius:999px;background:var(--red);color:#fff;font:700 16px var(--font);cursor:pointer;box-shadow:0 10px 30px rgba(42,46,46,.28)}
+.fab:hover{background:var(--charcoal)}
+.fab svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:520px){.fab{right:12px;bottom:12px;padding:13px 18px;font-size:15px}}
+/* Corner box: opens by itself on an initiative page; the X folds it back into the bubble. */
+.form-box{position:fixed;right:20px;bottom:20px;z-index:21;width:min(420px,calc(100vw - 24px));height:min(640px,calc(100dvh - 110px));display:flex;flex-direction:column;border-radius:22px;overflow:hidden;background:var(--paper);box-shadow:0 18px 60px rgba(0,0,0,.32);transform-origin:bottom right;animation:boxin .25s ease-out}
+.form-box[hidden]{display:none}
+@keyframes boxin{from{opacity:0;transform:translateY(16px) scale(.96)}to{opacity:1;transform:none}}
+.box-head{display:flex;align-items:flex-start;gap:10px;padding:14px 12px 12px 20px;background:var(--charcoal);color:#fff;border-top:6px solid var(--red)}
+.box-head div{flex:1;min-width:0}
+.box-head h2{font-size:18px;margin:2px 0 4px;line-height:1.2;color:#fff}
+.box-head a{color:#fff;font-size:13px;font-weight:600;opacity:.85}
+.box-x{width:40px;height:40px;flex:none;border:0;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;font-size:24px;line-height:1;cursor:pointer}
+.box-x:hover{background:rgba(255,255,255,.28)}
+.box-x:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.form-box iframe{flex:1;width:100%;border:0;background:var(--paper)}
+@media (max-width:520px){.form-box{right:8px;left:8px;bottom:8px;width:auto;height:min(72dvh,600px)}}
+@media (prefers-reduced-motion:reduce){.form-box{animation:none}}
+footer{padding-bottom:96px!important}
 footer{margin-top:40px;padding:28px 0 48px;font-size:15px;color:var(--gray)}
 footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
 footer img{height:56px;width:auto;display:block}
@@ -221,6 +268,7 @@ body{overflow-x:clip}
 .callout p{margin:0}
 .callout .b-h4{margin-bottom:4px}
 .callout.plain{background:none;font-style:italic}
+.callout.bare{border-left:0;border-radius:0;padding:0;line-height:1.3}
 .callout.dark{background:var(--charcoal);color:#fff;border-left:0;border-radius:10px}
 .callout.dark .acc,.callout.dark strong{color:var(--yellow)}
 .b-note{font-size:14px;color:var(--gray);font-style:italic;margin:0}
@@ -232,6 +280,9 @@ body{overflow-x:clip}
 .ico{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--cl,var(--off));color:var(--cd,var(--charcoal))}
 .ico svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .ico.txt{font-weight:700;font-size:17px}
+.ico.img{background:none;border-radius:0;width:56px;height:56px}.ico.img img{width:100%;height:100%;object-fit:contain}
+.b-map{margin:0}.b-map img{display:block;width:100%;max-width:760px;height:auto;aspect-ratio:895/275;object-fit:contain;background:none;border-radius:0;margin:0 auto}
+.b-map figcaption{font-size:14px;color:var(--gray);text-align:center;margin-top:6px}
 .ico.solid{background:var(--c,var(--blue));color:#fff;width:56px;height:56px}.ico.solid svg{width:26px;height:26px}
 .t-yellow .ico.solid,.t-green .ico.solid{color:var(--charcoal)}
 /* compare: today vs. with the initiative */
@@ -283,6 +334,7 @@ body{overflow-x:clip}
 .nrow li::before{content:counter(n,decimal-leading-zero);display:block;font-size:30px;font-weight:700;color:var(--blue-700);line-height:1.1;margin-bottom:6px}
 .nrow.boxes li{background:var(--off);border:0;display:flex;gap:10px;align-items:flex-start}
 .nrow.boxes li::before{content:counter(n);font-size:14px;flex:none;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--blue-700);color:#fff;margin:0}
+@media (max-width:559px){.nrow.boxes{grid-template-columns:1fr}}
 /* stats */
 .st{display:flex;flex-direction:column;gap:4px;background:var(--white);border:1px solid var(--gray-soft);border-radius:10px;padding:14px 16px}
 .st.bar{border:0;border-top:5px solid var(--c);border-radius:0;padding:14px 0 0;background:none}
@@ -324,6 +376,10 @@ body{overflow-x:clip}
 .b-cta.t-red a{background:#fff;color:var(--red-700)}
 .ini .b-src{font-size:12px;color:var(--gray);margin:24px 0 0;line-height:1.45}
 .ini .b-cta+.b-src{margin-top:36px}
+.b-more{margin:44px 0 0}
+.b-more h3{font-size:clamp(22px,3.6vw,30px);margin:0 0 10px;line-height:1.15}
+.b-more p{margin:0;max-width:70ch}
+.b-more a{color:var(--red-700);font-weight:700}
 .board .meta{margin-top:32px}
 /* two headed columns (¿Qué es? / ¿Por qué es importante?) */
 .b-cols{display:grid;gap:8px 40px}
@@ -410,6 +466,7 @@ body{overflow-x:clip}
 <header class="top"><div class="wrap">
   <a class="brand" href="#inicio"><img src="assets/fpr15-logo.webp" alt="Foundation for Puerto Rico, 15 años" width="1000" height="427"></a>
   <nav class="nav" id="nav" aria-label="Secciones"></nav>
+  <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menú</span></button>
   <div class="lang" role="group" aria-label="Idioma / Language">
     <button type="button" data-lang="es" aria-pressed="true">ES</button>
     <button type="button" data-lang="en" aria-pressed="false">EN</button>
@@ -419,6 +476,11 @@ body{overflow-x:clip}
   <noscript><p class="noscript">Esta página necesita JavaScript. / This page requires JavaScript. <a href="https://foundationforpuertorico.org">foundationforpuertorico.org</a></p></noscript>
 </main>
 <footer><div class="wrap" id="foot"></div></footer>
+<button type="button" class="fab" id="fab" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H8l-4 4z"/></svg><span></span></button>
+<div class="form-box" id="form-box" role="dialog" aria-labelledby="box-h" hidden>
+  <div class="box-head"><div><h2 id="box-h"></h2><a id="box-new" href="#" target="_blank" rel="noopener"></a></div><button type="button" class="box-x" id="box-x">×</button></div>
+  <iframe id="box-frame" title=""></iframe>
+</div>
 <script>
 (() => {
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -479,6 +541,17 @@ body{overflow-x:clip}
         <ul class="ini-grid">${items.map(card).join("")}</ul></div>` : "";
     }).join("");
     return `${feature}${groups}`;
+  }
+
+  // Short version for the end of a single initiative: titles only, grouped by pillar.
+  function compactList(skip) {
+    const shown = data.initiatives.filter(i => i.id !== skip && !i.hidden);
+    const groups = [{ id: "feature", tone: "blue", name_es: data.ui.es.feature_label, name_en: data.ui.en.feature_label }, ...data.pillars];
+    return `<div class="mini">${groups.map(p => {
+      const items = shown.filter(i => i.pillar === p.id);
+      return items.length ? `<div class="mini-g t-${p.tone}"><h3>${esc(t(p, "name"))}</h3>
+        <ul>${items.map(i => `<li><a href="#${i.id}">${esc(t(i, "name"))}</a></li>`).join("")}</ul></div>` : "";
+    }).join("")}</div>`;
   }
 
   // ===== Event day (data.event in content.json): one block per panel, in order. =====
@@ -545,16 +618,15 @@ body{overflow-x:clip}
       // Opened from a QR code or a card: this initiative alone, then the rest to keep browsing.
       const i = data.initiatives.find(i => i.id === id);
       document.title = `${t(i, "name")} · ${ui.title}`;
-      // The id sits on a wrapper that starts with the kicker, so the browser's own jump
-      // to #id lands at the top of the view instead of hiding the kicker under the header.
+      // The id sits on a wrapper that sits above the title, so the browser's own jump
+      // to #id lands at the top of the view instead of hiding the title under the header.
       app.innerHTML = `
         <div id="${i.id}" style="scroll-margin-top:68px">
-          <p class="kicker solo-kicker">${esc(ui.kicker)}</p>
           ${article(i, true)}
         </div>
         <section id="otras" aria-labelledby="otras-h">
           <h2 class="groups" id="otras-h">${esc(ui.others)}</h2>
-          ${cards(id)}
+          ${compactList(id)}
           <a class="all" href="#inicio">${esc(ui.all)} →</a>
         </section>`;
     } else {
@@ -591,7 +663,13 @@ body{overflow-x:clip}
         <a class="btn" href="${esc(data.form.url)}" target="_blank" rel="noopener" data-form="landing">${esc(ui.contact)} <span aria-hidden="true">→</span></a>
       </section>` : ""}`;
     }
-    document.getElementById("nav").innerHTML = `${data.event ? `<a href="#conversaciones">${esc(ui.agenda)}</a>` : ""}<a href="#iniciativas">${esc(ui.index)}</a><a href="https://foundationforpuertorico.org/${lang}/">FPR Website</a>`;
+    // Floating button: opens the form in a pop-up, preselecting the initiative in view if any.
+    const fab = document.getElementById("fab");
+    fab.hidden = !data.form;
+    fab.querySelector("span").textContent = ui.contact;
+    if (typeof autoOpen === "function") autoOpen();
+    document.querySelector("#menu-btn span").textContent = lang === "en" ? "Menu" : "Menú";
+    document.getElementById("nav").innerHTML = `<a class="m-only" href="#inicio">${lang === "en" ? "Home" : "Inicio"}</a>${data.event ? `<a href="#conversaciones">${esc(ui.agenda)}</a>` : ""}<a href="#iniciativas">${esc(ui.index)}</a><a href="https://foundationforpuertorico.org/${lang}/">FPR Website</a>`;
     // Footer: logo, then the FPR website and social accounts as icons (links in content.json "social").
     const site = { label: "FPR Website", icon: "globe", url: `https://foundationforpuertorico.org/${lang}/` };
     document.getElementById("foot").innerHTML = `<img src="assets/fpr15-logo.webp" alt="Foundation for Puerto Rico, 15 años">
@@ -664,8 +742,9 @@ body{overflow-x:clip}
     filedollar:'<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4M12 18v-1M12 11v-1M14 11h-2.5a1.5 1.5 0 0 0 0 3h1a1.5 1.5 0 0 1 0 3H10"/>',
     arrows:'<path d="M4 7h14l-3-3M4 12h16l-3-3M4 17h14l-3-3"/>'
   };
-  // An icon name from ICONS, or "txt:1ª" for a short text badge.
-  const icon = (n, cls = "") => !n ? "" : n.startsWith("txt:") ? `<span class="ico txt ${cls}" aria-hidden="true">${esc(n.slice(4))}</span>`
+  // An icon name from ICONS, "txt:1ª" for a short text badge, or "img:path" for an image icon.
+  const icon = (n, cls = "") => !n ? "" : n.startsWith("img:") ? `<span class="ico img ${cls}" aria-hidden="true"><img src="${esc(n.slice(4))}" alt="" loading="lazy" decoding="async"></span>`
+    : n.startsWith("txt:") ? `<span class="ico txt ${cls}" aria-hidden="true">${esc(n.slice(4))}</span>`
     : `<span class="ico ${cls}" aria-hidden="true"><svg viewBox="0 0 24 24">${ICONS[n] || ICONS.dots}</svg></span>`;
   const paras = (o, k = "text") => arr(o, k).map(p => `<p>${md(p)}</p>`).join("");
   const head = (o, h = "h4") => (t(o, "kicker") ? `<p class="kick">${tx(o, "kicker")}</p>` : "") + (t(o, "title") ? `<${h} class="b-h4">${tx(o, "title")}</${h}>` : "");
@@ -678,6 +757,8 @@ body{overflow-x:clip}
     panel: b => `<div class="${cls("panel", tone(b).trim(), b.style)}">${head(b)}${paras(b)}${b.blocks ? `<div class="b-blocks">${blocks(b.blocks)}</div>` : ""}</div>`,
     row: b => `<div class="b-row"${b.cols ? ` style="--cols:${esc(b.cols)}"` : ""}>${(b.blocks || []).map(x => `<div>${blocks([x])}</div>`).join("")}</div>`,
     photo: b => !showPhotos() ? "" : `<figure class="${cls("b-photo", b.style)}"><img src="${esc(b.src)}" alt="${esc(t(b, "alt"))}" loading="lazy" decoding="async">${t(b, "caption") ? `<figcaption>${esc(t(b, "caption"))}</figcaption>` : ""}</figure>`,
+    // A map or diagram: always shown, even when photos are turned off.
+    map: b => `<figure class="${cls("b-map", b.style)}"><img src="${esc(b.src)}" alt="${esc(t(b, "alt"))}" loading="lazy" decoding="async">${t(b, "caption") ? `<figcaption>${esc(t(b, "caption"))}</figcaption>` : ""}</figure>`,
     chart: b => chart(b),
     compare: b => {
       const side = (s, c) => `<div class="${cls("panel", c, tone(s).trim())}"><p class="kick">${tx(s, "label")}</p><ul class="${b.flow === false ? "" : "flow"}">${(s.items || []).map(x => `<li>${icon(x.icon)}<span>${tx(x, "text")}</span></li>`).join("")}</ul></div>`;
@@ -733,8 +814,11 @@ body{overflow-x:clip}
     const intro = (t(b, "lead") ? `<p class="b-lead">${tx(b, "lead")}</p>` : "") + paras(b, "intro");
     const linkUrl = i.link ? (i.link.url || t(i.link, "url")) : "";
     const formUrl = data.form && i.form_choice ? data.form.url + "&" + data.form.question + "=" + encodeURIComponent('"' + i.form_choice + '"') : "";
-    const ctaHref = b.cta ? (b.cta.action === "form" ? formUrl : linkUrl) : "";
-    const cta = ctaHref ? `<aside class="b-cta${tone(b.cta)}">${t(b.cta, "kicker") ? `<p class="kick">${tx(b.cta, "kicker")}</p>` : ""}<h3>${tx(b.cta, "title")}</h3>${t(b.cta, "text") ? `<p>${tx(b.cta, "text")}</p>` : ""}<a href="${esc(ctaHref)}"${ctaHref.startsWith("http") ? ' target="_blank" rel="noopener"' : ""}${b.cta.action === "form" ? ' data-form' : ""}>${esc(t(b.cta, "button") || ui.more)} →</a></aside>` : "";
+    const ctaHref = b.cta && b.cta.action !== "form" ? linkUrl : "";
+    // cta.style "text": a plain paragraph (no box, no button) with the official link inline.
+    const ctaLink = ctaHref ? `<a href="${esc(ctaHref)}"${ctaHref.startsWith("http") ? ' target="_blank" rel="noopener"' : ""}>${esc(t(b.cta, "link") || t(i.link, "label"))}</a>` : "";
+    const cta = ctaHref && b.cta.style === "text" ? `<section class="b-more">${t(b.cta, "kicker") ? `<p class="kick">${tx(b.cta, "kicker")}</p>` : ""}<h3>${tx(b.cta, "title")}</h3><p>${tx(b.cta, "text")} ${esc(t(b.cta, "link_lead") || "")}${ctaLink}.</p></section>`
+      : ctaHref ? `<aside class="b-cta${tone(b.cta)}">${t(b.cta, "kicker") ? `<p class="kick">${tx(b.cta, "kicker")}</p>` : ""}<h3>${tx(b.cta, "title")}</h3>${t(b.cta, "text") ? `<p>${tx(b.cta, "text")}</p>` : ""}<a href="${esc(ctaHref)}"${ctaHref.startsWith("http") ? ' target="_blank" rel="noopener"' : ""}${b.cta.action === "form" ? ' data-form' : ""}>${esc(t(b.cta, "button") || ui.more)} →</a></aside>` : "";
     return `
       <article class="ini board ${b.style || "hub"}${solo ? " solo" : ""}"${solo ? "" : ` id="${i.id}"`} data-id="${i.id}" aria-labelledby="h-${i.id}">
         ${top ? fig("top") : ""}
@@ -749,11 +833,11 @@ body{overflow-x:clip}
         ${cta}
         ${t(b, "closing") ? `<p class="b-closing">${tx(b, "closing")}</p>` : ""}
         ${t(b, "sources") ? `<p class="b-src"><strong>${esc(ui.sources || ui.source)}:</strong> ${tx(b, "sources")}</p>` : ""}
-        <dl class="meta">
+        ${i.presenters || (i.link && b.cta?.style !== "text") ? `<dl class="meta">
           ${i.presenters ? `<div><dt>${ui.presenters}:</dt> <dd>${esc(i.presenters)}</dd></div>` : ""}
-          ${i.link ? `<div><dt>${ui.more}:</dt> <dd><a href="${esc(linkUrl)}" rel="noopener">${esc(t(i.link, "label"))}</a></dd></div>` : ""}
-        </dl>
-        ${formUrl && b.cta?.action !== "form" ? `<a class="cta" href="${esc(formUrl)}" target="_blank" rel="noopener">${esc(ui.contact)} →</a>` : ""}
+          ${i.link && b.cta?.style !== "text" ? `<div><dt>${ui.more}:</dt> <dd><a href="${esc(linkUrl)}" rel="noopener">${esc(t(i.link, "label"))}</a></dd></div>` : ""}
+        </dl>` : ""}
+        ${formUrl ? `<div class="ini-join"><div><h3>${b.cta?.action === "form" ? tx(b.cta, "title") : esc(ui.join_title)}</h3><p>${b.cta?.action === "form" && t(b.cta, "text") ? tx(b.cta, "text") : esc(ui.join_text)}</p></div><a class="cta" href="${esc(formUrl)}" target="_blank" rel="noopener">${esc(ui.contact)} <span aria-hidden="true">→</span></a></div>` : ""}
         ${solo ? `<a class="back" href="#otras" data-scroll>↓ ${esc(ui.back)}</a>` : `<a class="back" href="#iniciativas">↑ ${esc(ui.back)}</a>`}
       </article>`;
   }
@@ -790,7 +874,7 @@ body{overflow-x:clip}
           ${i.presenters ? `<div><dt>${ui.presenters}:</dt> <dd>${esc(i.presenters)}</dd></div>` : ""}
           ${i.link ? `<div><dt>${ui.more}:</dt> <dd><a href="${esc(i.link.url || t(i.link, "url"))}" rel="noopener">${esc(t(i.link, "label"))}</a></dd></div>` : ""}
         </dl>
-        ${data.form && i.form_choice ? `<a class="cta" href="${esc(data.form.url + "&" + data.form.question + "=" + encodeURIComponent('"' + i.form_choice + '"'))}" target="_blank" rel="noopener">${esc(ui.contact)} →</a>` : ""}
+        ${data.form && i.form_choice ? `<div class="ini-join"><div><h3>${esc(ui.join_title)}</h3><p>${esc(ui.join_text)}</p></div><a class="cta" href="${esc(data.form.url + "&" + data.form.question + "=" + encodeURIComponent('"' + i.form_choice + '"'))}" target="_blank" rel="noopener">${esc(ui.contact)} <span aria-hidden="true">→</span></a></div>` : ""}
         ${solo ? `<a class="back" href="#otras" data-scroll>↓ ${esc(ui.back)}</a>` : `<a class="back" href="#iniciativas">↑ ${esc(ui.back)}</a>`}
       </article>`;
   }
@@ -817,11 +901,72 @@ body{overflow-x:clip}
     document.querySelector(a.getAttribute("href"))?.scrollIntoView({ block: "start" });
   });
 
+  // Phone menu: the section links fold into a drop-down next to the language switch.
+  const nav = document.getElementById("nav"), menuBtn = document.getElementById("menu-btn");
+  const setMenu = open => { nav.classList.toggle("open", open); nav.closest("header").classList.toggle("menu-open", open); menuBtn.setAttribute("aria-expanded", open); };
+  menuBtn.addEventListener("click", () => setMenu(!nav.classList.contains("open")));
+  nav.addEventListener("click", e => { if (e.target.closest("a")) setMenu(false); });
+  document.addEventListener("click", e => { if (!e.target.closest("header.top")) setMenu(false); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && nav.classList.contains("open")) { setMenu(false); menuBtn.focus(); } });
+
   document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click", () => {
     lang = b.dataset.lang;
     try { localStorage.setItem("fpr15-lang", lang); } catch (e) {}
     const y = scrollY; render(); scrollTo(0, y);
   }));
+
+  // The form lives in a small box in the bottom-right corner (Microsoft Forms embed).
+  // On an initiative page it opens by itself with that initiative preselected. The X folds it
+  // into the bubble ("Déjanos tus datos"); once closed, it stays closed for the rest of the visit.
+  // The "open in a new tab" link in the box header stays as a fallback.
+  const box = document.getElementById("form-box"), fr = document.getElementById("box-frame"), fabBtn = document.getElementById("fab");
+  const formFor = i => i?.form_choice ? data.form.url + "&" + data.form.question + "=" + encodeURIComponent('"' + i.form_choice + '"') : data.form.url;
+  let closedByUser = false;
+  try { closedByUser = sessionStorage.getItem("fpr15-form-closed") === "1"; } catch (e) {}
+  function openForm(url, focus) {
+    const ui = data.ui[lang];
+    document.getElementById("box-h").textContent = ui.join_title;
+    const nw = document.getElementById("box-new");
+    nw.href = url; nw.textContent = ui.form_new_tab;
+    document.getElementById("box-x").setAttribute("aria-label", ui.close);
+    fr.title = ui.contact;
+    const src = url + (url.includes("?") ? "&" : "?") + "embed=true";
+    if (fr.dataset.src !== src) { fr.src = src; fr.dataset.src = src; } // reopening keeps what was typed
+    box.hidden = false; fabBtn.hidden = true;
+    if (focus) document.getElementById("box-x").focus();
+  }
+  function closeForm() {
+    box.hidden = true; fabBtn.hidden = !data.form;
+    closedByUser = true;
+    try { sessionStorage.setItem("fpr15-form-closed", "1"); } catch (e) {}
+    fabBtn.focus();
+  }
+  // Called after every render: open the box by itself on an initiative page.
+  function autoOpen() {
+    if (!data.form) return;
+    if (!box.hidden) { // language switch while open: refresh the header only
+      const ui = data.ui[lang];
+      document.getElementById("box-h").textContent = ui.join_title;
+      document.getElementById("box-new").textContent = ui.form_new_tab;
+      document.getElementById("box-x").setAttribute("aria-label", ui.close);
+      fabBtn.hidden = true; return;
+    }
+    const i = data.initiatives.find(i => i.id === focusId());
+    if (i && !closedByUser) setTimeout(() => { if (box.hidden && focusId() === i.id) openForm(formFor(i), false); }, 700);
+  }
+  document.getElementById("box-x").addEventListener("click", closeForm);
+  box.addEventListener("keydown", e => { if (e.key === "Escape") closeForm(); });
+  document.addEventListener("click", e => {
+    const a = e.target.closest("a.cta, a[data-form]");
+    if (!a || !data?.form || !a.href.startsWith(data.form.url) || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
+    openForm(a.href, true);
+  });
+  fabBtn.addEventListener("click", () => {
+    const i = data.initiatives.find(i => i.id === focusId());
+    window.goatcounter?.count?.({ path: "form-fab" + (i ? "-" + i.id : ""), title: "Formulario", event: true });
+    openForm(formFor(i), true);
+  });
 
   // Count clicks on the form button as GoatCounter events, one per initiative.
   document.addEventListener("click", e => {
