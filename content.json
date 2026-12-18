@@ -4715,12 +4715,12 @@
         ]
       }
     },
-    "livestream": {
-      "video": "v03SjEaW3DE",
-      "title_es": "La transmisión completa del día",
-      "title_en": "The full livestream of the day",
-      "context_es": "La transmisión en vivo del 9 de diciembre dura unas ocho horas. Además de los paneles, recoge los mensajes de apertura y el estreno del documental «15 años de Foundation for Puerto Rico».",
-      "context_en": "The December 9 livestream runs about eight hours. Besides the panels, it includes the opening remarks and the premiere of the documentary “15 Years of Foundation for Puerto Rico.”"
+    "documentary": {
+      "video": "4zw2g6t3Pso",
+      "title_es": "El documental completo: «El mundo es grande y cabe en Puerto Rico»",
+      "title_en": "The full documentary: “El mundo es grande y cabe en Puerto Rico”",
+      "context_es": "El documental se estrenó el 9 de diciembre de 2026, durante la celebración del aniversario.",
+      "context_en": "The documentary premiered on December 9, 2026, during the anniversary celebration."
     }
   },
   "pillars": [

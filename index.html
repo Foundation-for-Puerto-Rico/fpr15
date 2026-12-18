@@ -556,7 +556,7 @@ body{overflow-x:clip}
 
   // ===== Event day (data.event in content.json): one block per panel, in order. =====
   // Each block gives the context of the conversation, who takes part, then its YouTube video
-  // ("video" is the YouTube id). "livestream" adds the full day's broadcast at the end.
+  // ("video" is the YouTube id). "documentary" adds the full documentary at the end.
   // Each person's photo lives at their "photo" path; until the file exists, the circle shows initials.
   const initials = n => n.replace(/\b(Hon|Lcda|Dra|Ing)\.\s*/g, "").replace(/[«“"][^»”"]*[»”"]\s*/g, "").split(/\s+/).filter(Boolean).filter((w, n, a) => n === 0 || n === a.length - 1).map(w => w[0].toUpperCase()).join("");
   function person(p, role) {
@@ -583,15 +583,15 @@ body{overflow-x:clip}
         <ul class="people">${person(p.moderator, ui.moderator)}${p.panelists.map(x => person(x)).join("")}</ul>
         ${p.video ? video(p.video, t(p, "title")) : ""}
       </article>`;
-    const l = ev.livestream;
+    const l = ev.documentary;
     return `
       <section id="conversaciones" aria-labelledby="conv-h">
         <p class="kicker sec-kicker">${esc(ui.agenda_kicker)}</p>
         <h2 class="groups" id="conv-h">${esc(ui.agenda_title)}</h2>
         ${ui.agenda_lede.split(/\n\n+/).map(x => `<p class="ev-lede">${esc(x)}</p>`).join("")}
         ${Object.entries(ev.panels).map(talk).join("")}
-        ${l ? `<article class="talk full" id="transmision" aria-labelledby="transmision-h">
-          <h3 id="transmision-h">${esc(t(l, "title"))}</h3>
+        ${l ? `<article class="talk full" id="documental" aria-labelledby="documental-h">
+          <h3 id="documental-h">${esc(t(l, "title"))}</h3>
           <div class="ctx">${ctxParas(t(l, "context"))}</div>
           ${video(l.video, t(l, "title"))}
         </article>` : ""}
@@ -882,7 +882,7 @@ body{overflow-x:clip}
   function goToHash() {
     if (focusId() || !location.hash) return scrollTo(0, 0);
     // Older links to the agenda and its sessions land on the matching panels.
-    const old = { agenda: "conversaciones", "sesion-am": "panel-am1", "sesion-pm": "panel-pm1" };
+    const old = { agenda: "conversaciones", "sesion-am": "panel-am1", "sesion-pm": "panel-pm1", transmision: "documental" };
     const h = decodeURIComponent(location.hash.slice(1));
     const el = document.getElementById(old[h] || h);
     if (el) requestAnimationFrame(() => el.scrollIntoView({ block: "start" }));
